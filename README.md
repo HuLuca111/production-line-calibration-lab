@@ -1,9 +1,44 @@
 # Manufacturing Line Simulation and Operations Analytics
 
-What should a line engineer change when a machine slows down? This project uses
-discrete-event simulation and SQL to compare two production options. It also
-contains a reproducible calibration study on forecasting output from delayed
-operation logs.
+How much does a delayed processing log cost a production forecast? After a
+simulated bottleneck change, a 30-minute reporting delay increased the early
+forecast error by **0.88 parts per 30-minute window** in 32 holdout shifts
+(paired 95% CI 0.70 to 1.06). The effect was close to zero on a stable line.
+An external replay of hourly bottling-line production found the lowest error
+with a fixed training mean across 209 recorded test hours.
+
+[Read the working paper (PDF)](docs/working-paper.pdf) ·
+[Read online](docs/working-paper.md) ·
+[Project profile for a CV](docs/project-profile.md) ·
+[Supervisor brief](docs/thesis-demo-brief.md)
+
+![Shift-level forecast error contrasts and M2 gain discrepancies](docs/figures/paper-results.png)
+
+### Reproduce the portfolio
+
+```sh
+uv sync --locked
+uv run --locked pytest -q
+uv run --locked python scripts/reproduce.py --profile quick --out results/quick-reproduction
+uv run --locked python scripts/reproduce.py --profile full --out results/full-reproduction
+```
+
+The full command produces a SQLite operations database and KPI exports, the
+original 24-shift forecast study, a prospective M2 intervention check, the
+32-shift holdout under both stable and drift conditions, and an offline replay
+of attributed public bottling records. It cross-checks the realized control
+output at minute 390 against the forecast study for every action-validation
+shift. The quick profile uses fewer synthetic shifts and the same public data.
+The evidence directory contains the full-profile results used in the paper.
+
+[Holdout protocol](docs/replication-protocol.md) ·
+[Intervention evaluation](docs/action-validation.md) ·
+[External data, coverage and results](docs/empirical-validation.md) ·
+[SQL KPI query](src/line_calibration/operations_kpis.sql)
+
+To rebuild the paper's figure and typeset the Markdown manuscript, run
+`uv run --locked python scripts/paper_figure.py` followed by
+`uv run --with reportlab==4.4.9 python scripts/render_paper.py`.
 
 ## Thesis demo on delayed operation logs
 

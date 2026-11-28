@@ -1,0 +1,194 @@
+{
+  "replications": 24,
+  "seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023
+  ],
+  "origin": 390,
+  "action_window": "[390,420)",
+  "protocol": {
+    "buffer_capacities": [
+      3,
+      3
+    ],
+    "nominal_means": [
+      0.95,
+      1.0,
+      1.1
+    ],
+    "m2_shifted_mean": 1.4,
+    "m2_change_at": 360,
+    "service_cv": 0.3,
+    "m2_duration_factor_at_or_after_origin": 0.8571428571428571,
+    "delays": [
+      0,
+      5,
+      15,
+      30
+    ],
+    "paired_cutoff_state_and_departures_equal": true
+  },
+  "generator_paired_actual_gain": {
+    "mean": 2.7083333333333335,
+    "lower": 2.3677991764554616,
+    "upper": 3.0488674902112054,
+    "n": 24
+  },
+  "by_delay": [
+    {
+      "delay_minutes": 0,
+      "forecast_estimated_gain": {
+        "mean": 2.7985026041666665,
+        "lower": 2.668795040765399,
+        "upper": 2.928210167567934,
+        "n": 24
+      },
+      "known_mean_gamma_reference_gain": {
+        "mean": 2.890625,
+        "lower": 2.854252119959104,
+        "upper": 2.926997880040896,
+        "n": 24
+      },
+      "generator_paired_actual_gain": {
+        "mean": 2.7083333333333335,
+        "lower": 2.3677991764554616,
+        "upper": 3.0488674902112054,
+        "n": 24
+      },
+      "forecast_minus_generator_paired_gain": {
+        "mean": 0.09016927083333333,
+        "lower": -0.28914085434973213,
+        "upper": 0.46947939601639876,
+        "n": 24
+      },
+      "gamma_reference_minus_generator_paired_gain": {
+        "mean": 0.18229166666666666,
+        "lower": -0.16492160650009222,
+        "upper": 0.5295049398334255,
+        "n": 24
+      }
+    },
+    {
+      "delay_minutes": 5,
+      "forecast_estimated_gain": {
+        "mean": 2.6966145833333335,
+        "lower": 2.528999870577927,
+        "upper": 2.86422929608874,
+        "n": 24
+      },
+      "known_mean_gamma_reference_gain": {
+        "mean": 2.890625,
+        "lower": 2.854252119959104,
+        "upper": 2.926997880040896,
+        "n": 24
+      },
+      "generator_paired_actual_gain": {
+        "mean": 2.7083333333333335,
+        "lower": 2.3677991764554616,
+        "upper": 3.0488674902112054,
+        "n": 24
+      },
+      "forecast_minus_generator_paired_gain": {
+        "mean": -0.01171875,
+        "lower": -0.40085504390595544,
+        "upper": 0.37741754390595544,
+        "n": 24
+      },
+      "gamma_reference_minus_generator_paired_gain": {
+        "mean": 0.18229166666666666,
+        "lower": -0.16492160650009222,
+        "upper": 0.5295049398334255,
+        "n": 24
+      }
+    },
+    {
+      "delay_minutes": 15,
+      "forecast_estimated_gain": {
+        "mean": 1.7333984375,
+        "lower": 1.402093830361699,
+        "upper": 2.064703044638301,
+        "n": 24
+      },
+      "known_mean_gamma_reference_gain": {
+        "mean": 2.890625,
+        "lower": 2.854252119959104,
+        "upper": 2.926997880040896,
+        "n": 24
+      },
+      "generator_paired_actual_gain": {
+        "mean": 2.7083333333333335,
+        "lower": 2.3677991764554616,
+        "upper": 3.0488674902112054,
+        "n": 24
+      },
+      "forecast_minus_generator_paired_gain": {
+        "mean": -0.9749348958333334,
+        "lower": -1.4459284154968013,
+        "upper": -0.5039413761698653,
+        "n": 24
+      },
+      "gamma_reference_minus_generator_paired_gain": {
+        "mean": 0.18229166666666666,
+        "lower": -0.16492160650009222,
+        "upper": 0.5295049398334255,
+        "n": 24
+      }
+    },
+    {
+      "delay_minutes": 30,
+      "forecast_estimated_gain": {
+        "mean": 0.4671223958333333,
+        "lower": 0.3576877537508521,
+        "upper": 0.5765570379158145,
+        "n": 24
+      },
+      "known_mean_gamma_reference_gain": {
+        "mean": 2.890625,
+        "lower": 2.854252119959104,
+        "upper": 2.926997880040896,
+        "n": 24
+      },
+      "generator_paired_actual_gain": {
+        "mean": 2.7083333333333335,
+        "lower": 2.3677991764554616,
+        "upper": 3.0488674902112054,
+        "n": 24
+      },
+      "forecast_minus_generator_paired_gain": {
+        "mean": -2.2412109375,
+        "lower": -2.610307041763512,
+        "upper": -1.872114833236488,
+        "n": 24
+      },
+      "gamma_reference_minus_generator_paired_gain": {
+        "mean": 0.18229166666666666,
+        "lower": -0.16492160650009222,
+        "upper": 0.5295049398334255,
+        "n": 24
+      }
+    }
+  ],
+  "interpretation": "Averaged single paired realized futures over independent synthetic shifts; this is not a shift-specific conditional expectation or a real factory trial."
+}
