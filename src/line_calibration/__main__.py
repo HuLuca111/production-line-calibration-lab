@@ -1,4 +1,4 @@
-"""Run the two-machine demonstration or the calibration experiment."""
+"""Run the two-machine demonstration or a calibration experiment."""
 
 import argparse
 from pathlib import Path
@@ -25,10 +25,20 @@ def main() -> None:
     study = commands.add_parser("study", help="compare calibration strategies and export results")
     study.add_argument("--profile", choices=("quick", "full"), default="full")
     study.add_argument("--out", type=Path, default=Path("results"))
+    operations = commands.add_parser("operations", help="run and compare operations scenarios")
+    operations.add_argument("--profile", choices=("quick", "full"), default="full")
+    operations.add_argument("--out", type=Path, default=Path("results/operations"))
     args = parser.parse_args()
 
     if args.command == "demo":
         demo()
+        return
+
+    if args.command == "operations":
+        from line_calibration.operations import run_operations
+
+        run_operations(args.out, args.profile)
+        print(f"Results written to {args.out.resolve()}")
         return
 
     from line_calibration.study import run_study

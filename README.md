@@ -1,11 +1,39 @@
-# Event-Driven Calibration of a Manufacturing Line Simulator
+# Manufacturing Line Simulation and Operations Analytics
 
-How should a production forecast update when a machine slows down? This Python lab
-compares a fixed forecast, a scheduled recalibration, and a threshold-triggered
-recalibration on the same virtual shifts. It reports how accurately each policy
-forecasts the next 30 minutes of output and how frequently it changes the model.
+What should a line engineer change when a machine slows down? This project uses
+discrete-event simulation and SQL to compare two production options. It also
+contains a reproducible calibration study on forecasting output from delayed
+operation logs.
 
-## Full experiment results
+## Production operations case
+
+Across 24 paired simulated shifts, a shorter M2 processing time raised throughput
+from **43.51 to 50.44 parts per hour**. The gain was **6.93 parts per hour**
+(paired 95% CI 6.79 to 7.07). Adding two upstream slots produced identical
+departure counts in all 24 pairs and increased the mean shift P90 internal flow
+time from **9.50 to 12.45 minutes**.
+
+![Output change, internal flow time and processing utilization by scenario](docs/figures/operations-comparison.png)
+
+Run the comparison and review the SQL pipeline.
+
+```sh
+uv sync --locked
+uv run --locked python -m line_calibration operations --profile quick --out results/operations-quick
+uv run --locked python -m line_calibration operations --profile full --out results/operations
+```
+
+The full run creates a SQLite database, a BI-ready run KPI CSV, a JSON scenario
+summary and one comparison chart. The quick profile writes six run rows. The
+full profile writes 72. The database holds synthetic runs and service intervals,
+and the SQL query can be executed against it on its own.
+
+[Read the engineering brief](docs/operations-brief.md) ·
+[Inspect the KPI SQL](src/line_calibration/operations_kpis.sql) ·
+[Review the full-run summary](docs/evidence/operations-scenario-summary.json) ·
+[Download the per-shift KPI CSV](docs/evidence/operations-run-kpis.csv)
+
+## Calibration study results
 
 With a 15-minute operation-log delay, the threshold policy updated **2.96 times
 per shift**, compared with **10.00** for the periodic policy. Their paired

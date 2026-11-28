@@ -3,7 +3,7 @@
 import csv
 import json
 from bisect import bisect_left
-from collections.abc import Iterable
+from collections.abc import Callable, Iterable
 from dataclasses import asdict, dataclass
 from math import log, log1p, sqrt
 from pathlib import Path
@@ -85,25 +85,35 @@ class RunMetrics:
     recovery_minutes: int | None
 
 
-def service_mean(station: int, started_at: float, change_at: int | None) -> float:
+def service_mean(
+    station: int, started_at: float, change_at: int | None, *, shifted_mean: float = SHIFTED_MEAN
+) -> float:
     """The scenario changes only new operations at M2."""
     if station == MIDDLE_STATION and change_at is not None and started_at >= change_at:
-        return SHIFTED_MEAN
+        return shifted_mean
     return NOMINAL_MEANS[station]
+
+
+def truth_service_sampler(
+    seed: int, change_at: int | None, *, shifted_mean: float = SHIFTED_MEAN
+) -> Callable[[int, float], float]:
+    """Sample lognormal service times from the same independent stream per station."""
+    streams = np.random.SeedSequence(seed).spawn(len(NOMINAL_MEANS) + 1)
+    # Stream zero is reserved for the calibration study's forecast rollouts.
+    truth_rngs = [np.random.default_rng(stream) for stream in streams[1:]]
+    log_variance = log1p(SERVICE_CV**2)
+
+    def duration(station: int, started_at: float) -> float:
+        mean = service_mean(station, started_at, change_at, shifted_mean=shifted_mean)
+        return float(truth_rngs[station].lognormal(log(mean) - log_variance / 2, sqrt(log_variance)))
+
+    return duration
 
 
 def run_trial(scenario: Scenario, seed: int, rollouts: int) -> tuple[list[ForecastRow], list[Measurement]]:
     """Replay one shift, forecast from available data, then score the stored forecasts."""
-    streams = np.random.SeedSequence(seed).spawn(len(NOMINAL_MEANS) + 1)
-    forecast_rng = np.random.default_rng(streams[0])
-    truth_rngs = [np.random.default_rng(stream) for stream in streams[1:]]
-    log_variance = log1p(SERVICE_CV**2)
-
-    def truth_duration(station: int, started_at: float) -> float:
-        mean = service_mean(station, started_at, scenario.change_at)
-        return float(truth_rngs[station].lognormal(log(mean) - log_variance / 2, sqrt(log_variance)))
-
-    truth = Line(CAPACITIES, truth_duration)
+    forecast_rng = np.random.default_rng(np.random.SeedSequence(seed).spawn(1)[0])
+    truth = Line(CAPACITIES, truth_service_sampler(seed, scenario.change_at))
     policies = [Calibrator(policy) for policy in Policy]
     measurements: list[Measurement] = []
     predictions = []
@@ -162,7 +172,8 @@ def _summarize_run(rows: list[ForecastRow], scenario: Scenario, seed: int) -> li
     return runs
 
 
-def _mean_interval(values: list[float]) -> dict[str, float | int]:
+def mean_interval(values: list[float]) -> dict[str, float | int]:
+    """Return a two-sided 95% t interval for a mean over independent runs."""
     mean = fmean(values)
     half_width = float(student_t.ppf(0.975, len(values) - 1)) * stdev(values) / sqrt(len(values))
     return {"mean": mean, "lower": mean - half_width, "upper": mean + half_width, "n": len(values)}
@@ -187,17 +198,18 @@ def _summarize_study(runs: list[RunMetrics]) -> tuple[dict[str, float | int], li
             {
                 "scenario": scenario,
                 "policy": str(policy),
-                "mae": _mean_interval([run.post_change_mae for run in group.values()]),
+                "mae": mean_interval([run.post_change_mae for run in group.values()]),
                 "mean_updates": fmean(run.updates for run in group.values()),
                 "mean_pre_change_updates": fmean(run.pre_change_updates for run in group.values()),
                 "n_recovered": len(recovered),
                 "mean_recovery_minutes_if_recovered": fmean(recovered) if recovered else None,
             }
         )
-    return _mean_interval(differences), summaries
+    return mean_interval(differences), summaries
 
 
-def _write_csv(path: Path, rows: Iterable[dict]) -> None:
+def write_csv(path: Path, rows: Iterable[dict]) -> None:
+    """Write a nonempty result table with columns in row order."""
     iterator = iter(rows)
     first = next(iterator)
     with path.open("w", encoding="utf-8", newline="") as file:
@@ -224,7 +236,7 @@ def run_study(output: Path, profile: str = "full", *, show_progress: bool = Fals
             forecasts.extend(rows)
             runs.extend(_summarize_run(rows, scenario, seed))
             if scenario.name == "drift_delayed" and seed == seeds[0]:
-                _write_csv(output / "example-operation-log.csv", (asdict(event) for event in measurements))
+                write_csv(output / "example-operation-log.csv", (asdict(event) for event in measurements))
 
     primary, summaries = _summarize_study(runs)
     report = {
@@ -251,8 +263,8 @@ def run_study(output: Path, profile: str = "full", *, show_progress: bool = Fals
         "primary": primary,
         "by_policy": summaries,
     }
-    _write_csv(output / "forecasts.csv", ({**asdict(row), "absolute_error": row.absolute_error} for row in forecasts))
-    _write_csv(output / "run-metrics.csv", (asdict(run) for run in runs))
+    write_csv(output / "forecasts.csv", ({**asdict(row), "absolute_error": row.absolute_error} for row in forecasts))
+    write_csv(output / "run-metrics.csv", (asdict(run) for run in runs))
     (output / "summary.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     plot_results(output, forecasts, summaries)
     return report
