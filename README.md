@@ -1,11 +1,96 @@
-# Event-Driven Calibration of a Manufacturing Line Simulator
+# Manufacturing Line Simulation and Operations Analytics
 
-How should a production forecast update when a machine slows down? This Python lab
-compares a fixed forecast, a scheduled recalibration, and a threshold-triggered
-recalibration on the same virtual shifts. It reports how accurately each policy
-forecasts the next 30 minutes of output and how frequently it changes the model.
+How much does a delayed processing log cost a production forecast? After a
+simulated bottleneck change, a 30-minute reporting delay increased the early
+forecast error by **0.88 parts per 30-minute window** in 32 holdout shifts
+(paired 95% CI 0.70 to 1.06). The effect was close to zero on a stable line.
+An external replay of hourly bottling-line production found the lowest error
+with a fixed training mean across 209 recorded test hours.
 
-## Full experiment results
+[Read the working paper (PDF)](docs/working-paper.pdf) ·
+[Read online](docs/working-paper.md) ·
+[Project profile for a CV](docs/project-profile.md) ·
+[Supervisor brief](docs/thesis-demo-brief.md)
+
+![Shift-level forecast error contrasts and M2 gain discrepancies](docs/figures/paper-results.png)
+
+### Reproduce the portfolio
+
+```sh
+uv sync --locked
+uv run --locked pytest -q
+uv run --locked python scripts/reproduce.py --profile quick --out results/quick-reproduction
+uv run --locked python scripts/reproduce.py --profile full --out results/full-reproduction
+```
+
+The full command produces a SQLite operations database and KPI exports, the
+original 24-shift forecast study, a prospective M2 intervention check, the
+32-shift holdout under both stable and drift conditions, and an offline replay
+of attributed public bottling records. It cross-checks the realized control
+output at minute 390 against the forecast study for every action-validation
+shift. The quick profile uses fewer synthetic shifts and the same public data.
+The evidence directory contains the full-profile results used in the paper.
+
+[Holdout protocol](docs/replication-protocol.md) ·
+[Intervention evaluation](docs/action-validation.md) ·
+[External data, coverage and results](docs/empirical-validation.md) ·
+[SQL KPI query](src/line_calibration/operations_kpis.sql)
+
+To rebuild the paper's figure and typeset the Markdown manuscript, run
+`uv run --locked python scripts/paper_figure.py` followed by
+`uv run --with reportlab==4.4.9 python scripts/render_paper.py`.
+
+## Thesis demo on delayed operation logs
+
+Replay the same synthetic shifts at four log delays, measure early forecast
+errors after M2 slows, and examine how the available data change the estimated
+gain from shortening new M2 operations. The experiment assumes immediate
+visibility of the machine and buffer state.
+
+```sh
+uv run --locked python -m line_calibration thesis-demo --profile quick --out results/thesis-demo-quick
+uv run --locked python -m line_calibration thesis-demo --profile full --out results/thesis-demo
+```
+
+The quick profile exports 24 shift-policy rows for a local smoke test. The
+full profile exports 288 and uses a separate set of seeds. Both export
+individual forecasts, paired action comparisons, an example M2 log and update
+trace, a JSON summary, and a figure.
+
+[One-page thesis brief](docs/thesis-demo-brief.md) ·
+[Five-minute walkthrough](docs/thesis-demo-walkthrough.md) ·
+[Experiment protocol](docs/thesis-demo-protocol.md) ·
+[Reading notes](docs/thesis-demo-reading.md)
+
+## Production operations case
+
+Across 24 paired simulated shifts, a shorter M2 processing time raised throughput
+from **43.51 to 50.44 parts per hour**. The gain was **6.93 parts per hour**
+(paired 95% CI 6.79 to 7.07). Adding two upstream slots produced identical
+departure counts in all 24 pairs and increased the mean shift P90 internal flow
+time from **9.50 to 12.45 minutes**.
+
+![Output change, internal flow time and processing utilization by scenario](docs/figures/operations-comparison.png)
+
+Run the comparison and review the SQL pipeline.
+
+```sh
+uv sync --locked
+uv run --locked python -m line_calibration operations --profile quick --out results/operations-quick
+uv run --locked python -m line_calibration operations --profile full --out results/operations
+```
+
+The full run creates a SQLite database, a BI-ready run KPI CSV, a JSON scenario
+summary and one comparison chart. The quick profile writes six run rows. The
+full profile writes 72. The database holds synthetic runs and service intervals,
+and the SQL query can be executed against it on its own.
+
+[Read the engineering brief](docs/operations-brief.md) ·
+[Inspect the KPI SQL](src/line_calibration/operations_kpis.sql) ·
+[Review the full-run summary](docs/evidence/operations-scenario-summary.json) ·
+[Download the per-shift KPI CSV](docs/evidence/operations-run-kpis.csv)
+
+## Calibration study results
 
 With a 15-minute operation-log delay, the threshold policy updated **2.96 times
 per shift**, compared with **10.00** for the periodic policy. Their paired

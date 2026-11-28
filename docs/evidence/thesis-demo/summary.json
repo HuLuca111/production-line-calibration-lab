@@ -1,0 +1,391 @@
+{
+  "profile": "full",
+  "replications": 24,
+  "seeds": [
+    3000,
+    3001,
+    3002,
+    3003,
+    3004,
+    3005,
+    3006,
+    3007,
+    3008,
+    3009,
+    3010,
+    3011,
+    3012,
+    3013,
+    3014,
+    3015,
+    3016,
+    3017,
+    3018,
+    3019,
+    3020,
+    3021,
+    3022,
+    3023
+  ],
+  "example_seed": 3000,
+  "rollouts_per_forecast": 16,
+  "protocol": {
+    "delay_minutes": [
+      0,
+      5,
+      15,
+      30
+    ],
+    "buffer_capacities": [
+      3,
+      3
+    ],
+    "nominal_means": [
+      0.95,
+      1.0,
+      1.1
+    ],
+    "m2_shifted_mean": 1.4,
+    "m2_change_at": 360,
+    "service_cv": 0.3,
+    "first_origin": 120,
+    "end": 720,
+    "horizon": 30,
+    "early_origins": [
+      360,
+      390,
+      420,
+      450
+    ],
+    "period_minutes": 60,
+    "window_size": 20,
+    "minimum_new_records": 10,
+    "shift_threshold": 0.15,
+    "recovery_tolerance": 0.1,
+    "observability": "immediate state snapshot and completed M2 records with available_at < origin"
+  },
+  "primary_comparison": "Threshold early MAE at 30-minute delay minus zero delay, paired by shift",
+  "primary": {
+    "mean": 0.7044270833333334,
+    "lower": 0.44542861730369865,
+    "upper": 0.9634255493629681,
+    "n": 24
+  },
+  "by_delay_policy": [
+    {
+      "delay_minutes": 0,
+      "policy": "fixed",
+      "early_mae": {
+        "mean": 4.544270833333333,
+        "lower": 4.27579414668389,
+        "upper": 4.812747519982776,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 4.888020833333333,
+        "lower": 4.7284840703277835,
+        "upper": 5.047557596338883,
+        "n": 24
+      },
+      "mean_updates": 0.0,
+      "n_recovered": 0,
+      "recovered_fraction": 0.0,
+      "mean_recovery_minutes_if_recovered": null
+    },
+    {
+      "delay_minutes": 0,
+      "policy": "periodic",
+      "early_mae": {
+        "mean": 2.7506510416666665,
+        "lower": 2.453244347621934,
+        "upper": 3.048057735711399,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.916015625,
+        "lower": 1.7594952817832517,
+        "upper": 2.0725359682167483,
+        "n": 24
+      },
+      "mean_updates": 10.0,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 72.5
+    },
+    {
+      "delay_minutes": 0,
+      "policy": "threshold",
+      "early_mae": {
+        "mean": 1.9264322916666667,
+        "lower": 1.6009958729012408,
+        "upper": 2.2518687104320927,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.693576388888889,
+        "lower": 1.491766915552383,
+        "upper": 1.8953858622253952,
+        "n": 24
+      },
+      "mean_updates": 2.7916666666666665,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 40.0
+    },
+    {
+      "delay_minutes": 5,
+      "policy": "fixed",
+      "early_mae": {
+        "mean": 4.544270833333333,
+        "lower": 4.27579414668389,
+        "upper": 4.812747519982776,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 4.888020833333333,
+        "lower": 4.7284840703277835,
+        "upper": 5.047557596338883,
+        "n": 24
+      },
+      "mean_updates": 0.0,
+      "n_recovered": 0,
+      "recovered_fraction": 0.0,
+      "mean_recovery_minutes_if_recovered": null
+    },
+    {
+      "delay_minutes": 5,
+      "policy": "periodic",
+      "early_mae": {
+        "mean": 2.7044270833333335,
+        "lower": 2.3975153659602553,
+        "upper": 3.0113388007064117,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.9312065972222223,
+        "lower": 1.769202847099435,
+        "upper": 2.0932103473450097,
+        "n": 24
+      },
+      "mean_updates": 10.0,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 72.5
+    },
+    {
+      "delay_minutes": 5,
+      "policy": "threshold",
+      "early_mae": {
+        "mean": 1.90625,
+        "lower": 1.649511558669817,
+        "upper": 2.162988441330183,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.650607638888889,
+        "lower": 1.4484782451484048,
+        "upper": 1.8527370326293733,
+        "n": 24
+      },
+      "mean_updates": 2.7916666666666665,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 36.25
+    },
+    {
+      "delay_minutes": 15,
+      "policy": "fixed",
+      "early_mae": {
+        "mean": 4.544270833333333,
+        "lower": 4.27579414668389,
+        "upper": 4.812747519982776,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 4.888020833333333,
+        "lower": 4.7284840703277835,
+        "upper": 5.047557596338883,
+        "n": 24
+      },
+      "mean_updates": 0.0,
+      "n_recovered": 0,
+      "recovered_fraction": 0.0,
+      "mean_recovery_minutes_if_recovered": null
+    },
+    {
+      "delay_minutes": 15,
+      "policy": "periodic",
+      "early_mae": {
+        "mean": 2.6647135416666665,
+        "lower": 2.389632746548119,
+        "upper": 2.939794336785214,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.9032118055555556,
+        "lower": 1.771108223461923,
+        "upper": 2.035315387649188,
+        "n": 24
+      },
+      "mean_updates": 10.0,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 75.0
+    },
+    {
+      "delay_minutes": 15,
+      "policy": "threshold",
+      "early_mae": {
+        "mean": 2.3671875,
+        "lower": 2.1511204880504557,
+        "upper": 2.5832545119495443,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.870876736111111,
+        "lower": 1.712618485980031,
+        "upper": 2.029134986242191,
+        "n": 24
+      },
+      "mean_updates": 3.2083333333333335,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 87.5
+    },
+    {
+      "delay_minutes": 30,
+      "policy": "fixed",
+      "early_mae": {
+        "mean": 4.544270833333333,
+        "lower": 4.27579414668389,
+        "upper": 4.812747519982776,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 4.888020833333333,
+        "lower": 4.7284840703277835,
+        "upper": 5.047557596338883,
+        "n": 24
+      },
+      "mean_updates": 0.0,
+      "n_recovered": 0,
+      "recovered_fraction": 0.0,
+      "mean_recovery_minutes_if_recovered": null
+    },
+    {
+      "delay_minutes": 30,
+      "policy": "periodic",
+      "early_mae": {
+        "mean": 2.5794270833333335,
+        "lower": 2.358261488268957,
+        "upper": 2.80059267839771,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.924045138888889,
+        "lower": 1.7854302894595377,
+        "upper": 2.0626599883182406,
+        "n": 24
+      },
+      "mean_updates": 10.0,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 65.0
+    },
+    {
+      "delay_minutes": 30,
+      "policy": "threshold",
+      "early_mae": {
+        "mean": 2.630859375,
+        "lower": 2.377700591370191,
+        "upper": 2.884018158629809,
+        "n": 24
+      },
+      "post_change_mae": {
+        "mean": 1.8760850694444444,
+        "lower": 1.7131945427687785,
+        "upper": 2.0389755961201104,
+        "n": 24
+      },
+      "mean_updates": 2.75,
+      "n_recovered": 24,
+      "recovered_fraction": 1.0,
+      "mean_recovery_minutes_if_recovered": 70.0
+    }
+  ],
+  "decision": {
+    "origin": 390,
+    "horizon": 30,
+    "m2_duration_factor": 0.8571428571428571,
+    "rollouts_per_arm": 128,
+    "reference": "Gamma forecast model with known synthetic-generator means",
+    "reference_gain": {
+      "mean": 2.890625,
+      "lower": 2.854252119959104,
+      "upper": 2.926997880040896,
+      "n": 24
+    },
+    "by_delay": [
+      {
+        "delay_minutes": 0,
+        "gain": {
+          "mean": 2.7985026041666665,
+          "lower": 2.668795040765399,
+          "upper": 2.928210167567934,
+          "n": 24
+        },
+        "error_vs_reference": {
+          "mean": -0.09212239583333333,
+          "lower": -0.20322199827738935,
+          "upper": 0.018977206610722677,
+          "n": 24
+        }
+      },
+      {
+        "delay_minutes": 5,
+        "gain": {
+          "mean": 2.6966145833333335,
+          "lower": 2.528999870577927,
+          "upper": 2.86422929608874,
+          "n": 24
+        },
+        "error_vs_reference": {
+          "mean": -0.19401041666666666,
+          "lower": -0.3493258817628846,
+          "upper": -0.03869495157044875,
+          "n": 24
+        }
+      },
+      {
+        "delay_minutes": 15,
+        "gain": {
+          "mean": 1.7333984375,
+          "lower": 1.402093830361699,
+          "upper": 2.064703044638301,
+          "n": 24
+        },
+        "error_vs_reference": {
+          "mean": -1.1572265625,
+          "lower": -1.487903592974006,
+          "upper": -0.8265495320259938,
+          "n": 24
+        }
+      },
+      {
+        "delay_minutes": 30,
+        "gain": {
+          "mean": 0.4671223958333333,
+          "lower": 0.3576877537508521,
+          "upper": 0.5765570379158145,
+          "n": 24
+        },
+        "error_vs_reference": {
+          "mean": -2.4235026041666665,
+          "lower": -2.5349848559454564,
+          "upper": -2.3120203523878766,
+          "n": 24
+        }
+      }
+    ]
+  }
+}

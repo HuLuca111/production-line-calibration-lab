@@ -25,3 +25,30 @@ def test_forecast_is_reproducible_and_leaves_snapshot_unchanged():
     assert len(first) == 8
     assert all(count > 0 for count in first)
     assert snapshot.queues == ((2,),)
+
+
+def test_future_means_change_new_service_without_changing_in_progress_residuals(monkeypatch):
+    import line_calibration.forecast as forecast_module
+
+    snapshot = Snapshot(
+        0.0,
+        (MachineState(Status.PROCESSING, 1, 0.4), MachineState(Status.IDLE)),
+        ((),),
+        2,
+    )
+    sampled_residuals = []
+    sample_residuals = forecast_module.remaining_service_times
+
+    def capture_residuals(*args, **kwargs):
+        residuals = sample_residuals(*args, **kwargs)
+        sampled_residuals.append(residuals.copy())
+        return residuals
+
+    monkeypatch.setattr(forecast_module, "remaining_service_times", capture_residuals)
+    baseline = forecast_completions(snapshot, (1,), (1.0, 1.0), 5.0, 1, seed=7)
+    faster_future_station = forecast_completions(
+        snapshot, (1,), (1.0, 1.0), 5.0, 1, seed=7, future_means=(1.0, 0.1)
+    )
+
+    assert np.array_equal(sampled_residuals[0], sampled_residuals[1])
+    assert faster_future_station[0] > baseline[0]

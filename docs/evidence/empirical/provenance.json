@@ -1,0 +1,49 @@
+{
+  "citation": "David, Gabriel Augusto; Monson, Paulo Monteiro de Carvalho; Soares Junior, Cristiano (2026). Industrial Production Time-Series Dataset from a Beverage Bottling Line. Version 1.0. Zenodo. https://doi.org/10.5281/zenodo.18146866",
+  "license": {
+    "name": "Creative Commons Attribution 4.0 International",
+    "url": "https://creativecommons.org/licenses/by/4.0/",
+    "applies_to": [
+      "production_raw.xlsx",
+      "hourly_production.csv"
+    ],
+    "changes": "processed_hourly only; combine Excel serial dates and integer starting hours into ISO timestamps; retain all source quantities including zeros; no filling, smoothing, resampling, or unit conversion"
+  },
+  "metadata_url": "https://zenodo.org/api/records/18146866",
+  "download_url": "https://zenodo.org/api/records/18146866/files/production_raw.xlsx/content",
+  "retrieved_date": "2026-11-28",
+  "files": {
+    "production_raw.xlsx": {
+      "bytes": 128423,
+      "sha256": "0b1680dc522a74eb2f88e3e9881be44432eb73de2cd555084f5a8243923a359c"
+    },
+    "hourly_production.csv": {
+      "bytes": 6451,
+      "sha256": "e88d0d4195b31875f5eb984676c1a148118d1f12c96dc4973f173a90bef25b39"
+    },
+    "beverage-source-metadata.json": {
+      "bytes": 6657,
+      "sha256": "39d640d31623f9d1382863340c6cf8bfbc6bb5fee88f4a6e7315fcf900d4b0ae"
+    }
+  },
+  "source_workbook_provider_md5": "d9c095d5eba8706ac7dda92af63f5c35",
+  "source_worksheet": "processed_hourly",
+  "original_fields": [
+    "date",
+    "hour_start",
+    "hour_end",
+    "production_gallons"
+  ],
+  "extract_fields": [
+    "interval_start",
+    "production_gallons"
+  ],
+  "rows": 272,
+  "recorded_zero_rows": 28,
+  "calendar_days_with_rows": 56,
+  "quantity_sum": 60692,
+  "missing_hours": "unknown; absent rows are not imputed as zero",
+  "timestamps": "source timezone unspecified; preserve naive source-local hours",
+  "observation_boundary": "one-hour total becomes visible only at interval_end + experimentally imposed delay; no ingestion timestamps observed",
+  "claim_boundary": "external recorded-output replay of forecasting baselines; does not validate synthetic DES or measured real ingestion latency"
+}
