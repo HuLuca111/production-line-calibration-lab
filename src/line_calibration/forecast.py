@@ -33,8 +33,13 @@ def forecast_completions(
     horizon: float,
     rollouts: int,
     seed: int,
+    *,
+    future_means: tuple[float, ...] | None = None,
 ) -> tuple[int, ...]:
     """Forecast counts in [snapshot.time, snapshot.time + horizon) with shared inputs."""
+    if future_means is None:
+        future_means = means
+
     residual_seed, *rollout_seeds = np.random.SeedSequence(seed).spawn(rollouts + 1)
     residual_rng = np.random.default_rng(residual_seed)
     residuals = {
@@ -50,7 +55,11 @@ def forecast_completions(
         station_rngs = [np.random.default_rng(stream) for stream in rollout_seed.spawn(len(means))]
 
         def duration(station: int, _: float) -> float:
-            return float(station_rngs[station].gamma(GAMMA_SHAPE, means[station] / GAMMA_SHAPE))
+            return float(
+                station_rngs[station].gamma(
+                    GAMMA_SHAPE, future_means[station] / GAMMA_SHAPE
+                )
+            )
 
         def remaining(station: int, _: float) -> float:
             return float(residuals[station][index])

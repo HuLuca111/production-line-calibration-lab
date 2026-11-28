@@ -28,6 +28,9 @@ def main() -> None:
     operations = commands.add_parser("operations", help="run and compare operations scenarios")
     operations.add_argument("--profile", choices=("quick", "full"), default="full")
     operations.add_argument("--out", type=Path, default=Path("results/operations"))
+    thesis = commands.add_parser("thesis-demo", help="evaluate forecast sensitivity to log delay")
+    thesis.add_argument("--profile", choices=("quick", "full"), default="full")
+    thesis.add_argument("--out", type=Path, default=Path("results/thesis-demo"))
     args = parser.parse_args()
 
     if args.command == "demo":
@@ -38,6 +41,18 @@ def main() -> None:
         from line_calibration.operations import run_operations
 
         run_operations(args.out, args.profile)
+        print(f"Results written to {args.out.resolve()}")
+        return
+
+    if args.command == "thesis-demo":
+        from line_calibration.thesis_demo import run_thesis_demo
+
+        report = run_thesis_demo(args.out, args.profile, show_progress=True)
+        contrast = report["primary"]
+        print(
+            f"Early threshold MAE, 30 min delay minus immediate: {contrast['mean']:+.3f} parts per 30 min "
+            f"(95% CI {contrast['lower']:+.3f} to {contrast['upper']:+.3f}; n={contrast['n']})"
+        )
         print(f"Results written to {args.out.resolve()}")
         return
 

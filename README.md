@@ -5,6 +5,28 @@ discrete-event simulation and SQL to compare two production options. It also
 contains a reproducible calibration study on forecasting output from delayed
 operation logs.
 
+## Thesis demo on delayed operation logs
+
+Replay the same synthetic shifts at four log delays, measure early forecast
+errors after M2 slows, and examine how the available data change the estimated
+gain from shortening new M2 operations. The experiment assumes immediate
+visibility of the machine and buffer state.
+
+```sh
+uv run --locked python -m line_calibration thesis-demo --profile quick --out results/thesis-demo-quick
+uv run --locked python -m line_calibration thesis-demo --profile full --out results/thesis-demo
+```
+
+The quick profile exports 24 shift-policy rows for a local smoke test. The
+full profile exports 288 and uses a separate set of seeds. Both export
+individual forecasts, paired action comparisons, an example M2 log and update
+trace, a JSON summary, and a figure.
+
+[One-page thesis brief](docs/thesis-demo-brief.md) ·
+[Five-minute walkthrough](docs/thesis-demo-walkthrough.md) ·
+[Experiment protocol](docs/thesis-demo-protocol.md) ·
+[Reading notes](docs/thesis-demo-reading.md)
+
 ## Production operations case
 
 Across 24 paired simulated shifts, a shorter M2 processing time raised throughput

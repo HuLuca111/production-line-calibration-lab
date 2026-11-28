@@ -24,7 +24,7 @@ from line_calibration.calibration import (
     observed_before,
 )
 from line_calibration.forecast import SERVICE_CV, forecast_completions
-from line_calibration.line import Line
+from line_calibration.line import Line, Snapshot
 
 CAPACITIES = (3, 3)
 NOMINAL_MEANS = (0.95, 1.0, 1.10)
@@ -110,7 +110,13 @@ def truth_service_sampler(
     return duration
 
 
-def run_trial(scenario: Scenario, seed: int, rollouts: int) -> tuple[list[ForecastRow], list[Measurement]]:
+def run_trial(
+    scenario: Scenario,
+    seed: int,
+    rollouts: int,
+    *,
+    snapshots: dict[int, Snapshot] | None = None,
+) -> tuple[list[ForecastRow], list[Measurement]]:
     """Replay one shift, forecast from available data, then score the stored forecasts."""
     forecast_rng = np.random.default_rng(np.random.SeedSequence(seed).spawn(1)[0])
     truth = Line(CAPACITIES, truth_service_sampler(seed, scenario.change_at))
@@ -122,6 +128,8 @@ def run_trial(scenario: Scenario, seed: int, rollouts: int) -> tuple[list[Foreca
         _append_measurements(truth, measurements, scenario.delay)
         visible = observed_before(measurements, origin)
         snapshot = truth.snapshot()
+        if snapshots is not None:
+            snapshots[origin] = snapshot
         paired_seed = int(forecast_rng.integers(0, 2**63))
         for policy in policies:
             previous_updates = policy.update_count
@@ -146,7 +154,7 @@ def _append_measurements(line: Line, records: list[Measurement], delay: int) -> 
     )
 
 
-def _summarize_run(rows: list[ForecastRow], scenario: Scenario, seed: int) -> list[RunMetrics]:
+def summarize_run(rows: list[ForecastRow], scenario: Scenario, seed: int) -> list[RunMetrics]:
     runs = []
     for policy in Policy:
         policy_rows = [row for row in rows if row.policy == policy]
@@ -234,7 +242,7 @@ def run_study(output: Path, profile: str = "full", *, show_progress: bool = Fals
         for seed in seeds:
             rows, measurements = run_trial(scenario, seed, rollouts)
             forecasts.extend(rows)
-            runs.extend(_summarize_run(rows, scenario, seed))
+            runs.extend(summarize_run(rows, scenario, seed))
             if scenario.name == "drift_delayed" and seed == seeds[0]:
                 write_csv(output / "example-operation-log.csv", (asdict(event) for event in measurements))
 
