@@ -1,0 +1,28 @@
+{
+  "source": "https://zenodo.org/records/7958478",
+  "production_runs": 9,
+  "events_including_key_initializations": 125,
+  "decision_times": 116,
+  "receipt_times": "imposed synthetic, not onsite latency",
+  "state_semantics": "workflow activity start/done, not physical completion or scanner validation",
+  "scenarios": [
+    {
+      "delay_seconds": 0,
+      "key_decisions": 564,
+      "unknown_key_decisions": 0,
+      "workflow_state_disagreements": 0
+    },
+    {
+      "delay_seconds": 5,
+      "key_decisions": 564,
+      "unknown_key_decisions": 18,
+      "workflow_state_disagreements": 118
+    },
+    {
+      "delay_seconds": 30,
+      "key_decisions": 564,
+      "unknown_key_decisions": 54,
+      "workflow_state_disagreements": 170
+    }
+  ]
+}

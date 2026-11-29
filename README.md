@@ -14,6 +14,12 @@ rank station completions against machine and buffer states.
 
 ![Paired change in decision loss by priority stream for four production scenarios](docs/figures/decision-priority.png)
 
+**Follow-up validation.** Real receipt clocks from a public machine-data service,
+nine explicitly keyed production runs and 18 physical CNC trials test three
+different assumptions behind the simulation. A separate independent seed bank
+estimates how much extra one telemetry stream could cost before its decision
+advantage disappears. [Evidence and limits](docs/validation-followup.md)
+
 | Explore | What you can inspect |
 |---|---|
 | [Decision study and full results](docs/evidence/decision-full/report.md) · [Frozen design](docs/decision-study.md) | Four conditions, three actions, a simulation chooser and a transparent capacity rule. Inspect the information delivered at every decision. |

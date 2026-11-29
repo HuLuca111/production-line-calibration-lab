@@ -1,0 +1,3206 @@
+{
+  "endpoint": "https://demo.mtconnect.org/Mazak/current",
+  "retained_kinds": [
+    "Execution",
+    "Load",
+    "PathFeedrate",
+    "Position",
+    "RotaryVelocity",
+    "SpindleSpeed"
+  ],
+  "interval_after_read_s": 2.0,
+  "polls": [
+    {
+      "poll": 1,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:05:58.125656+00:00",
+      "received_utc": "2026-11-29T02:05:58.565597+00:00",
+      "request_elapsed_ms": 438.0,
+      "created_utc": "2026-11-29T02:05:59.174007+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:05:59 GMT",
+      "body_bytes": 17965,
+      "body_sha256": "c7ad0284113d25810353ea397367fcf66b2f2934a6249f76b6c75168241e8d61",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185319746,
+          "event_utc": "2026-11-29T02:05:58.586784+00:00",
+          "value": "17.974014344"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185319754,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-457.206858"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185319752,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "13"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185319755,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24.31415"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185319758,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-307.997098"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185319756,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "6"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185319759,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "29.87802"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185319762,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-386.186172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185319760,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185319763,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-42.7355"
+        }
+      ]
+    },
+    {
+      "poll": 2,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:00.571306+00:00",
+      "received_utc": "2026-11-29T02:06:00.935618+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:01.529911+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:01 GMT",
+      "body_bytes": 17972,
+      "body_sha256": "6a6f3fe254733420f01580e141de0cc3b38f33dca3c7322094bbed523f1b66b2",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185319839,
+          "event_utc": "2026-11-29T02:06:01.203295+00:00",
+          "value": "57.503299776"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185319843,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "-458.254608"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185319841,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "18"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185319844,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "14.963267"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185319847,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "-308.990238"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185319845,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "21"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185319848,
+          "event_utc": "2026-11-29T02:06:01.404639+00:00",
+          "value": "41.330626"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185319762,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-386.186172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185319760,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185319763,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-42.7355"
+        }
+      ]
+    },
+    {
+      "poll": 3,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:02.936985+00:00",
+      "received_utc": "2026-11-29T02:06:03.286873+00:00",
+      "request_elapsed_ms": 343.0,
+      "created_utc": "2026-11-29T02:06:03.887895+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:03 GMT",
+      "body_bytes": 17970,
+      "body_sha256": "35a54a39905a7dded361d23e2967fff8115d68aefb173c4113e754e8ee4d1499",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185319933,
+          "event_utc": "2026-11-29T02:06:03.619343+00:00",
+          "value": "25.318553884"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185319943,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "-485.534716"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185319941,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "6"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185319944,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "63.937388"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185319947,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "-338.643341"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185319945,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "16"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185319948,
+          "event_utc": "2026-11-29T02:06:03.820411+00:00",
+          "value": "-5.700141"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185319762,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-386.186172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185319760,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185319763,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-42.7355"
+        }
+      ]
+    },
+    {
+      "poll": 4,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:05.291562+00:00",
+      "received_utc": "2026-11-29T02:06:05.646047+00:00",
+      "request_elapsed_ms": 360.0,
+      "created_utc": "2026-11-29T02:06:06.250114+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:06 GMT",
+      "body_bytes": 17972,
+      "body_sha256": "2d745036cd2841df0145b81f6821e8052472ff58ea9e7129cc72a2b43fae1a1b",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320019,
+          "event_utc": "2026-11-29T02:06:05.833308+00:00",
+          "value": "91.728430716"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320029,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "-503.665871"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320027,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320030,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "68.474209"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320033,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "-341.099902"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320031,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320034,
+          "event_utc": "2026-11-29T02:06:06.235396+00:00",
+          "value": "-27.793442"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185319762,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-386.186172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185319760,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185319763,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "-42.7355"
+        }
+      ]
+    },
+    {
+      "poll": 5,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:07.651600+00:00",
+      "received_utc": "2026-11-29T02:06:08.005535+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:08.596567+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:08 GMT",
+      "body_bytes": 17955,
+      "body_sha256": "be0e03c3fc533d797feb6425b7b20aa0dd85140dd789ed30d246e1ac678825c3",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320152,
+          "event_utc": "2026-11-29T02:06:08.449680+00:00",
+          "value": "595.30985332"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320127,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "-453.133206"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320099,
+          "event_utc": "2026-11-29T02:06:07.644248+00:00",
+          "value": "3"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320128,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "37.402008"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320131,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "-312.401966"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320103,
+          "event_utc": "2026-11-29T02:06:07.644248+00:00",
+          "value": "2"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320132,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "24.606758"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320135,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "-369.485799"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185319760,
+          "event_utc": "2026-11-29T02:05:58.990742+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320136,
+          "event_utc": "2026-11-29T02:06:08.248447+00:00",
+          "value": "-26.035"
+        }
+      ]
+    },
+    {
+      "poll": 6,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:10.007167+00:00",
+      "received_utc": "2026-11-29T02:06:10.353603+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:10.949321+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:10 GMT",
+      "body_bytes": 17962,
+      "body_sha256": "b471da43657a7cb6b8fde3b51309dc4653e65a5aacad61ffae57811a3d566c62",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320248,
+          "event_utc": "2026-11-29T02:06:10.862744+00:00",
+          "value": "21.910856864"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320236,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "-437.642254"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320234,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320237,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "13.53058"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320240,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "-290.120324"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320238,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "11"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320241,
+          "event_utc": "2026-11-29T02:06:10.661642+00:00",
+          "value": "41.410636"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 7,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:12.355336+00:00",
+      "received_utc": "2026-11-29T02:06:12.709499+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:13.314751+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:13 GMT",
+      "body_bytes": 17962,
+      "body_sha256": "eca694955c52a96ee6111a872139063da423df07282264c6a5745e15185bf1a8",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320334,
+          "event_utc": "2026-11-29T02:06:13.278242+00:00",
+          "value": "50.789501672"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320327,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "-476.614871"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320325,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "16"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320328,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "46.56836"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320331,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "-326.362695"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320329,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "15"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320332,
+          "event_utc": "2026-11-29T02:06:13.077098+00:00",
+          "value": "6.280658"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 8,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:14.715113+00:00",
+      "received_utc": "2026-11-29T02:06:15.078571+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:15.675796+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:15 GMT",
+      "body_bytes": 17966,
+      "body_sha256": "f2d3d04195720f584f2494324b658ebe929bc8d7e31c43d7694b04e0f79a7961",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320405,
+          "event_utc": "2026-11-29T02:06:15.291957+00:00",
+          "value": "50.789501672"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320394,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "-455.083418"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320392,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "12"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320395,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "24.099901"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320398,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "-294.187372"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320396,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "17"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320399,
+          "event_utc": "2026-11-29T02:06:15.090786+00:00",
+          "value": "17.567275"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 9,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:17.083470+00:00",
+      "received_utc": "2026-11-29T02:06:17.445571+00:00",
+      "request_elapsed_ms": 360.0,
+      "created_utc": "2026-11-29T02:06:18.041064+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:18 GMT",
+      "body_bytes": 17963,
+      "body_sha256": "3f5f5137044cfca89030d235770cc127f9111986a83208e24ab8088af8164b46",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320484,
+          "event_utc": "2026-11-29T02:06:17.704819+00:00",
+          "value": "50.789501672"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320476,
+          "event_utc": "2026-11-29T02:06:17.503743+00:00",
+          "value": "-473.81033"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320459,
+          "event_utc": "2026-11-29T02:06:17.101237+00:00",
+          "value": "14"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320477,
+          "event_utc": "2026-11-29T02:06:17.503743+00:00",
+          "value": "51.218719"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320480,
+          "event_utc": "2026-11-29T02:06:17.503743+00:00",
+          "value": "-330.873354"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320478,
+          "event_utc": "2026-11-29T02:06:17.503743+00:00",
+          "value": "13"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320481,
+          "event_utc": "2026-11-29T02:06:17.503743+00:00",
+          "value": "9.226804"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 10,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:19.448319+00:00",
+      "received_utc": "2026-11-29T02:06:19.803309+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:20.402995+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:20 GMT",
+      "body_bytes": 17962,
+      "body_sha256": "ed78274a113bc884ed287a58cb4da8adeac7c4868554b5f735c79b3b6d2b3d4e",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320534,
+          "event_utc": "2026-11-29T02:06:19.314077+00:00",
+          "value": "50.789501672"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320555,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "-458.744447"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320553,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "14"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320556,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "24.19604"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320559,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "-292.414325"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320557,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "16"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320560,
+          "event_utc": "2026-11-29T02:06:19.918442+00:00",
+          "value": "12.366498"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 11,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:21.804061+00:00",
+      "received_utc": "2026-11-29T02:06:22.169104+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:22.766684+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:22 GMT",
+      "body_bytes": 17965,
+      "body_sha256": "e357ac1fa5899b345284576532bcc3595485570193f7b3cd5f6d5743dd0a27ad",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320649,
+          "event_utc": "2026-11-29T02:06:22.735893+00:00",
+          "value": "50.789501672"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320634,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "-483.156768"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320632,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "11"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320635,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "61.353573"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320638,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "-340.632288"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320636,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "13"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320639,
+          "event_utc": "2026-11-29T02:06:22.333393+00:00",
+          "value": "-0.815975"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320217,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-386.313172"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320215,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320218,
+          "event_utc": "2026-11-29T02:06:10.058950+00:00",
+          "value": "-42.8625"
+        }
+      ]
+    },
+    {
+      "poll": 12,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:24.170343+00:00",
+      "received_utc": "2026-11-29T02:06:24.511071+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:25.111197+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:25 GMT",
+      "body_bytes": 17971,
+      "body_sha256": "107e7d6da1770b6925acf21b7dbf19b8aefdd569481ace22fb0a9aa01acefddb",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185316777,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185316751,
+          "event_utc": "2026-11-29T02:04:44.138942+00:00",
+          "value": "10000"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320715,
+          "event_utc": "2026-11-29T02:06:24.546726+00:00",
+          "value": "12.301574584"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320671,
+          "event_utc": "2026-11-29T02:06:23.339857+00:00",
+          "value": "-452.97852"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320693,
+          "event_utc": "2026-11-29T02:06:23.942991+00:00",
+          "value": "2"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320717,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-242.978432"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320674,
+          "event_utc": "2026-11-29T02:06:23.339857+00:00",
+          "value": "-312.568082"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320696,
+          "event_utc": "2026-11-29T02:06:23.942991+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320718,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-37.568124"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320721,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-248.155841"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320719,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "43"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320722,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-242.295299"
+        }
+      ]
+    },
+    {
+      "poll": 13,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:26.512547+00:00",
+      "received_utc": "2026-11-29T02:06:26.855766+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:27.456441+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:27 GMT",
+      "body_bytes": 17924,
+      "body_sha256": "e844d352a469b363bae87025491162d45df86991f099be4c748d9f0f05473eb6",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320783,
+          "event_utc": "2026-11-29T02:06:27.369375+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320782,
+          "event_utc": "2026-11-29T02:06:27.369375+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320750,
+          "event_utc": "2026-11-29T02:06:25.552344+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320671,
+          "event_utc": "2026-11-29T02:06:23.339857+00:00",
+          "value": "-452.97852"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320693,
+          "event_utc": "2026-11-29T02:06:23.942991+00:00",
+          "value": "2"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320717,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-242.978432"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320674,
+          "event_utc": "2026-11-29T02:06:23.339857+00:00",
+          "value": "-312.568082"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320696,
+          "event_utc": "2026-11-29T02:06:23.942991+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320718,
+          "event_utc": "2026-11-29T02:06:24.747954+00:00",
+          "value": "-37.568124"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320738,
+          "event_utc": "2026-11-29T02:06:25.351144+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320736,
+          "event_utc": "2026-11-29T02:06:25.351144+00:00",
+          "value": "31"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320739,
+          "event_utc": "2026-11-29T02:06:25.351144+00:00",
+          "value": "5.860542"
+        }
+      ]
+    },
+    {
+      "poll": 14,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:28.857655+00:00",
+      "received_utc": "2026-11-29T02:06:29.222681+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:29.822060+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:29 GMT",
+      "body_bytes": 17926,
+      "body_sha256": "17f78705a90f33b6ea5c41e99b06d23cdd62c31579fcb355b46bae2ecabfb5fe",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320831,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320830,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320836,
+          "event_utc": "2026-11-29T02:06:28.576668+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320816,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-650.01013"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320814,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "2"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320817,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-440.010042"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320821,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-375.104152"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320819,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320822,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-100.104194"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320826,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-130.186938"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320824,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "23"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320827,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-124.326396"
+        }
+      ]
+    },
+    {
+      "poll": 15,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:31.223694+00:00",
+      "received_utc": "2026-11-29T02:06:31.607892+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:32.200771+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:32 GMT",
+      "body_bytes": 17931,
+      "body_sha256": "fc0a032c6afa63ebb41bb3f400384c5f32cf79a648a31025cd012e4fb3c66e3d",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185316722,
+          "event_utc": "2026-11-29T02:04:43.535760+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320831,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320893,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "8.595"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320880,
+          "event_utc": "2026-11-29T02:06:31.990977+00:00",
+          "value": "517.233376504"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320816,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-650.01013"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320887,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "13"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320817,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-440.010042"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320821,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-375.104152"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320819,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320822,
+          "event_utc": "2026-11-29T02:06:28.375020+00:00",
+          "value": "-100.104194"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320889,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320888,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "26"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320890,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "5.860542"
+        }
+      ]
+    },
+    {
+      "poll": 16,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:33.609419+00:00",
+      "received_utc": "2026-11-29T02:06:33.952793+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:34.551367+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:34 GMT",
+      "body_bytes": 17967,
+      "body_sha256": "522cb29b46bb7bdc43569598c71b93e1138673c7843853d07d3c341f2f6af81d",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185320951,
+          "event_utc": "2026-11-29T02:06:34.427991+00:00",
+          "value": "47.060084188"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320938,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "-470.390728"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320936,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "182"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320939,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "38.033452"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320943,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "-318.642746"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320941,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "30"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320944,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "25.194006"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185320889,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185320888,
+          "event_utc": "2026-11-29T02:06:32.192521+00:00",
+          "value": "26"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185320946,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "389.56234"
+        }
+      ]
+    },
+    {
+      "poll": 17,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:35.953525+00:00",
+      "received_utc": "2026-11-29T02:06:36.330198+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:36.927382+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:36 GMT",
+      "body_bytes": 17962,
+      "body_sha256": "8675229bd0cea0f022992aba23535b36471522835a4633afe052e2eebd759e62",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321024,
+          "event_utc": "2026-11-29T02:06:36.841372+00:00",
+          "value": "32.84935264"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185320958,
+          "event_utc": "2026-11-29T02:06:34.629085+00:00",
+          "value": "-452.545958"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185320990,
+          "event_utc": "2026-11-29T02:06:35.635628+00:00",
+          "value": "0"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185320939,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "38.033452"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185320962,
+          "event_utc": "2026-11-29T02:06:34.629085+00:00",
+          "value": "-313.03341"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185320960,
+          "event_utc": "2026-11-29T02:06:34.629085+00:00",
+          "value": "2"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185320944,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "25.194006"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321018,
+          "event_utc": "2026-11-29T02:06:36.640343+00:00",
+          "value": "-402.71065"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321016,
+          "event_utc": "2026-11-29T02:06:36.640343+00:00",
+          "value": "27"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321006,
+          "event_utc": "2026-11-29T02:06:36.037706+00:00",
+          "value": "-26.508964"
+        }
+      ]
+    },
+    {
+      "poll": 18,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:38.331338+00:00",
+      "received_utc": "2026-11-29T02:06:38.679061+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:39.278986+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:39 GMT",
+      "body_bytes": 17967,
+      "body_sha256": "6704278201ba82da131098dfc1a5231e5118250073b3d5e611a31167f5de4e8e",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321118,
+          "event_utc": "2026-11-29T02:06:39.256673+00:00",
+          "value": "131.579436612"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321108,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "-461.26654"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321106,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "25"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321109,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "31.120715"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321112,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "-286.818324"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321110,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "26"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321113,
+          "event_utc": "2026-11-29T02:06:39.054520+00:00",
+          "value": "-2.394966"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321038,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "-423.000932"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321036,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321039,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "-30.95625"
+        }
+      ]
+    },
+    {
+      "poll": 19,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:40.680611+00:00",
+      "received_utc": "2026-11-29T02:06:41.025613+00:00",
+      "request_elapsed_ms": 344.0,
+      "created_utc": "2026-11-29T02:06:41.624609+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:41 GMT",
+      "body_bytes": 17976,
+      "body_sha256": "70c1800896d3f46a06cbc1ff371d23854dd50b883fdff7b9e659bb1f523baa92",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321187,
+          "event_utc": "2026-11-29T02:06:41.268674+00:00",
+          "value": "103.466994488"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321176,
+          "event_utc": "2026-11-29T02:06:41.066544+00:00",
+          "value": "-481.003356"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321174,
+          "event_utc": "2026-11-29T02:06:41.066544+00:00",
+          "value": "12"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321177,
+          "event_utc": "2026-11-29T02:06:41.066544+00:00",
+          "value": "61.753877"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321179,
+          "event_utc": "2026-11-29T02:06:41.066544+00:00",
+          "value": "-346.425012"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321162,
+          "event_utc": "2026-11-29T02:06:40.664330+00:00",
+          "value": "15"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321180,
+          "event_utc": "2026-11-29T02:06:41.066544+00:00",
+          "value": "7.146417"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321038,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "-423.000932"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321036,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321039,
+          "event_utc": "2026-11-29T02:06:37.042457+00:00",
+          "value": "-30.95625"
+        }
+      ]
+    },
+    {
+      "poll": 20,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:43.029271+00:00",
+      "received_utc": "2026-11-29T02:06:43.397257+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:43.999505+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:44 GMT",
+      "body_bytes": 17975,
+      "body_sha256": "37988fbbf79287242ef429983db2e12cd6f93a27cae9874123b4aeb05da3e5d5",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321285,
+          "event_utc": "2026-11-29T02:06:43.684128+00:00",
+          "value": "90.966461196"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321273,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "-443.228603"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321271,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "38"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321274,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "14.906879"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321277,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "-310.614695"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321275,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "34"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321278,
+          "event_utc": "2026-11-29T02:06:43.482996+00:00",
+          "value": "56.779287"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321259,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "-425.382182"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321257,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "23"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321260,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "-33.3375"
+        }
+      ]
+    },
+    {
+      "poll": 21,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:45.402574+00:00",
+      "received_utc": "2026-11-29T02:06:45.810004+00:00",
+      "request_elapsed_ms": 406.0,
+      "created_utc": "2026-11-29T02:06:46.398262+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:46 GMT",
+      "body_bytes": 17974,
+      "body_sha256": "cf2245a2375626b6310d9cd52056e702f15a2e20370dc89a8e8b330311a1e01d",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321381,
+          "event_utc": "2026-11-29T02:06:46.100374+00:00",
+          "value": "45.976394204"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321371,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "-513.246751"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321369,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "17"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321372,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "74.67092"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321375,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "-347.294454"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321373,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "9"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321376,
+          "event_utc": "2026-11-29T02:06:45.898217+00:00",
+          "value": "-25.271857"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321259,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "-425.382182"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321257,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "23"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321260,
+          "event_utc": "2026-11-29T02:06:43.079611+00:00",
+          "value": "-33.3375"
+        }
+      ]
+    },
+    {
+      "poll": 22,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:47.814720+00:00",
+      "received_utc": "2026-11-29T02:06:48.175675+00:00",
+      "request_elapsed_ms": 359.0,
+      "created_utc": "2026-11-29T02:06:48.774418+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:48 GMT",
+      "body_bytes": 17961,
+      "body_sha256": "e03811bea1bf352ca61bb4233967af91640fd9078be89c3586f48dcdd15b9c3e",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321514,
+          "event_utc": "2026-11-29T02:06:48.719471+00:00",
+          "value": "2.776955584"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321493,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "-453.235314"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321491,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "3"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321494,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "37.292026"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321498,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "-312.291984"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321496,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "6"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321499,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "24.50465"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321503,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "-422.565322"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321501,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "29"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321504,
+          "event_utc": "2026-11-29T02:06:48.518109+00:00",
+          "value": "-35.605339"
+        }
+      ]
+    },
+    {
+      "poll": 23,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:50.180861+00:00",
+      "received_utc": "2026-11-29T02:06:50.550868+00:00",
+      "request_elapsed_ms": 375.0,
+      "created_utc": "2026-11-29T02:06:51.147039+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:51 GMT",
+      "body_bytes": 17966,
+      "body_sha256": "b96f052bc8b55cae8343b88fd5e590abc28ccb80576d10f7306f9cb15f78c6f3",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321613,
+          "event_utc": "2026-11-29T02:06:51.134146+00:00",
+          "value": "39.275295592"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321601,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "-493.262793"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321599,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "4"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321602,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "50.738151"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321605,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "-320.998596"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321603,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "3"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321606,
+          "event_utc": "2026-11-29T02:06:50.932880+00:00",
+          "value": "-20.112609"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321528,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "-427.763432"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321526,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321529,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "-35.71875"
+        }
+      ]
+    },
+    {
+      "poll": 24,
+      "instance_id": "1791887049",
+      "request_utc": "2026-11-29T02:06:52.552550+00:00",
+      "received_utc": "2026-11-29T02:06:52.945712+00:00",
+      "request_elapsed_ms": 391.0,
+      "created_utc": "2026-11-29T02:06:53.542848+00:00",
+      "http_date": "Sun, 29 Nov 2026 02:06:53 GMT",
+      "body_bytes": 17977,
+      "body_sha256": "ee1c1fb714705853c792fa0dac8670d15907e427d7022c09283e1a8e3401dafb",
+      "observations": [
+        {
+          "device": "Mazak",
+          "item": "Bload",
+          "kind": "Load",
+          "sequence": 185320908,
+          "event_utc": "2026-11-29T02:06:32.795594+00:00",
+          "value": "33"
+        },
+        {
+          "device": "Mazak",
+          "item": "Sload",
+          "kind": "Load",
+          "sequence": 185320948,
+          "event_utc": "2026-11-29T02:06:34.226876+00:00",
+          "value": "1"
+        },
+        {
+          "device": "Mazak",
+          "item": "Srpm",
+          "kind": "RotaryVelocity",
+          "sequence": 185320922,
+          "event_utc": "2026-11-29T02:06:33.599521+00:00",
+          "value": "10500"
+        },
+        {
+          "device": "Mazak",
+          "item": "Cload",
+          "kind": "Load",
+          "sequence": 185316772,
+          "event_utc": "2026-11-29T02:04:44.711110+00:00",
+          "value": "7"
+        },
+        {
+          "device": "Mazak",
+          "item": "Fact",
+          "kind": "PathFeedrate",
+          "sequence": 185321690,
+          "event_utc": "2026-11-29T02:06:53.146207+00:00",
+          "value": "34.686545816"
+        },
+        {
+          "device": "Mazak",
+          "item": "execution",
+          "kind": "Execution",
+          "sequence": 185094701,
+          "event_utc": "2026-11-29T00:46:33.846616+00:00",
+          "value": "ACTIVE"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xabs",
+          "kind": "Position",
+          "sequence": 185321678,
+          "event_utc": "2026-11-29T02:06:52.945124+00:00",
+          "value": "-462.543398"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xload",
+          "kind": "Load",
+          "sequence": 185321676,
+          "event_utc": "2026-11-29T02:06:52.945124+00:00",
+          "value": "17"
+        },
+        {
+          "device": "Mazak",
+          "item": "Xpos",
+          "kind": "Position",
+          "sequence": 185321679,
+          "event_utc": "2026-11-29T02:06:52.945124+00:00",
+          "value": "40.715946"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yabs",
+          "kind": "Position",
+          "sequence": 185321681,
+          "event_utc": "2026-11-29T02:06:52.945124+00:00",
+          "value": "-327.885171"
+        },
+        {
+          "device": "Mazak",
+          "item": "Yload",
+          "kind": "Load",
+          "sequence": 185321663,
+          "event_utc": "2026-11-29T02:06:52.542872+00:00",
+          "value": "20"
+        },
+        {
+          "device": "Mazak",
+          "item": "Ypos",
+          "kind": "Position",
+          "sequence": 185321682,
+          "event_utc": "2026-11-29T02:06:52.945124+00:00",
+          "value": "28.257246"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zabs",
+          "kind": "Position",
+          "sequence": 185321528,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "-427.763432"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zload",
+          "kind": "Load",
+          "sequence": 185321526,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "24"
+        },
+        {
+          "device": "Mazak",
+          "item": "Zpos",
+          "kind": "Position",
+          "sequence": 185321529,
+          "event_utc": "2026-11-29T02:06:48.920661+00:00",
+          "value": "-35.71875"
+        }
+      ]
+    }
+  ]
+}

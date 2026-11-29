@@ -52,6 +52,10 @@ def main() -> None:
     run("line_calibration.empirical", "--out", output / "empirical")
     run("line_calibration.physical_replay", "--out", output / "physical")
     run("line_calibration.decision_study", "--profile", args.profile, "--out", output / "decision")
+    run("line_calibration.keyed_replay", "--out", output / "keyed")
+    run("line_calibration.receipt_audit", "analyze", "--out", output / "receipts/summary.json")
+    run("line_calibration.cnc_outcomes", "analyze", "--out", output / "cnc-outcomes.json")
+    run("line_calibration.channel_value", "--profile", args.profile, "--out", output / "channel-value")
     subprocess.run([sys.executable, str(ROOT / "scripts/build_powerbi.py"), "--database",
                     str(output / "operations/operations.sqlite3"), "--out", str(output / "powerbi")],
                    cwd=ROOT, check=True)
