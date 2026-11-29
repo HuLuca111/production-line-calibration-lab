@@ -1,0 +1,297 @@
+{
+  "checked_at_utc": "2026-11-29T02:44:56.7258809Z",
+  "status": "passed",
+  "desktop_version": "2.160.1151.0",
+  "desktop_installation": "Official signed Microsoft EXE installer, standard Program Files installation",
+  "desktop_authenticode_status": "Valid",
+  "desktop_sha256": "9772546CD1CC0CF361DAA64BDB614BB893F0A4B96A8DE2DF1C74CA9534A1BB88",
+  "official_msi_installation_exit_status": 0,
+  "ole_db_provider": "Microsoft.PowerBI.OleDb",
+  "ole_db_provider_registered": true,
+  "ole_db_provider_clsid": "{01B7CC5D-D25F-45E4-982F-74481547CE79}",
+  "refresh": "Invoked the visible Refresh banner in Power BI Desktop; embedded M snapshot loaded successfully",
+  "row_count_query": "EVALUATE ROW(\"shiftRows\", COUNTROWS(Shifts),\"hourRows\",COUNTROWS(Hours),\"traceRows\",COUNTROWS(Trace))",
+  "native_dax_row_counts": {
+    "[shiftRows]": 72,
+    "[hourRows]": 432,
+    "[traceRows]": 4335
+  },
+  "native_partitions": [
+    {
+      "Table": "Shifts",
+      "State": "Ready",
+      "Error": ""
+    },
+    {
+      "Table": "Hours",
+      "State": "Ready",
+      "Error": ""
+    },
+    {
+      "Table": "Trace",
+      "State": "Ready",
+      "Error": ""
+    }
+  ],
+  "generated_files_compared": 13,
+  "source_copy_byte_identical_after_refresh": true,
+  "source_manifest": "source-manifest.json",
+  "source_model_sha256": "FBBD7CD118793D24B704C638BFAC0E8D34238F3EDCAC211AC7446A10AA2769EF",
+  "ui_cases": [
+    "baseline-1000-hour480.json",
+    "faster-m2-1023-hour600.json"
+  ],
+  "queries": {
+    "baseline_shift": "EVALUATE FILTER(Shifts,Shifts[Shift]=\"baseline / 1000\")",
+    "baseline_hour": "EVALUATE CALCULATETABLE(Hours,TREATAS({\"baseline / 1000\"},Shifts[Shift]),TREATAS({480},Hours[From minute]))",
+    "baseline_trace": "EVALUATE CALCULATETABLE(Trace,TREATAS({\"baseline / 1000\"},Shifts[Shift]),TREATAS({480},Hours[From minute])) ORDER BY Trace[Sequence]",
+    "faster_shift": "EVALUATE FILTER(Shifts,Shifts[Shift]=\"faster_m2 / 1023\")",
+    "faster_hour": "EVALUATE CALCULATETABLE(Hours,TREATAS({\"faster_m2 / 1023\"},Shifts[Shift]),TREATAS({600},Hours[From minute]))",
+    "faster_trace": "EVALUATE CALCULATETABLE(Trace,TREATAS({\"faster_m2 / 1023\"},Shifts[Shift]),TREATAS({600},Hours[From minute])) ORDER BY Trace[Sequence]"
+  },
+  "query_results": {
+    "baseline_shift": {
+      "Shifts[Shift]": "baseline / 1000",
+      "Shifts[Scenario]": "baseline",
+      "Shifts[Seed]": 1000,
+      "Shifts[Parts per hour]": 45.833333333333336,
+      "Shifts[P90 minutes]": 8.941348422650663,
+      "Shifts[Mean WIP]": 6.046766423838852,
+      "Shifts[M1 blocked]": 0.2671956435949882,
+      "Shifts[M2 processing]": 1.0,
+      "Shifts[M3 starved]": 0.14089696889686065,
+      "Shifts[Finish logs received]": 757,
+      "Shifts[Finish logs expected]": 824,
+      "Shifts[Finish log coverage]": 0.9186893203883495,
+      "Shifts[Paired output change per hour]": 0.0,
+      "Shifts[Paired P90 change minutes]": 0.0
+    },
+    "baseline_hour": {
+      "Hours[Shift]": "baseline / 1000",
+      "Hours[Hour key]": "baseline / 1000 / 480",
+      "Hours[From minute]": 480,
+      "Hours[Until minute]": 540,
+      "Hours[Departures]": 45
+    },
+    "baseline_trace": [
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4053,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 479.37775452923853,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4054,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 480.1920879755008,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4055,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 480.1920879755008,
+        "Trace[Event]": "blocked"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4059,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 480.2907966221956,
+        "Trace[Event]": "transfer"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4087,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 483.79285052356767,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4095,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 485.1168849843886,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4096,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 485.1168849843886,
+        "Trace[Event]": "transfer"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4102,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 485.6762272367834,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4109,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 486.4404253207467,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "baseline / 1000 / 480",
+        "Trace[Job]": 428,
+        "Trace[Sequence]": 4110,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 486.4404253207467,
+        "Trace[Event]": "departure"
+      }
+    ],
+    "faster_shift": {
+      "Shifts[Shift]": "faster_m2 / 1023",
+      "Shifts[Scenario]": "faster_m2",
+      "Shifts[Seed]": 1023,
+      "Shifts[Parts per hour]": 49.5,
+      "Shifts[P90 minutes]": 9.114390192044027,
+      "Shifts[Mean WIP]": 6.442629659598582,
+      "Shifts[M1 blocked]": 0.22179458367238408,
+      "Shifts[M2 processing]": 0.9958208276682061,
+      "Shifts[M3 starved]": 0.08281635897034267,
+      "Shifts[Finish logs received]": 814,
+      "Shifts[Finish logs expected]": 893,
+      "Shifts[Finish log coverage]": 0.9115341545352743,
+      "Shifts[Paired output change per hour]": 7.166666666666664,
+      "Shifts[Paired P90 change minutes]": -0.3920776408760389
+    },
+    "faster_hour": {
+      "Hours[Shift]": "faster_m2 / 1023",
+      "Hours[Hour key]": "faster_m2 / 1023 / 600",
+      "Hours[From minute]": 600,
+      "Hours[Until minute]": 660,
+      "Hours[Departures]": 50
+    },
+    "faster_trace": [
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5055,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 598.9744897874524,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5059,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 600.0444917797578,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5060,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 600.0444917797578,
+        "Trace[Event]": "blocked"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5067,
+        "Trace[Station]": "M1",
+        "Trace[Minute]": 600.6351522197776,
+        "Trace[Event]": "transfer"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5095,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 603.7859255340759,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5102,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 606.157613457715,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5103,
+        "Trace[Station]": "M2",
+        "Trace[Minute]": 606.157613457715,
+        "Trace[Event]": "transfer"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5104,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 606.157613457715,
+        "Trace[Event]": "start"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5108,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 606.8919285562558,
+        "Trace[Event]": "finish"
+      },
+      {
+        "Trace[Hour key]": "faster_m2 / 1023 / 600",
+        "Trace[Job]": 528,
+        "Trace[Sequence]": 5109,
+        "Trace[Station]": "M3",
+        "Trace[Minute]": 606.8919285562558,
+        "Trace[Event]": "departure"
+      }
+    ]
+  },
+  "publication_performed": false,
+  "external_data_source_used": false,
+  "automatic_eula_acceptance": false,
+  "public_screenshot_scope": "Only report visual bounds; application title, account, ribbon, file paths and operating-system chrome excluded",
+  "limitations": [
+    "Only the two documented synthetic interaction cases were exercised",
+    "The one-page report implements cross-filtering; no drillthrough destination page exists",
+    "This is local Desktop validation, not Power BI Service deployment validation"
+  ],
+  "source_copy_byte_identical_after_test_window_close": true,
+  "test_windows_closed": true,
+  "source_or_generator_change_required": false,
+  "screenshots": [
+    {
+      "file": "baseline-1000-hour480.png",
+      "width": 1426,
+      "height": 871,
+      "sha256": "5426748873f2eb588534a05526ffdbb0c2de43f85916d357f83b5dd50da91a39",
+      "text_or_exif_metadata": false
+    },
+    {
+      "file": "faster-m2-1023-hour600.png",
+      "width": 1426,
+      "height": 871,
+      "sha256": "9bc32e9a110dff569e127dca4865e74da78c71fc46da21dcf6f4a1f8564cd34b",
+      "text_or_exif_metadata": false
+    }
+  ],
+  "public_evidence_review": {
+    "text_scan_for_private_identifiers": "passed",
+    "screenshot_visual_inspection": "passed; only synthetic report data and visual controls visible",
+    "png_text_and_exif_metadata": "absent"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "title": "XES Chess Pieces Production",
+  "record": "7958478",
+  "version": "4.0",
+  "doi": "10.5281/zenodo.7958478",
+  "record_url": "https://zenodo.org/records/7958478",
+  "attribution": "Juergen Mangler and Matthias Ehrendorfer, Technical University of Munich (2023)",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "source_url": "https://zenodo.org/api/records/7958478/files/turmv4_batch4.zip/content",
+  "source_md5": "40b3d51613daa1bc8bb23a54b3223e41",
+  "source_sha256": "b54da3ff0c43be4281bc1ffe997830fa8e83b333066845054cad927a9bafee2f",
+  "source_bytes": 16614700,
+  "selection": "All nine root Turm Single traces named in index.txt; first stable explicit QR initialization plus every start/complete lifecycle document. No outcome filtering.",
+  "modifications": "Extracted source documents and lifecycle fields keyed by explicit CPEE production-run instance UUID. Child traces linked by task/instantiation CPEE-INSTANCE-UUID, not temporal overlap.",
+  "key_semantics": "Unique production-run UUID; not an independently verified physical part serial number. QR is nonunique metadata.",
+  "qr_counts": {
+    "*268MFA466*TZHZE 000": 9
+  },
+  "distinct_production_runs": 9,
+  "explicit_child_instance_links": 56,
+  "distinct_machine_queue_records": 9,
+  "index_member": "turmv4_batch6/index.txt",
+  "index_sha256": "4647e3eabd9acd215424fbecaa28ec03252ff8f3472f3d71bd7c63a6f2f1861a",
+  "members": [
+    {
+      "member": "turmv4_batch6/14eb245e-9aba-446f-9624-2f110624dc65.xes.yaml",
+      "sha256": "50cd8262e4e41c10de2bab1a658815f082ef4dc71a424463bfac17bfd201e7d7",
+      "bytes": 62277,
+      "instance": "14eb245e-9aba-446f-9624-2f110624dc65",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 16
+    },
+    {
+      "member": "turmv4_batch6/1b85e63c-2607-45b7-bbeb-b8e78c76d02a.xes.yaml",
+      "sha256": "689ed4c97c3702f917e55b3ade3a42423b6d06b78e37e3a9463e9c8450f8b416",
+      "bytes": 62277,
+      "instance": "1b85e63c-2607-45b7-bbeb-b8e78c76d02a",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 16
+    },
+    {
+      "member": "turmv4_batch6/f5f01e70-e2dd-4fd9-bd77-5384126f951f.xes.yaml",
+      "sha256": "3e9e45f1ff877deed66870823bc44dbded16d16f88b2f4fdbaa453328bd6e09b",
+      "bytes": 56021,
+      "instance": "f5f01e70-e2dd-4fd9-bd77-5384126f951f",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/095409b5-88b9-4175-bb00-8ee0900e0d7a.xes.yaml",
+      "sha256": "4340f431f22f521a39fa9e45113d247c57b565a081f41bdb592738ec7753feb7",
+      "bytes": 56110,
+      "instance": "095409b5-88b9-4175-bb00-8ee0900e0d7a",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 4,
+      "key_line": 64,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/4e9fd1d3-d70a-42b7-a62f-9ae0ad01b267.xes.yaml",
+      "sha256": "38c934503283e08058550f11e0b2193bb279e7659fba9b25207fcfbbe22ef220",
+      "bytes": 56021,
+      "instance": "4e9fd1d3-d70a-42b7-a62f-9ae0ad01b267",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 5,
+      "key_line": 94,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/7422f93c-2018-42fc-82e1-71737f02bc47.xes.yaml",
+      "sha256": "7a8b71a3022ea0ed0a846f145b14221fd5b9fa21f3a5f7e2a0b06e5360cc49c4",
+      "bytes": 56021,
+      "instance": "7422f93c-2018-42fc-82e1-71737f02bc47",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/3949633a-1fef-41f3-8552-8f4dad855efa.xes.yaml",
+      "sha256": "732a0026deedd910e21ca06ba837fdc34dc0a85d103c32df13d3eef365c4c550",
+      "bytes": 56021,
+      "instance": "3949633a-1fef-41f3-8552-8f4dad855efa",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/0fc80a7f-61ec-4397-8c20-09f8ee258b74.xes.yaml",
+      "sha256": "b749cbb26e84b1cecb46bb4b2d35851dddc0f9394a8854613e4570f40e2cc730",
+      "bytes": 56018,
+      "instance": "0fc80a7f-61ec-4397-8c20-09f8ee258b74",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 12
+    },
+    {
+      "member": "turmv4_batch6/1d5b38ef-5269-44d8-9ad0-931b94f1652a.xes.yaml",
+      "sha256": "70d1fcbea3d053a38a46bbc2440049a7570e6364957041240635bbe63d92060c",
+      "bytes": 56030,
+      "instance": "1d5b38ef-5269-44d8-9ad0-931b94f1652a",
+      "qr": "*268MFA466*TZHZE 000",
+      "key_document": 3,
+      "key_line": 44,
+      "operations": 12
+    }
+  ],
+  "clocks": "Source offsets preserved (+02:00); no cross-device clock synchronization evidence; receipt times absent.",
+  "extract_sha256": {
+    "events.jsonl": "81ee3e34aecb4b91aacfa5afbfad11e12ba04e9dd9f10ab711e5a6dc70ce2ef0",
+    "source-documents.jsonl": "4ab2148e435d8acc29246387814ab6e32c30180e7c3f983ef9f5d8ae09b606ac",
+    "instance-links.jsonl": "c65cffb0783e753a7b60db043591e4777ae3050ac0ebc1ddae9a087fc8e0a429"
+  }
+}

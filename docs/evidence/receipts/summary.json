@@ -1,0 +1,39 @@
+{
+  "polls": 24,
+  "selected_item_observations": 360,
+  "unique_sequences": 204,
+  "initial_item_observations": 15,
+  "unchanged_item_observations": 156,
+  "first_observed_changes": 189,
+  "sequence_regressions": 0,
+  "agent_instances": 1,
+  "request_elapsed_ms": {
+    "n": 24,
+    "minimum": 343.0,
+    "median": 359.0,
+    "p90": 391.0,
+    "maximum": 438.0,
+    "negative": 0
+  },
+  "response_creation_to_client_s": {
+    "n": 24,
+    "minimum": -0.60841,
+    "median": -0.5986585,
+    "p90": -0.592879,
+    "maximum": -0.588258,
+    "negative": 24
+  },
+  "constant_agent_minus_client_offset_s": {
+    "lower": 0.60841,
+    "upper": 0.940854,
+    "compatible": true
+  },
+  "changed_observation_age_s": {
+    "n": 189,
+    "minimum": -0.589349,
+    "median": -0.236883,
+    "p90": 0.847661,
+    "maximum": 1.701113,
+    "negative": 139
+  }
+}

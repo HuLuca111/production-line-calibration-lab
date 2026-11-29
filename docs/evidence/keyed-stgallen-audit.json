@@ -1,0 +1,313 @@
+{
+  "workflow_activities": 1727,
+  "workflow_processes": 176,
+  "activity_to_process_exact_foreign_key_matches": 1727,
+  "business_key_counts": {
+    "default": 152,
+    "None": 24
+  },
+  "workflow_identity_is_physical_workpiece_identity": false,
+  "sensor_profiles": {
+    "training_tenhertz_log_20230411-095748.txt": {
+      "rows": 139901,
+      "top_level_fields": [
+        "amount_of_workpieces",
+        "current_pos_x",
+        "current_pos_y",
+        "current_pos_z",
+        "current_state",
+        "current_sub_task",
+        "current_task",
+        "current_task_duration",
+        "i1_light_barrier",
+        "i1_pos",
+        "i1_pos_switch",
+        "i2_color_sensor",
+        "i2_light_barrier",
+        "i2_pos",
+        "i2_pos_switch",
+        "i3_light_barrier",
+        "i3_photoresistor",
+        "i3_pos_switch",
+        "i4_light_barrier",
+        "i4_pos_switch",
+        "i5_joystick_x_f",
+        "i5_light_barrier",
+        "i5_pos_switch",
+        "i6_joystick_y_f",
+        "i6_light_barrier",
+        "i6_pos_switch",
+        "i7_joystick_x_b",
+        "i7_light_barrier",
+        "i7_pos_switch",
+        "i8_color_sensor",
+        "i8_joystick_y_b",
+        "i8_light_barrier",
+        "i8_pos_switch",
+        "id",
+        "m1_speed",
+        "m2_speed",
+        "m3_speed",
+        "m4_speed",
+        "o5_valve",
+        "o6_valve",
+        "o7_compressor_level",
+        "o7_valve",
+        "o8_compressor",
+        "o8_valve_open",
+        "station",
+        "target_pos_x",
+        "target_pos_y",
+        "target_pos_z",
+        "timestamp"
+      ],
+      "distinct_sensor_ids": 139901,
+      "sensor_id_matches_process_ids": 0,
+      "sensor_id_matches_activity_ids": 0,
+      "matching_process_or_part_id_field": false,
+      "id_semantics": "ID is unique per sensor row and shares no values with process/activity IDs; no verified physical-part semantics are supplied"
+    },
+    "test_tenhertz_log_20230411-103455.txt": {
+      "rows": 268936,
+      "top_level_fields": [
+        "amount_of_workpieces",
+        "current_pos_x",
+        "current_pos_y",
+        "current_pos_z",
+        "current_state",
+        "current_sub_task",
+        "current_task",
+        "current_task_duration",
+        "i1_light_barrier",
+        "i1_pos",
+        "i1_pos_switch",
+        "i2_color_sensor",
+        "i2_light_barrier",
+        "i2_pos",
+        "i2_pos_switch",
+        "i3_light_barrier",
+        "i3_photoresistor",
+        "i3_pos_switch",
+        "i4_light_barrier",
+        "i4_pos_switch",
+        "i5_joystick_x_f",
+        "i5_light_barrier",
+        "i5_pos_switch",
+        "i6_joystick_y_f",
+        "i6_light_barrier",
+        "i6_pos_switch",
+        "i7_joystick_x_b",
+        "i7_light_barrier",
+        "i7_pos_switch",
+        "i8_color_sensor",
+        "i8_joystick_y_b",
+        "i8_light_barrier",
+        "i8_pos_switch",
+        "id",
+        "m1_speed",
+        "m2_speed",
+        "m3_speed",
+        "m4_speed",
+        "o5_valve",
+        "o6_valve",
+        "o7_compressor_level",
+        "o7_valve",
+        "o8_compressor",
+        "o8_valve_open",
+        "station",
+        "target_pos_x",
+        "target_pos_y",
+        "target_pos_z",
+        "timestamp"
+      ],
+      "distinct_sensor_ids": 268936,
+      "sensor_id_matches_process_ids": 0,
+      "sensor_id_matches_activity_ids": 0,
+      "matching_process_or_part_id_field": false,
+      "id_semantics": "ID is unique per sensor row and shares no values with process/activity IDs; no verified physical-part semantics are supplied"
+    }
+  },
+  "original_hashes": {
+    "camunda-activity.json": "4b076db16761a0ccc300b150afe2284bf57e8f8afd68fe2e3b130c6b6eaed154",
+    "camunda-process.json": "e0c59de80c667baaa001fd44a1494874338dd5375f5b3db69040b53b3fc6cb07",
+    "training_tenhertz_log_20230411-095748.txt": "cef033e2c5b314362ab2738f1e90e78b9f3a46e4c76e0c2b644dd279e3d65c35",
+    "test_tenhertz_log_20230411-103455.txt": "fabd61da05c55856a303165be8167d16de3976cd5da3874793f8b048659078f6"
+  },
+  "sensitivity_scope": "Existing fixed offline sensor extract against ALL original workflow intervals; BPMN mapping reused from pinned prepare_stgallen.py. Offsets shift sensor time relative to workflow, not estimated corrections.",
+  "clock_sensitivity": {
+    "2022": [
+      {
+        "sensor_shift_seconds": -7200,
+        "rows": 5515,
+        "no_candidate": 5515,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -60,
+        "rows": 5515,
+        "no_candidate": 5171,
+        "one_candidate": 344,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -5,
+        "rows": 5515,
+        "no_candidate": 5084,
+        "one_candidate": 431,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 0,
+        "rows": 5515,
+        "no_candidate": 5081,
+        "one_candidate": 434,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 5,
+        "rows": 5515,
+        "no_candidate": 5080,
+        "one_candidate": 435,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 60,
+        "rows": 5515,
+        "no_candidate": 5225,
+        "one_candidate": 290,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 7200,
+        "rows": 5515,
+        "no_candidate": 5515,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      }
+    ],
+    "2024-test": [
+      {
+        "sensor_shift_seconds": -7200,
+        "rows": 1267,
+        "no_candidate": 1267,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -60,
+        "rows": 1267,
+        "no_candidate": 1212,
+        "one_candidate": 55,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -5,
+        "rows": 1267,
+        "no_candidate": 1200,
+        "one_candidate": 67,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 0,
+        "rows": 1267,
+        "no_candidate": 1195,
+        "one_candidate": 72,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 5,
+        "rows": 1267,
+        "no_candidate": 1190,
+        "one_candidate": 77,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 60,
+        "rows": 1267,
+        "no_candidate": 1192,
+        "one_candidate": 75,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 7200,
+        "rows": 1267,
+        "no_candidate": 1267,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      }
+    ],
+    "2024-train": [
+      {
+        "sensor_shift_seconds": -7200,
+        "rows": 1267,
+        "no_candidate": 1267,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -60,
+        "rows": 1267,
+        "no_candidate": 1212,
+        "one_candidate": 55,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": -5,
+        "rows": 1267,
+        "no_candidate": 1200,
+        "one_candidate": 67,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 0,
+        "rows": 1267,
+        "no_candidate": 1195,
+        "one_candidate": 72,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 5,
+        "rows": 1267,
+        "no_candidate": 1190,
+        "one_candidate": 77,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 60,
+        "rows": 1267,
+        "no_candidate": 1192,
+        "one_candidate": 75,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      },
+      {
+        "sensor_shift_seconds": 7200,
+        "rows": 1267,
+        "no_candidate": 1267,
+        "one_candidate": 0,
+        "multiple_candidates": 0,
+        "proven_workpiece_joins": 0
+      }
+    ]
+  }
+}

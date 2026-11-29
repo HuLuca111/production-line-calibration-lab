@@ -1,0 +1,575 @@
+{
+  "config": {
+    "replications": 4,
+    "forecast_particles": 4,
+    "truth_particles": 8
+  },
+  "profile": "quick",
+  "protocol": {
+    "frozen_at_utc": "2026-11-29T02:13:36.262260+00:00",
+    "config": {
+      "replications": 4,
+      "forecast_particles": 4,
+      "truth_particles": 8
+    },
+    "root_seed": 2026112901,
+    "policy": "periodic",
+    "streams": [
+      "states",
+      "stations"
+    ],
+    "refreshes": [
+      110,
+      125,
+      145,
+      160
+    ],
+    "primary_intervention_cost": 2.5,
+    "sensitivity_intervention_costs": [
+      1.5,
+      3.5
+    ],
+    "primary_alpha_per_scenario": 0.0125,
+    "equivalence_margin_items_per_decision": 0.2,
+    "minimum_disagreements": 20,
+    "external_price_premium_per_packet": 0.0,
+    "statistical_unit": "independent history; disjoint scenarios",
+    "contrast": "states minus stations; net conditional expected output, no selected truth oracle",
+    "code_modules_unchanged": [
+      "decision_model",
+      "line"
+    ]
+  },
+  "price_premium_per_packet": 0.0,
+  "primary": [
+    {
+      "scenario": "stable",
+      "intervention_cost": 2.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "intervention_cost": 2.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "intervention_cost": 2.5,
+      "utility_difference": {
+        "mean": -0.65625,
+        "lower": -4.194716578456726,
+        "upper": 2.8822165784567257,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": false
+      },
+      "break_even_premium_per_packet": {
+        "mean": -0.1640625,
+        "lower": -1.0486791446141814,
+        "upper": 0.7205541446141814,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": false
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": -0.65625,
+        "lower": -4.194716578456726,
+        "upper": 2.8822165784567257,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": false
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 1,
+      "disagreement_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.07376210554401029
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "intervention_cost": 2.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.9875,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    }
+  ],
+  "sensitivity": [
+    {
+      "scenario": "stable",
+      "intervention_cost": 1.5,
+      "utility_difference": {
+        "mean": -0.96875,
+        "lower": -4.051744858243592,
+        "upper": 2.114244858243592,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "break_even_premium_per_packet": {
+        "mean": -0.2421875,
+        "lower": -1.012936214560898,
+        "upper": 0.528561214560898,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": -0.96875,
+        "lower": -4.051744858243592,
+        "upper": 2.114244858243592,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 1,
+      "disagreement_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.23115345474999316
+    },
+    {
+      "scenario": "stable",
+      "intervention_cost": 3.5,
+      "utility_difference": {
+        "mean": 0.3125,
+        "lower": -0.6820144704011587,
+        "upper": 1.3070144704011586,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.078125,
+        "lower": -0.17050361760028968,
+        "upper": 0.32675361760028965,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.3125,
+        "lower": -0.6820144704011587,
+        "upper": 1.3070144704011586,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 1,
+      "disagreement_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.23024637425406477
+    },
+    {
+      "scenario": "abrupt_m2",
+      "intervention_cost": 1.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "intervention_cost": 3.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "intervention_cost": 1.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "intervention_cost": 3.5,
+      "utility_difference": {
+        "mean": 0.53125,
+        "lower": -1.1594245996819696,
+        "upper": 2.2219245996819694,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.1328125,
+        "lower": -0.2898561499204924,
+        "upper": 0.5554811499204924,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.53125,
+        "lower": -1.1594245996819696,
+        "upper": 2.2219245996819694,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 1,
+      "disagreement_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.10498192871700757
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "intervention_cost": 1.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "intervention_cost": 3.5,
+      "utility_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "break_even_premium_per_packet": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "external_price_premium_per_packet": 0.0,
+      "net_difference": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "priority": "unresolved",
+      "equivalence": "unresolved",
+      "disagreements": 0,
+      "disagreement_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "minimum_disagreements_for_direction_or_equivalence": 20,
+      "evaluation_mc_se_of_mean_difference": 0.0
+    }
+  ],
+  "early_forecast_loss": [
+    {
+      "scenario": "stable",
+      "difference": {
+        "mean": 0.34375,
+        "lower": -0.37110231559807993,
+        "upper": 1.05860231559808,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "difference": {
+        "mean": -0.34375,
+        "lower": -1.2534272632664134,
+        "upper": 0.5659272632664135,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "difference": {
+        "mean": 0.15625,
+        "lower": -0.34100723520057935,
+        "upper": 0.6535072352005793,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "difference": {
+        "mean": 0.09375,
+        "lower": -0.5219928810287867,
+        "upper": 0.7094928810287867,
+        "n": 4,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      }
+    }
+  ],
+  "runtime_seconds": 0.9921609000302851
+}

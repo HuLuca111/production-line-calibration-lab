@@ -1,0 +1,1525 @@
+{
+  "config": {
+    "histories": 32,
+    "forecast_particles": 24,
+    "truth_particles": 96
+  },
+  "profile": "full",
+  "conditions": [
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "learned",
+      "utility": {
+        "mean": 29.69908854166667,
+        "lower": 29.570395396315238,
+        "upper": 29.8277816870181,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "original",
+      "utility": {
+        "mean": 29.552929687500004,
+        "lower": 29.284759104217628,
+        "upper": 29.82110027078238,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.14615885416666663,
+        "lower": -0.06179360950387941,
+        "upper": 0.35411131783721267,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.0625,
+        "lower": 0.017310567031640967,
+        "upper": 0.2014712314415458,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "learned",
+      "utility": {
+        "mean": 29.69908854166667,
+        "lower": 29.570395396315238,
+        "upper": 29.8277816870181,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "original",
+      "utility": {
+        "mean": 29.53795572916667,
+        "lower": 29.27977455637871,
+        "upper": 29.796136901954625,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.1611328125,
+        "lower": -0.06755079845589315,
+        "upper": 0.3898164234558932,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.0625,
+        "lower": 0.017310567031640967,
+        "upper": 0.2014712314415458,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "learned",
+      "utility": {
+        "mean": 27.94908854166667,
+        "lower": 27.053531509026715,
+        "upper": 28.84464557430662,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.75,
+        "lower": 0.8615444062880944,
+        "upper": 2.638455593711906,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.20410437924433172,
+        "upper": 0.5168891202103778,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "original",
+      "utility": {
+        "mean": 29.54576822916667,
+        "lower": 29.295678009851265,
+        "upper": 29.795858448482072,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.1533203124999999,
+        "lower": -0.06926189695342969,
+        "upper": 0.37590252195342944,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.0625,
+        "lower": 0.017310567031640967,
+        "upper": 0.2014712314415458,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.40611979166667,
+        "lower": 21.23827648832708,
+        "upper": 21.573963095006256,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "original",
+      "utility": {
+        "mean": 21.40611979166667,
+        "lower": 21.23827648832708,
+        "upper": 21.573963095006256,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.247265625,
+        "lower": 20.91274235111499,
+        "upper": 21.581788898885012,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.15885416666666674,
+        "lower": -0.1651310422660962,
+        "upper": 0.4828393755994297,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.03125,
+        "lower": 0.005537860164003122,
+        "upper": 0.15744263820012558,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "original",
+      "utility": {
+        "mean": 21.40611979166667,
+        "lower": 21.23827648832708,
+        "upper": 21.573963095006256,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "learned",
+      "utility": {
+        "mean": 18.712434895833333,
+        "lower": 17.732631239209994,
+        "upper": 19.692238552456672,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.6936848958333335,
+        "lower": 1.7665733211447245,
+        "upper": 3.6207964705219426,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.53125,
+        "lower": 0.36449517118974645,
+        "upper": 0.6913061289193116,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "original",
+      "utility": {
+        "mean": 18.985546875,
+        "lower": 18.39272955679766,
+        "upper": 19.57836419320234,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.420572916666667,
+        "lower": 1.8288139176654183,
+        "upper": 3.0123319156679154,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5789344100575552,
+        "upper": 0.8674759908149096,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.74010416666667,
+        "lower": 21.56411588165712,
+        "upper": 21.916092451676217,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "original",
+      "utility": {
+        "mean": 21.14147135416667,
+        "lower": 20.725950809717034,
+        "upper": 21.556991898616303,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.5986328125,
+        "lower": 0.18387699461122253,
+        "upper": 1.0133886303887776,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.21875,
+        "lower": 0.11023836252604186,
+        "upper": 0.3875499364924353,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.74010416666667,
+        "lower": 21.56411588165712,
+        "upper": 21.916092451676217,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "original",
+      "utility": {
+        "mean": 21.061067708333333,
+        "lower": 20.623823200962974,
+        "upper": 21.49831221570369,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.6790364583333334,
+        "lower": 0.24776350279510362,
+        "upper": 1.1103094138715632,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.25,
+        "lower": 0.1325240091850904,
+        "upper": 0.4210655899424448,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "learned",
+      "utility": {
+        "mean": 19.994661458333333,
+        "lower": 19.073816651441255,
+        "upper": 20.91550626522541,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.745442708333333,
+        "lower": 0.8615695461610805,
+        "upper": 2.6293158705055855,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.20410437924433172,
+        "upper": 0.5168891202103778,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "original",
+      "utility": {
+        "mean": 17.223177083333333,
+        "lower": 16.81378765826473,
+        "upper": 17.632566508401936,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 4.516927083333333,
+        "lower": 4.158227275641217,
+        "upper": 4.875626891025449,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 1.0,
+        "lower": 0.8928208017449293,
+        "upper": 1.0,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.399609374999997,
+        "lower": 21.2738722201271,
+        "upper": 21.525346529872895,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "original",
+      "utility": {
+        "mean": 21.399609374999997,
+        "lower": 21.2738722201271,
+        "upper": 21.525346529872895,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "learned",
+      "utility": {
+        "mean": 21.399609374999997,
+        "lower": 21.2738722201271,
+        "upper": 21.525346529872895,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "original",
+      "utility": {
+        "mean": 21.399609374999997,
+        "lower": 21.2738722201271,
+        "upper": 21.525346529872895,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.1071791982550706,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "learned",
+      "utility": {
+        "mean": 18.269075520833333,
+        "lower": 17.221248507610415,
+        "upper": 19.31690253405625,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 3.130533854166667,
+        "lower": 2.052986331938976,
+        "upper": 4.208081376394357,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.53125,
+        "lower": 0.36449517118974645,
+        "upper": 0.6913061289193116,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "original",
+      "utility": {
+        "mean": 18.716015625,
+        "lower": 18.087304159408088,
+        "upper": 19.344727090591913,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.68359375,
+        "lower": 2.0745694060893345,
+        "upper": 3.2926180939106655,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5789344100575552,
+        "upper": 0.8674759908149096,
+        "n": 32
+      },
+      "oracle_unresolved_rate": 0.0
+    }
+  ],
+  "contrasts": [
+    {
+      "scenario": "stable",
+      "comparison": "learned:states minus original:states",
+      "utility": {
+        "mean": 0.14615885416666663,
+        "lower": -0.06179360950387941,
+        "upper": 0.35411131783721267,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.0625,
+        "lower": -0.15116891064248927,
+        "upper": 0.026168910642489274,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -0.14615885416666663,
+        "lower": -0.35411131783721267,
+        "upper": 0.06179360950387941,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 2,
+      "evaluation_mc_se_of_mean": 0.008794644710387106
+    },
+    {
+      "scenario": "stable",
+      "comparison": "learned:stations minus original:stations",
+      "utility": {
+        "mean": 0.1611328125,
+        "lower": -0.06755079845589315,
+        "upper": 0.3898164234558932,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.0625,
+        "lower": -0.15116891064248927,
+        "upper": 0.026168910642489274,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -0.1611328125,
+        "lower": -0.3898164234558932,
+        "upper": 0.06755079845589315,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 2,
+      "evaluation_mc_se_of_mean": 0.008576587207140595
+    },
+    {
+      "scenario": "stable",
+      "comparison": "learned:sink minus original:sink",
+      "utility": {
+        "mean": -1.5966796875,
+        "lower": -2.435583482357007,
+        "upper": -0.7577758926429927,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.28125,
+        "lower": 0.1165548081603053,
+        "upper": 0.4459451918396947,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.5966796875,
+        "lower": 0.7577758926429927,
+        "upper": 2.435583482357007,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 11,
+      "evaluation_mc_se_of_mean": 0.020140217488967223
+    },
+    {
+      "scenario": "stable",
+      "comparison": "learned:sink minus learned:states",
+      "utility": {
+        "mean": -1.75,
+        "lower": -2.638455593711906,
+        "upper": -0.8615444062880944,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.169769034084403,
+        "upper": 0.517730965915597,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.75,
+        "lower": 0.8615444062880944,
+        "upper": 2.638455593711906,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 11,
+      "evaluation_mc_se_of_mean": 0.02205879168556801
+    },
+    {
+      "scenario": "stable",
+      "comparison": "learned:sink minus learned:stations",
+      "utility": {
+        "mean": -1.75,
+        "lower": -2.638455593711906,
+        "upper": -0.8615444062880944,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.169769034084403,
+        "upper": 0.517730965915597,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.75,
+        "lower": 0.8615444062880944,
+        "upper": 2.638455593711906,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 11,
+      "evaluation_mc_se_of_mean": 0.02205879168556801
+    },
+    {
+      "scenario": "stable",
+      "comparison": "original:sink minus original:states",
+      "utility": {
+        "mean": -0.007161458333333259,
+        "lower": -0.3214874509251148,
+        "upper": 0.3071645342584483,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": -0.12950923335547007,
+        "upper": 0.12950923335547007,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.007161458333333259,
+        "lower": -0.3071645342584483,
+        "upper": 0.3214874509251148,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 4,
+      "evaluation_mc_se_of_mean": 0.012425482754024091
+    },
+    {
+      "scenario": "stable",
+      "comparison": "original:sink minus original:stations",
+      "utility": {
+        "mean": 0.007812500000000111,
+        "lower": -0.3215336791051205,
+        "upper": 0.3371586791051207,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": -0.12950923335547007,
+        "upper": 0.12950923335547007,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -0.007812500000000111,
+        "lower": -0.3371586791051207,
+        "upper": 0.3215336791051205,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 4,
+      "evaluation_mc_se_of_mean": 0.012272110422021875
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "learned:states minus original:states",
+      "utility": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "different_actions": 0,
+      "evaluation_mc_se_of_mean": 0.0
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "learned:stations minus original:stations",
+      "utility": {
+        "mean": -0.15885416666666674,
+        "lower": -0.4828393755994297,
+        "upper": 0.1651310422660962,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.03125,
+        "lower": -0.03248479519988777,
+        "upper": 0.09498479519988777,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.15885416666666674,
+        "lower": -0.1651310422660962,
+        "upper": 0.4828393755994297,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 1,
+      "evaluation_mc_se_of_mean": 0.002951120128801924
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "learned:sink minus original:sink",
+      "utility": {
+        "mean": -0.27311197916666663,
+        "lower": -1.3733404718384579,
+        "upper": 0.8271165135051245,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.21875,
+        "lower": -0.43804502529814904,
+        "upper": 0.0005450252981490378,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.27311197916666663,
+        "lower": -0.8271165135051245,
+        "upper": 1.3733404718384579,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 26,
+      "evaluation_mc_se_of_mean": 0.011476823650785324
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "learned:sink minus learned:states",
+      "utility": {
+        "mean": -2.6936848958333335,
+        "lower": -3.6207964705219426,
+        "upper": -1.7665733211447245,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.53125,
+        "lower": 0.34845435785628137,
+        "upper": 0.7140456421437187,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.6936848958333335,
+        "lower": 1.7665733211447245,
+        "upper": 3.6207964705219426,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 17,
+      "evaluation_mc_se_of_mean": 0.01213036735941743
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "learned:sink minus learned:stations",
+      "utility": {
+        "mean": -2.534830729166667,
+        "lower": -3.463609748170453,
+        "upper": -1.6060517101628808,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.5,
+        "lower": 0.31684628573615226,
+        "upper": 0.6831537142638477,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.534830729166667,
+        "lower": 1.6060517101628808,
+        "upper": 3.463609748170453,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 16,
+      "evaluation_mc_se_of_mean": 0.011765912725317993
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "original:sink minus original:states",
+      "utility": {
+        "mean": -2.420572916666667,
+        "lower": -3.0123319156679154,
+        "upper": -1.8288139176654183,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5913842306500315,
+        "upper": 0.9086157693499685,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.420572916666667,
+        "lower": 1.8288139176654183,
+        "upper": 3.0123319156679154,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 24,
+      "evaluation_mc_se_of_mean": 0.01443330851170548
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "original:sink minus original:stations",
+      "utility": {
+        "mean": -2.420572916666667,
+        "lower": -3.0123319156679154,
+        "upper": -1.8288139176654183,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5913842306500315,
+        "upper": 0.9086157693499685,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.420572916666667,
+        "lower": 1.8288139176654183,
+        "upper": 3.0123319156679154,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 24,
+      "evaluation_mc_se_of_mean": 0.01443330851170548
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "learned:states minus original:states",
+      "utility": {
+        "mean": 0.5986328125,
+        "lower": 0.18387699461122253,
+        "upper": 1.0133886303887776,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.21875,
+        "lower": -0.3701809936374765,
+        "upper": -0.06731900636252355,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -0.5986328125,
+        "lower": -1.0133886303887776,
+        "upper": -0.18387699461122253,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 7,
+      "evaluation_mc_se_of_mean": 0.008100241254265653
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "learned:stations minus original:stations",
+      "utility": {
+        "mean": 0.6790364583333334,
+        "lower": 0.24776350279510362,
+        "upper": 1.1103094138715632,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.25,
+        "lower": -0.40861576934996846,
+        "upper": -0.09138423065003154,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -0.6790364583333334,
+        "lower": -1.1103094138715632,
+        "upper": -0.24776350279510362,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 8,
+      "evaluation_mc_se_of_mean": 0.00870240078367292
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "learned:sink minus original:sink",
+      "utility": {
+        "mean": 2.771484375,
+        "lower": 1.753530917096904,
+        "upper": 3.789437832903096,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.65625,
+        "lower": -0.830230965915597,
+        "upper": -0.482269034084403,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": -2.771484375,
+        "lower": -3.789437832903096,
+        "upper": -1.753530917096904,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 25,
+      "evaluation_mc_se_of_mean": 0.01443044886207068
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "learned:sink minus learned:states",
+      "utility": {
+        "mean": -1.745442708333333,
+        "lower": -2.6293158705055855,
+        "upper": -0.8615695461610805,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.169769034084403,
+        "upper": 0.517730965915597,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.745442708333333,
+        "lower": 0.8615695461610805,
+        "upper": 2.6293158705055855,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 11,
+      "evaluation_mc_se_of_mean": 0.010144557906657529
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "learned:sink minus learned:stations",
+      "utility": {
+        "mean": -1.745442708333333,
+        "lower": -2.6293158705055855,
+        "upper": -0.8615695461610805,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.34375,
+        "lower": 0.169769034084403,
+        "upper": 0.517730965915597,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 1.745442708333333,
+        "lower": 0.8615695461610805,
+        "upper": 2.6293158705055855,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 11,
+      "evaluation_mc_se_of_mean": 0.010144557906657529
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "original:sink minus original:states",
+      "utility": {
+        "mean": -3.918294270833333,
+        "lower": -4.48611331053796,
+        "upper": -3.350475231128706,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.78125,
+        "lower": 0.6298190063625235,
+        "upper": 0.9326809936374765,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 3.918294270833333,
+        "lower": 3.350475231128706,
+        "upper": 4.48611331053796,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 30,
+      "evaluation_mc_se_of_mean": 0.01575435167627192
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "original:sink minus original:stations",
+      "utility": {
+        "mean": -3.837890625,
+        "lower": -4.452983252327708,
+        "upper": -3.2227979976722922,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5913842306500315,
+        "upper": 0.9086157693499685,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 3.837890625,
+        "lower": 3.2227979976722922,
+        "upper": 4.452983252327708,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 29,
+      "evaluation_mc_se_of_mean": 0.01542989713890822
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "learned:states minus original:states",
+      "utility": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "different_actions": 0,
+      "evaluation_mc_se_of_mean": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "learned:stations minus original:stations",
+      "utility": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "wrong_action": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "regret": {
+        "mean": 0.0,
+        "lower": null,
+        "upper": null,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": true
+      },
+      "different_actions": 0,
+      "evaluation_mc_se_of_mean": 0.0
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "learned:sink minus original:sink",
+      "utility": {
+        "mean": -0.44694010416666674,
+        "lower": -1.7979561877152228,
+        "upper": 0.9040759793818893,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": -0.21875,
+        "lower": -0.489396024184724,
+        "upper": 0.051896024184724,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 0.44694010416666674,
+        "lower": -0.9040759793818893,
+        "upper": 1.7979561877152228,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 29,
+      "evaluation_mc_se_of_mean": 0.011571290274419716
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "learned:sink minus learned:states",
+      "utility": {
+        "mean": -3.130533854166667,
+        "lower": -4.208081376394357,
+        "upper": -2.052986331938976,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.53125,
+        "lower": 0.34845435785628137,
+        "upper": 0.7140456421437187,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 3.130533854166667,
+        "lower": 2.052986331938976,
+        "upper": 4.208081376394357,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 17,
+      "evaluation_mc_se_of_mean": 0.01093034884943205
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "learned:sink minus learned:stations",
+      "utility": {
+        "mean": -3.130533854166667,
+        "lower": -4.208081376394357,
+        "upper": -2.052986331938976,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.53125,
+        "lower": 0.34845435785628137,
+        "upper": 0.7140456421437187,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 3.130533854166667,
+        "lower": 2.052986331938976,
+        "upper": 4.208081376394357,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 17,
+      "evaluation_mc_se_of_mean": 0.01093034884943205
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "original:sink minus original:states",
+      "utility": {
+        "mean": -2.68359375,
+        "lower": -3.2926180939106655,
+        "upper": -2.0745694060893345,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5913842306500315,
+        "upper": 0.9086157693499685,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.68359375,
+        "lower": 2.0745694060893345,
+        "upper": 3.2926180939106655,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 24,
+      "evaluation_mc_se_of_mean": 0.013144967493798215
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "original:sink minus original:stations",
+      "utility": {
+        "mean": -2.68359375,
+        "lower": -3.2926180939106655,
+        "upper": -2.0745694060893345,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "wrong_action": {
+        "mean": 0.75,
+        "lower": 0.5913842306500315,
+        "upper": 0.9086157693499685,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "regret": {
+        "mean": 2.68359375,
+        "lower": 2.0745694060893345,
+        "upper": 3.2926180939106655,
+        "n": 32,
+        "confidence": 0.95,
+        "degenerate_sample": false
+      },
+      "different_actions": 24,
+      "evaluation_mc_se_of_mean": 0.013144967493798215
+    }
+  ],
+  "runtime_seconds": 68.42612850002479
+}

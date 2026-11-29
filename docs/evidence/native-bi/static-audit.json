@@ -1,0 +1,300 @@
+{
+  "verification_kind": "static JSON/payload/relationship audit; not native refresh or rendering",
+  "model_sha256": "fbbd7cd118793d24b704c638bfac0e8d34238f3edcac211ac7446a10aa2769ef",
+  "rows": {
+    "Shifts": 72,
+    "Hours": 432,
+    "Trace": 4335
+  },
+  "relations": [
+    {
+      "from": "Trace.Hour key",
+      "to": "Hours.Hour key",
+      "parent_unique": true,
+      "orphans": 0
+    },
+    {
+      "from": "Hours.Shift",
+      "to": "Shifts.Shift",
+      "parent_unique": true,
+      "orphans": 0
+    }
+  ],
+  "visuals": [
+    {
+      "name": "ChooseShift",
+      "type": "slicer",
+      "fields": [
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Shift"
+        }
+      ]
+    },
+    {
+      "name": "HourlyOutput",
+      "type": "clusteredColumnChart",
+      "fields": [
+        {
+          "role": "Category",
+          "kind": "Column",
+          "table": "Hours",
+          "field": "From minute"
+        },
+        {
+          "role": "Y",
+          "kind": "Measure",
+          "table": "Hours",
+          "field": "Output"
+        }
+      ]
+    },
+    {
+      "name": "MatchedChanges",
+      "type": "tableEx",
+      "fields": [
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Shift"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Paired output change per hour"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Paired P90 change minutes"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Finish logs received"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Finish logs expected"
+        }
+      ]
+    },
+    {
+      "name": "RawEvents",
+      "type": "tableEx",
+      "fields": [
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Hour key"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Job"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Sequence"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Station"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Minute"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Trace",
+          "field": "Event"
+        }
+      ]
+    },
+    {
+      "name": "ShiftMetrics",
+      "type": "tableEx",
+      "fields": [
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Shift"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Parts per hour"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "P90 minutes"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Mean WIP"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "M1 blocked"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "M2 processing"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "M3 starved"
+        },
+        {
+          "role": "Values",
+          "kind": "Column",
+          "table": "Shifts",
+          "field": "Finish log coverage"
+        }
+      ]
+    }
+  ],
+  "pages": [
+    "Operations.Report\\definition\\pages\\OperationsOverview\\page.json"
+  ],
+  "cross_filter_fixture": {
+    "shift": {
+      "Shift": "baseline / 1000",
+      "Scenario": "baseline",
+      "Seed": 1000,
+      "Parts per hour": 45.833333333333336,
+      "P90 minutes": 8.941348422650663,
+      "Mean WIP": 6.046766423838852,
+      "M1 blocked": 0.2671956435949882,
+      "M2 processing": 1.0,
+      "M3 starved": 0.14089696889686065,
+      "Finish logs received": 757,
+      "Finish logs expected": 824,
+      "Finish log coverage": 0.9186893203883495,
+      "Paired output change per hour": 0.0,
+      "Paired P90 change minutes": 0.0
+    },
+    "hour": {
+      "Shift": "baseline / 1000",
+      "Hour key": "baseline / 1000 / 480",
+      "From minute": 480,
+      "Until minute": 540,
+      "Departures": 45
+    },
+    "trace": [
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4053,
+        "Station": "M1",
+        "Minute": 479.37775452923853,
+        "Event": "start"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4054,
+        "Station": "M1",
+        "Minute": 480.1920879755008,
+        "Event": "finish"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4055,
+        "Station": "M1",
+        "Minute": 480.1920879755008,
+        "Event": "blocked"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4059,
+        "Station": "M1",
+        "Minute": 480.2907966221956,
+        "Event": "transfer"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4087,
+        "Station": "M2",
+        "Minute": 483.79285052356767,
+        "Event": "start"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4095,
+        "Station": "M2",
+        "Minute": 485.1168849843886,
+        "Event": "finish"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4096,
+        "Station": "M2",
+        "Minute": 485.1168849843886,
+        "Event": "transfer"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4102,
+        "Station": "M3",
+        "Minute": 485.6762272367834,
+        "Event": "start"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4109,
+        "Station": "M3",
+        "Minute": 486.4404253207467,
+        "Event": "finish"
+      },
+      {
+        "Hour key": "baseline / 1000 / 480",
+        "Job": 428,
+        "Sequence": 4110,
+        "Station": "M3",
+        "Minute": 486.4404253207467,
+        "Event": "departure"
+      }
+    ]
+  },
+  "external_m_data_sources_found": false,
+  "native_drillthrough_navigation": false,
+  "intended_interaction": "same-page shift slicer -> hourly chart -> representative event table"
+}

@@ -1,0 +1,35 @@
+{
+  "frozen_at_utc": "2026-11-29T02:13:36.262260+00:00",
+  "config": {
+    "replications": 4,
+    "forecast_particles": 4,
+    "truth_particles": 8
+  },
+  "root_seed": 2026112901,
+  "policy": "periodic",
+  "streams": [
+    "states",
+    "stations"
+  ],
+  "refreshes": [
+    110,
+    125,
+    145,
+    160
+  ],
+  "primary_intervention_cost": 2.5,
+  "sensitivity_intervention_costs": [
+    1.5,
+    3.5
+  ],
+  "primary_alpha_per_scenario": 0.0125,
+  "equivalence_margin_items_per_decision": 0.2,
+  "minimum_disagreements": 20,
+  "external_price_premium_per_packet": 0.0,
+  "statistical_unit": "independent history; disjoint scenarios",
+  "contrast": "states minus stations; net conditional expected output, no selected truth oracle",
+  "code_modules_unchanged": [
+    "decision_model",
+    "line"
+  ]
+}

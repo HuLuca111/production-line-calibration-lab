@@ -1,0 +1,45 @@
+{
+  "input_file": "PartData.csv",
+  "input_sha256": "106DA5C3FB87E804C48D3CF6F066B25C4B001E1FFA65CB5DC8F3DBD07C8E3880",
+  "row_count": 60,
+  "identifier_field": "Part Number",
+  "distinct_identifier_count": 60,
+  "duplicate_identifier_count": 0,
+  "identical_duplicate_identifier_groups": 0,
+  "conflicting_duplicate_identifier_groups": 0,
+  "identifier_collisions": {},
+  "identifier_blank_rows": 0,
+  "numeric_identifier_min": 1,
+  "numeric_identifier_max": 60,
+  "complete_counts": {
+    "TRUE": 60
+  },
+  "invalid_complete_rows": [],
+  "plc_event_columns": [
+    "PartAdded",
+    "PickFromInputAssigned",
+    "InputPartPicked",
+    "InputPartPlaced",
+    "PlaceInWFComplete",
+    "TaskAssigned",
+    "TaskActionStart",
+    "TaskActionComplete",
+    "TaskComplete",
+    "PickFromWFAssigned",
+    "OutputPartPicked",
+    "PutputPartPlaced",
+    "PlaceInOutputComplete",
+    "PartRemoved"
+  ],
+  "robot_time_columns": [
+    "UR3TimePartAdded",
+    "UR5TimePartAdded"
+  ],
+  "blank_timestamp_cells": {},
+  "zero_timestamp_cells": {},
+  "negative_timestamp_cells": {},
+  "rows_with_decreasing_plc_event_times": [],
+  "cross_batch_collisions": null,
+  "cross_batch_collision_note": "Only one baseline collection is included; cross-batch uniqueness cannot be assessed.",
+  "checks_pass": true
+}

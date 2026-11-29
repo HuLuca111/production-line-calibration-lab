@@ -40,9 +40,12 @@ pairs the 30-minute and immediate-log conditions by shift.
 The results apply to a synthetic, single-product line with fixed logging
 delays and immediate state snapshots. The action comparison uses a
 specified reduction in processing time and a model-based reference.
-A useful next experiment would estimate realistic delay distributions
-from production records and check whether the finding holds when machine
-or buffer state is also delayed.
+The follow-up compares timely state, station and final-output data, then
+tests a second estimator on previously unseen shifts. Under gradual drift,
+retaining past packets and training the output-only decision model gained
+2.77 part-equivalents over the original output rule. A separate client-side
+capture of public machine telemetry found clock disagreement in every poll.
+[Estimator results](estimator-check.md) · [Public-data evidence](validation-followup.md)
 
 **Discussion question.** Which production timestamps and current-state
 signals are typically available, and how could a thesis validate an
