@@ -269,5 +269,29 @@
     "Only the two documented synthetic interaction cases were exercised",
     "The one-page report implements cross-filtering; no drillthrough destination page exists",
     "This is local Desktop validation, not Power BI Service deployment validation"
-  ]
+  ],
+  "source_copy_byte_identical_after_test_window_close": true,
+  "test_windows_closed": true,
+  "source_or_generator_change_required": false,
+  "screenshots": [
+    {
+      "file": "baseline-1000-hour480.png",
+      "width": 1426,
+      "height": 871,
+      "sha256": "5426748873f2eb588534a05526ffdbb0c2de43f85916d357f83b5dd50da91a39",
+      "text_or_exif_metadata": false
+    },
+    {
+      "file": "faster-m2-1023-hour600.png",
+      "width": 1426,
+      "height": 871,
+      "sha256": "9bc32e9a110dff569e127dca4865e74da78c71fc46da21dcf6f4a1f8564cd34b",
+      "text_or_exif_metadata": false
+    }
+  ],
+  "public_evidence_review": {
+    "text_scan_for_private_identifiers": "passed",
+    "screenshot_visual_inspection": "passed; only synthetic report data and visual controls visible",
+    "png_text_and_exif_metadata": "absent"
+  }
 }
