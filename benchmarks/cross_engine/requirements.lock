@@ -1,0 +1,24 @@
+# Optional standalone benchmark environment, Python 3.12.
+# NIST's official page links to https://pypi.org/project/simprocesd/.
+# simprocesd 0.3.0 wheel SHA256:
+# 680022ae3bc27f5e9a4f4ad77f387af69393f4461145fffa198c0d29446dd3e1
+simprocesd==0.3.0
+simpy==4.1.2
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+dill==0.4.1
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+kiwisolver==1.5.1
+packaging==26.3
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6
+pytest==9.2.0
+colorama==0.4.6
+iniconfig==2.3.1
+pluggy==1.7.0
+pygments==2.21.0

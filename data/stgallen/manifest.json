@@ -1,0 +1,315 @@
+{
+  "license": "CC-BY-4.0",
+  "attribution": "Ronny Seiger, University of St.Gallen; see dataset records for contributors",
+  "sources": [
+    {
+      "record": "7440490",
+      "version": "1.0",
+      "filename": "cps_log.txt",
+      "url": "https://zenodo.org/api/records/7440490/files/cps_log.txt/content",
+      "sha256": "924631b17411c4061ec56599f546d76a2f11d0d601bb2aac58c4fd5813fa9e44",
+      "bytes": 2912934
+    },
+    {
+      "record": "7440490",
+      "version": "1.0",
+      "filename": "wfms_log.txt",
+      "url": "https://zenodo.org/api/records/7440490/files/wfms_log.txt/content",
+      "sha256": "b94e2629c23b255ae316c1cf7446607112ad7a06a01e8c4972735e9a71c239ff",
+      "bytes": 85606
+    },
+    {
+      "record": "7440490",
+      "version": "1.0",
+      "filename": "production_process.bpmn",
+      "url": "https://zenodo.org/api/records/7440490/files/production_process.bpmn/content",
+      "sha256": "4371091fea77496755c612cde7f7b5ba13409bbf6484d422294d1e3d6474bfc3",
+      "bytes": 15910
+    },
+    {
+      "record": "7440490",
+      "version": "1.0",
+      "filename": "storage_process.bpmn",
+      "url": "https://zenodo.org/api/records/7440490/files/storage_process.bpmn/content",
+      "sha256": "916103186413cde0ded73c9ab6b9b02acb6cf796d4b32db25b71f5e5c3c472a7",
+      "bytes": 10209
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "test_tenhertz_log_20230411-103455.txt",
+      "url": "https://zenodo.org/api/records/14441997/files/test_tenhertz_log_20230411-103455.txt/content",
+      "sha256": "fabd61da05c55856a303165be8167d16de3976cd5da3874793f8b048659078f6",
+      "bytes": 115149795
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "training_tenhertz_log_20230411-095748.txt",
+      "url": "https://zenodo.org/api/records/14441997/files/training_tenhertz_log_20230411-095748.txt/content",
+      "sha256": "cef033e2c5b314362ab2738f1e90e78b9f3a46e4c76e0c2b644dd279e3d65c35",
+      "bytes": 59901231
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "camunda-activity.json",
+      "url": "https://zenodo.org/api/records/14441997/files/camunda-activity.json/content",
+      "sha256": "4b076db16761a0ccc300b150afe2284bf57e8f8afd68fe2e3b130c6b6eaed154",
+      "bytes": 1382197
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "camunda-process.json",
+      "url": "https://zenodo.org/api/records/14441997/files/camunda-process.json/content",
+      "sha256": "e0c59de80c667baaa001fd44a1494874338dd5375f5b3db69040b53b3fc6cb07",
+      "bytes": 111548
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "production_process.bpmn",
+      "url": "https://zenodo.org/api/records/14441997/files/production_process.bpmn/content",
+      "sha256": "cb68fc08e5f22d7fcf39f9eae36372b2572d75a590dad33891d31881781491f7",
+      "bytes": 15949
+    },
+    {
+      "record": "14441997",
+      "version": "v1",
+      "filename": "storage_process.bpmn",
+      "url": "https://zenodo.org/api/records/14441997/files/storage_process.bpmn/content",
+      "sha256": "8b1f62d8b02d0f4773d174c03cfbda8b720064d0d903230affcc25f224b3fb16",
+      "bytes": 10597
+    }
+  ],
+  "selection": "2022 all source rows; 2024 first source row per station per UTC second in [minimum event time, minimum+180 seconds). No outcome selection.",
+  "timestamp_alignment": "2022 source Z; 2024 naive sensor time assumed UTC+02 for 2023-04-11, workflow offsets preserved; not independently synchronized",
+  "station_mapping": "BPMN activity ID -> explicit connector machine= parameter, else BPMN lane name; same activity ID does not prove historical model equivalence",
+  "activity_station_maps": {
+    "2022": {
+      "Activity_107pam0": "VGR_1",
+      "Activity_0cwptph": "VGR_1",
+      "Event_06fuvj7": "VGR_1",
+      "Activity_1lx6ugd": "HBW_1",
+      "Activity_075b7q0": "WT_1",
+      "Activity_1e6xoye": "OV_1",
+      "Activity_0kh9pn6": "MM_1",
+      "Activity_147au71": "SM_1",
+      "StartEvent_1": "VGR_1",
+      "Activity_0sy1do2": "VGR_1",
+      "Activity_1avu0l6": "VGR_1",
+      "Event_09poftp": "VGR_1",
+      "Activity_1og4zsv": "VGR_1",
+      "Activity_0axsfov": "VGR_1",
+      "Activity_0ek8idg": "HBW_1"
+    },
+    "2024": {
+      "Activity_1e6xoye": "OV_1",
+      "Activity_075b7q0": "WT_1",
+      "Activity_0kh9pn6": "MM_1",
+      "Activity_147au71": "SM_1",
+      "Activity_0cwptph": "VGR_1",
+      "Activity_107pam0": "VGR_1",
+      "Activity_0jtoxii": "VGR_1",
+      "Activity_0cr4src": "VGR_1",
+      "Activity_0aprosy": "HBW_1",
+      "Activity_0sy1do2": "VGR_1",
+      "Activity_1auyxwx": "HBW_1",
+      "Activity_0lzthoo": "VGR_1",
+      "Activity_1avu0l6": "VGR_1",
+      "Activity_0axsfov": "VGR_1",
+      "Activity_1og4zsv": "VGR_1"
+    }
+  },
+  "profiles": {
+    "2022": {
+      "rows": 5515,
+      "stations": {
+        "EC_1": 2214,
+        "HBW_1": 546,
+        "MM_1": 553,
+        "OV_1": 550,
+        "SM_1": 552,
+        "VGR_1": 549,
+        "WT_1": 551
+      },
+      "start": "2022-07-20T16:40:26.020000+00:00",
+      "end": "2022-07-20T17:08:06.020000+00:00",
+      "missing_motor_fields": 2214,
+      "missing_controller_state": 5515,
+      "empty_task_labels": 5515,
+      "sensor_job_id_available": false,
+      "duplicate_station_event_times": 11,
+      "source_order_regressions_per_station": 8,
+      "largest_positive_station_gap_seconds": 118.41,
+      "workflow_intervals_overlapping_recording": 48,
+      "mapped_workflow_intervals_overlapping_recording": 42,
+      "offline_temporal_overlap_not_job_identity": {
+        "no_interval": 5081,
+        "one_interval": 434
+      },
+      "workflow_events": 110,
+      "activity_instances": 55,
+      "unpaired_activity_instances": 0,
+      "rejected_source_rows": [],
+      "source_lines": 5515,
+      "selected_sample": {
+        "rows": 5515,
+        "stations": {
+          "EC_1": 2214,
+          "HBW_1": 546,
+          "MM_1": 553,
+          "OV_1": 550,
+          "SM_1": 552,
+          "VGR_1": 549,
+          "WT_1": 551
+        },
+        "start": "2022-07-20T16:40:26.020000+00:00",
+        "end": "2022-07-20T17:08:06.020000+00:00",
+        "missing_motor_fields": 2214,
+        "missing_controller_state": 5515,
+        "empty_task_labels": 5515,
+        "sensor_job_id_available": false,
+        "duplicate_station_event_times": 11,
+        "source_order_regressions_per_station": 8,
+        "largest_positive_station_gap_seconds": 118.41,
+        "workflow_intervals_overlapping_recording": 48,
+        "mapped_workflow_intervals_overlapping_recording": 42,
+        "offline_temporal_overlap_not_job_identity": {
+          "no_interval": 5081,
+          "one_interval": 434
+        }
+      }
+    },
+    "2024-train": {
+      "rows": 139901,
+      "stations": {
+        "EC_1": 20303,
+        "HBW_1": 19481,
+        "MM_1": 20250,
+        "OV_1": 20114,
+        "SM_1": 19988,
+        "VGR_1": 19658,
+        "WT_1": 20107
+      },
+      "start": "2023-04-11T07:57:48.720000+00:00",
+      "end": "2023-04-11T08:33:45.650000+00:00",
+      "missing_motor_fields": 20303,
+      "missing_controller_state": 0,
+      "empty_task_labels": 119845,
+      "sensor_job_id_available": false,
+      "duplicate_station_event_times": 0,
+      "source_order_regressions_per_station": 0,
+      "largest_positive_station_gap_seconds": 0.38,
+      "workflow_intervals_overlapping_recording": 110,
+      "mapped_workflow_intervals_overlapping_recording": 75,
+      "offline_temporal_overlap_not_job_identity": {
+        "no_interval": 128627,
+        "one_interval": 11274
+      },
+      "workflow_activities": 1727,
+      "workflow_processes": 176,
+      "unpaired_activity_instances": 8,
+      "rejected_source_rows": [],
+      "source_lines": 139901,
+      "selected_sample": {
+        "rows": 1267,
+        "stations": {
+          "EC_1": 181,
+          "HBW_1": 181,
+          "MM_1": 181,
+          "OV_1": 181,
+          "SM_1": 181,
+          "VGR_1": 181,
+          "WT_1": 181
+        },
+        "start": "2023-04-11T07:57:48.720000+00:00",
+        "end": "2023-04-11T08:00:48.100000+00:00",
+        "missing_motor_fields": 181,
+        "missing_controller_state": 0,
+        "empty_task_labels": 1089,
+        "sensor_job_id_available": false,
+        "duplicate_station_event_times": 0,
+        "source_order_regressions_per_station": 0,
+        "largest_positive_station_gap_seconds": 1.14,
+        "workflow_intervals_overlapping_recording": 11,
+        "mapped_workflow_intervals_overlapping_recording": 7,
+        "offline_temporal_overlap_not_job_identity": {
+          "no_interval": 1195,
+          "one_interval": 72
+        }
+      }
+    },
+    "2024-test": {
+      "rows": 268934,
+      "stations": {
+        "EC_1": 39037,
+        "HBW_1": 37326,
+        "MM_1": 38931,
+        "OV_1": 38653,
+        "SM_1": 38602,
+        "VGR_1": 37718,
+        "WT_1": 38667
+      },
+      "start": "2023-04-11T08:34:55.890000+00:00",
+      "end": "2023-04-11T09:44:03.160000+00:00",
+      "missing_motor_fields": 39037,
+      "missing_controller_state": 0,
+      "empty_task_labels": 229913,
+      "sensor_job_id_available": false,
+      "duplicate_station_event_times": 0,
+      "source_order_regressions_per_station": 0,
+      "largest_positive_station_gap_seconds": 0.33,
+      "workflow_intervals_overlapping_recording": 220,
+      "mapped_workflow_intervals_overlapping_recording": 150,
+      "offline_temporal_overlap_not_job_identity": {
+        "no_interval": 247185,
+        "one_interval": 21749
+      },
+      "workflow_activities": 1727,
+      "workflow_processes": 176,
+      "unpaired_activity_instances": 8,
+      "rejected_source_rows": [
+        {
+          "source_row": 72091,
+          "reason": "Invalid isoformat string: '2023-04-11 10:5'"
+        },
+        {
+          "source_row": 72092,
+          "reason": "Invalid isoformat string: '2023-04-11 10:5'"
+        }
+      ],
+      "source_lines": 268936,
+      "selected_sample": {
+        "rows": 1267,
+        "stations": {
+          "EC_1": 181,
+          "HBW_1": 181,
+          "MM_1": 181,
+          "OV_1": 181,
+          "SM_1": 181,
+          "VGR_1": 181,
+          "WT_1": 181
+        },
+        "start": "2023-04-11T08:34:55.890000+00:00",
+        "end": "2023-04-11T08:37:55.100000+00:00",
+        "missing_motor_fields": 181,
+        "missing_controller_state": 0,
+        "empty_task_labels": 1090,
+        "sensor_job_id_available": false,
+        "duplicate_station_event_times": 0,
+        "source_order_regressions_per_station": 0,
+        "largest_positive_station_gap_seconds": 1.16,
+        "workflow_intervals_overlapping_recording": 11,
+        "mapped_workflow_intervals_overlapping_recording": 7,
+        "offline_temporal_overlap_not_job_identity": {
+          "no_interval": 1195,
+          "one_interval": 72
+        }
+      }
+    }
+  },
+  "extract_sha256": "fd92fbb5adee6ea1395f6da897901342cf9b28cbd47bc39d380cf11d6852bdea",
+  "workflow_extract_sha256": "d7221d7d517c5c084a8f92c06c250bc9730ebfa26c2cc8066d48eab65e1f1635"
+}

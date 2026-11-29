@@ -1,0 +1,158 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "ShiftMetrics",
+  "position": {
+    "x": 295,
+    "y": 8,
+    "width": 1053,
+    "height": 173,
+    "z": 375,
+    "tabOrder": 375
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "Shift"
+                }
+              },
+              "queryRef": "Shifts.Shift",
+              "nativeQueryRef": "Shift"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "Parts per hour"
+                }
+              },
+              "queryRef": "Shifts.Parts per hour",
+              "nativeQueryRef": "Parts per hour"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "P90 minutes"
+                }
+              },
+              "queryRef": "Shifts.P90 minutes",
+              "nativeQueryRef": "P90 minutes"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "Mean WIP"
+                }
+              },
+              "queryRef": "Shifts.Mean WIP",
+              "nativeQueryRef": "Mean WIP"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "M1 blocked"
+                }
+              },
+              "queryRef": "Shifts.M1 blocked",
+              "nativeQueryRef": "M1 blocked"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "M2 processing"
+                }
+              },
+              "queryRef": "Shifts.M2 processing",
+              "nativeQueryRef": "M2 processing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "M3 starved"
+                }
+              },
+              "queryRef": "Shifts.M3 starved",
+              "nativeQueryRef": "M3 starved"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Shifts"
+                    }
+                  },
+                  "Property": "Finish log coverage"
+                }
+              },
+              "queryRef": "Shifts.Finish log coverage",
+              "nativeQueryRef": "Finish log coverage"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Shift KPIs | minutes 360 to 720'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

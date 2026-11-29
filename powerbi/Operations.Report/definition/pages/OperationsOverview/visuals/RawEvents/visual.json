@@ -1,0 +1,130 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "RawEvents",
+  "position": {
+    "x": 8,
+    "y": 510,
+    "width": 1340,
+    "height": 278,
+    "z": 5108,
+    "tabOrder": 5108
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Hour key"
+                }
+              },
+              "queryRef": "Trace.Hour key",
+              "nativeQueryRef": "Hour key"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Job"
+                }
+              },
+              "queryRef": "Trace.Job",
+              "nativeQueryRef": "Job"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Sequence"
+                }
+              },
+              "queryRef": "Trace.Sequence",
+              "nativeQueryRef": "Sequence"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Station"
+                }
+              },
+              "queryRef": "Trace.Station",
+              "nativeQueryRef": "Station"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Minute"
+                }
+              },
+              "queryRef": "Trace.Minute",
+              "nativeQueryRef": "Minute"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Trace"
+                    }
+                  },
+                  "Property": "Event"
+                }
+              },
+              "queryRef": "Trace.Event",
+              "nativeQueryRef": "Event"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Representative job path per selected hour | simulator event sequence'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

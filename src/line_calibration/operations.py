@@ -14,6 +14,7 @@ from matplotlib.ticker import PercentFormatter
 
 from line_calibration.line import Line
 from line_calibration.operations_db import RunKpis, initialize_database, read_run_kpis, record_run
+from line_calibration.operations_dashboard import create_event_table, record_events, write_dashboard
 from line_calibration.study import (
     CAPACITIES,
     CHANGE_AT,
@@ -101,6 +102,7 @@ def run_operations(output: Path, profile: str = "full") -> dict:
         simulator_counts = {}
         with closing(sqlite3.connect(stage / "operations.sqlite3")) as connection:
             initialize_database(connection)
+            create_event_table(connection)
             for case in SCENARIOS:
                 for seed in seeds:
                     line = simulate_shift(case, seed)
@@ -115,7 +117,9 @@ def run_operations(output: Path, profile: str = "full") -> dict:
                         observed_until=END,
                         events=line.trace,
                     )
+                    record_events(connection, case.name, seed, line.trace)
             rows = read_run_kpis(connection)
+            write_dashboard(connection, rows, stage)
 
         for row in rows:
             if row.completed_jobs != simulator_counts[row.scenario, row.seed]:
