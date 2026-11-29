@@ -1,5 +1,28 @@
 # Manufacturing Line Simulation and Operations Analytics
 
+**A bottleneck moves. Which production data should reach the engineer first?**
+At minute 160 the engineer can keep the line as it is, shorten M2 service or
+shorten M3 service. In 80 simulated shifts with a gradual M2 slowdown, the
+30-minute output forecast had similar early errors with timely station
+completions (3.22 parts) and timely final departures (3.28). Yet the two
+conditions chose the wrong action in **20/80** and **80/80** shifts,
+respectively, against an independently simulated action ranking.
+The compared policies paid for the same four updates. A shift-level paired
+comparison found **3.85 fewer part-equivalents of decision loss** with station
+completions (95% CI 3.45–4.25). Across scenarios the study could not reliably
+rank station completions against machine and buffer states.
+
+![Paired change in decision loss by priority stream for four production scenarios](docs/figures/decision-priority.png)
+
+| Explore | What you can inspect |
+|---|---|
+| [Decision study and full results](docs/evidence/decision-full/report.md) · [Frozen design](docs/decision-study.md) | Four conditions, three actions, a simulation chooser and a transparent capacity rule. Inspect the information delivered at every decision. |
+| [Physical station replay](docs/physical-replay.md) | Seven stations on the University of St.Gallen laboratory line. Trace the observation and its simulated receipt time back to a source row. |
+| [Operations dashboard and SQL](docs/dashboard.md) · [Power BI project](powerbi/Operations.pbip) | Select a simulated shift and hour, inspect blocked jobs, and compare the same seed under both improvement options. |
+| [Independent NIST engine](docs/cross-engine.md) | Reproduce 27 checks on deterministic flow, blocking, random service and two product types. |
+
+### Earlier forecast study
+
 How much does a delayed processing log cost a production forecast? After a
 simulated bottleneck change, a 30-minute reporting delay increased the early
 forecast error by **0.88 parts per 30-minute window** in 32 holdout shifts
@@ -36,8 +59,9 @@ the [pinned benchmark environment](docs/cross-engine.md).
 [External data, coverage and results](docs/empirical-validation.md) ·
 [SQL KPI query](src/line_calibration/operations_kpis.sql)
 
-To rebuild the paper's figure and typeset the Markdown manuscript, run
-`uv run --locked python scripts/paper_figure.py` followed by
+To rebuild the paper's figures and typeset the Markdown manuscript, run
+`uv run --locked python scripts/paper_figure.py`,
+`uv run --locked python scripts/decision_figure.py` and
 `uv run --with reportlab==4.4.9 python scripts/render_paper.py`.
 
 ## Thesis demo on delayed operation logs

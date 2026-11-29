@@ -24,6 +24,35 @@ def test_binary_boundary_intervals_retain_uncertainty_with_no_events_or_all_even
     assert zero["n"] == all_events["n"] == 80
 
 
+@pytest.mark.parametrize("corruption", ["duplicate", "duplicate_replacement", "missing", "unexpected_seed", "unexpected_condition"])
+def test_reaggregation_rejects_invalid_shift_identities_before_overwriting_outputs(tmp_path, corruption):
+    config = DecisionConfig(replications=2, forecast_particles=1, truth_particles=2)
+    run_decision_study(config, tmp_path)
+    outputs = {name: (tmp_path / name).read_bytes() for name in ("summary.json", "report.md")}
+    csv_path = tmp_path / "decisions.csv"
+    with csv_path.open(newline="", encoding="utf-8") as file:
+        reader = csv.DictReader(file)
+        columns = reader.fieldnames
+        rows = list(reader)
+    if corruption == "duplicate":
+        rows.append(dict(rows[0]))  # Complete Cartesian set, but not unique.
+    elif corruption == "duplicate_replacement":
+        rows[-1] = dict(rows[0])  # Unchanged count: one duplicate and one missing key.
+    elif corruption == "missing":
+        rows.pop()
+    elif corruption == "unexpected_seed":
+        rows[0]["seed"] = str(config.first_seed + config.replications)
+    else:
+        rows[0]["stream"] = "unconfigured_sensor"
+    with csv_path.open("w", newline="", encoding="utf-8") as file:
+        writer = csv.DictWriter(file, fieldnames=columns)
+        writer.writeheader()
+        writer.writerows(rows)
+    with pytest.raises(ValueError, match="identity"):
+        rebuild_decision_summary(tmp_path)
+    assert {name: (tmp_path / name).read_bytes() for name in outputs} == outputs
+
+
 def test_small_study_reports_paired_shifts_and_auditable_actions(tmp_path):
     config = DecisionConfig(replications=2, forecast_particles=2, truth_particles=4)
     report = run_decision_study(config, tmp_path)

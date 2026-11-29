@@ -6,11 +6,13 @@ affect forecasts and capacity decisions. [Working paper](working-paper.pdf)
 
 ## CV entry in English
 
-**Manufacturing Line Simulation and Forecast Validation** | Python, SimPy, SQL, SQLite, SciPy, GitHub Actions
+**Manufacturing Simulation and Decision Analytics** | Python, SimPy, SQL, SQLite, Power BI, SciPy, GitHub Actions
 
 - Built a finite-buffer production simulation and SQLite event pipeline to compare throughput, P90 part flow time and station utilization. In 24 paired simulated shifts, shortening bottleneck processing increased throughput by 6.93 parts/hour.
 - Designed and replicated an experiment on delayed operation logs. Across 32 independent holdout shifts, a 30-minute delay increased early forecast MAE by 0.88 parts per forecast (95% CI 0.70 to 1.06).
 - Evaluated simple hourly forecasting baselines on a public bottling production series, preserving missing hours and using a chronological split with 209 observed test targets.
+
+For a research application, lead with the subsequent decision experiment. Compared three telemetry streams and three capacity actions over 320 simulated histories, evaluating each action against 128 matched future draws per history. With gradual drift, timely station completions reduced mean decision loss by 3.85 part-equivalents versus timely sink counts (paired 95% CI 3.45–4.25). For an operations application, lead with the shift dashboard, drill from the six-hour output to a blocked job, then explain the matched layout comparison. [Decision results](evidence/decision-full/report.md) · [Power BI and SQL case](dashboard.md) · [Physical station replay](physical-replay.md)
 
 ## Interview example
 

@@ -85,3 +85,36 @@ before claiming the experiment reproducible.
 
 Use `--summarize-only --out docs/evidence/decision-full` to rebuild intervals and
 the report from the saved per-shift CSV without rerunning simulated futures.
+
+Reporting update recorded at **2026-11-29 01:43 UTC**: quick and full summaries
+were reaggregated with Wilson intervals from their existing CSVs. This is a
+reversible reporting correction; the frozen simulation design, seeds and raw
+stochastic outcomes were preserved. No workstation-specific byte hashes are
+part of the scientific evidence, because Git normalizes text line endings.
+
+## Recorded full-run findings
+
+The [full report](evidence/decision-full/report.md) uses 80 independent shifts
+per scenario, 24 forecast particles and 128 matched truth futures; it took
+543.5 seconds. Periodic fresh sink data had more regret than fresh states by
+2.723 completed items [95% paired CI 2.391, 3.055] after the abrupt change,
+3.932 [3.579, 4.286] during gradual drift, and 2.921 [2.593, 3.248] after the
+bottleneck shift. Stable stream contrasts and every states-versus-stations
+contrast included zero. These experiments therefore support fresh localized
+telemetry over this simple sink-only estimator under change, without
+establishing an overall winner between states and station events.
+
+Simulation also had no universal advantage over the same-input fluid rule.
+With periodic fresh states it reduced stable-case regret by 0.760
+[0.494, 1.027]; with periodic station records during gradual drift its regret
+was 0.226 [0.061, 0.390] higher than the rule. Queue transients, estimation
+noise, finite forecast particles and intervention costs all affect this
+comparison. A stable line can rationally improve M3 to drain buffered work;
+the protocol does not assume that a stable scenario implies keep.
+
+No periodic state/event decision was wrong in the 80 bottleneck-shift shifts,
+but its Wilson wrong-action interval is [0%, 4.58%]. Zero observed regret
+produces a degenerate t interval and does not prove zero population regret.
+All 128-future oracle gaps were resolved by the specified paired-SE rule in
+this run, while finite-oracle selection bias and the synthetic assumptions
+remain limitations.

@@ -6,20 +6,20 @@ Continuous outcomes and paired differences use 95% t intervals over independent 
 
 ## Periodic updates: which stream helps when?
 
-| Scenario | Fresh stream | Early MAE | Regret [95% CI] | Wrong action | Oracle unresolved | Updates | Net utility |
+| Scenario | Fresh stream | Early MAE | Regret [95% CI] | Wrong action [Wilson 95% CI] | Oracle unresolved [Wilson 95% CI] | Updates | Net utility |
 |---|---|---:|---|---:|---:|---:|---:|
-| stable | states | 1.250 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 29.206 |
-| stable | stations | 1.344 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 29.206 |
-| stable | sink | 1.188 | 1.156 [-1.090, 3.403] | 50.0% | 0.0% | 4.00 | 28.050 |
-| abrupt_m2 | states | 6.625 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 21.347 |
-| abrupt_m2 | stations | 6.531 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 21.347 |
-| abrupt_m2 | sink | 6.938 | 2.078 [-0.177, 4.333] | 75.0% | 0.0% | 4.00 | 19.269 |
-| gradual_m2 | states | 3.750 | 1.312 [-1.111, 3.736] | 50.0% | 0.0% | 4.00 | 20.081 |
-| gradual_m2 | stations | 3.719 | 0.703 [-1.535, 2.941] | 25.0% | 0.0% | 4.00 | 20.691 |
-| gradual_m2 | sink | 3.062 | 3.828 [1.488, 6.168] | 100.0% | 0.0% | 4.00 | 17.566 |
-| bottleneck_shift | states | 7.688 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 21.253 |
-| bottleneck_shift | stations | 7.625 | 0.000 [0.000, 0.000] | 0.0% | 0.0% | 4.00 | 21.253 |
-| bottleneck_shift | sink | 7.812 | 4.047 [2.106, 5.988] | 100.0% | 0.0% | 4.00 | 17.206 |
+| stable | states | 1.250 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 29.206 |
+| stable | stations | 1.344 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 29.206 |
+| stable | sink | 1.188 | 1.156 [-1.090, 3.403] | 50.0% [15.0%, 85.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 28.050 |
+| abrupt_m2 | states | 6.625 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 21.347 |
+| abrupt_m2 | stations | 6.531 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 21.347 |
+| abrupt_m2 | sink | 6.938 | 2.078 [-0.177, 4.333] | 75.0% [30.1%, 95.4%] | 0.0% [0.0%, 49.0%] | 4.00 | 19.269 |
+| gradual_m2 | states | 3.750 | 1.312 [-1.111, 3.736] | 50.0% [15.0%, 85.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 20.081 |
+| gradual_m2 | stations | 3.719 | 0.703 [-1.535, 2.941] | 25.0% [4.6%, 69.9%] | 0.0% [0.0%, 49.0%] | 4.00 | 20.691 |
+| gradual_m2 | sink | 3.062 | 3.828 [1.488, 6.168] | 100.0% [51.0%, 100.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 17.566 |
+| bottleneck_shift | states | 7.688 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 21.253 |
+| bottleneck_shift | stations | 7.625 | 0.000 [0.000, 0.000] | 0.0% [0.0%, 49.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 21.253 |
+| bottleneck_shift | sink | 7.812 | 4.047 [2.106, 5.988] | 100.0% [51.0%, 100.0%] | 0.0% [0.0%, 49.0%] | 4.00 | 17.206 |
 
 Paired stream differences in regret (negative favors the first stream):
 
@@ -101,5 +101,5 @@ Regret and wrong-action frequency use the best of three finite truth sample mean
 - `summary.json`: configuration, package versions, all condition intervals and prespecified paired contrasts.
 
 ```powershell
-python -m line_calibration.decision_study --replications 4 --forecast-particles 4 --truth-particles 16 --first-seed 4200 --out docs/evidence/decision-quick
+python -m line_calibration.decision_study --replications 4 --forecast-particles 4 --truth-particles 16 --first-seed 4200 --out "docs/evidence/decision-quick"
 ```

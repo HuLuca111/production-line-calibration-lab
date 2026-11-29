@@ -4,7 +4,7 @@ Independent working paper | Production Line Calibration Lab | November 2026
 
 ## Abstract
 
-Production forecasts often receive machine states and completed-operation records at different times. This study isolates the effect of delayed processing records after a simulated bottleneck change. A 30-minute delay increased early threshold-policy MAE by 0.70 parts per forecast across 24 shifts and by 0.88 (95% CI 0.70 to 1.06) across 32 independent holdout shifts. Under stable processing the holdout difference was close to zero. A delayed model also underestimated the simulated benefit of shortening bottleneck service. An external replay of 209 observed bottling-line hours found lower errors for a fixed training mean than for either recent-output baseline. The experiments identify when stale measurements matter and show why a simple comparator and observation coverage belong in an operational assessment.
+Production forecasts often receive machine states and completed-operation records at different times. This study isolates the effect of delayed processing records after a simulated bottleneck change. A 30-minute delay increased early threshold-policy MAE by 0.70 parts per forecast across 24 shifts and by 0.88 (95% CI 0.70 to 1.06) across 32 independent holdout shifts. Under stable processing the holdout difference was close to zero. A delayed model also underestimated the simulated benefit of shortening bottleneck service. An external replay of 209 observed bottling-line hours found lower errors for a fixed training mean than for either recent-output baseline. A follow-up experiment selects among three capacity actions over 320 simulated histories. Under gradual drift, timely station completions and timely sink counts gave similar forecast errors but wrong-action rates of 25% and 100%, respectively. A physical laboratory replay audits station-level visibility under imposed transport delay.
 
 ### Research question
 
@@ -66,11 +66,33 @@ The frozen training mean had the lowest MAE, 137.45 gallons per hourly total. Th
 
 The independent simulations test reproducibility under new random trajectories from a common generator. The exact machine snapshot, independent service durations, uninterrupted supply, one product and abrupt single-station change describe a favorable setting for calibration. Different latency distributions, product mix, downtime or partial state visibility can change both the size and direction of an effect. Finite rollouts contribute noise to each forecast. The intervals summarize variation across simulated shifts under the specified procedure.
 
-The engineering comparison uses one paired realized future per shift. Individual realized gains therefore fluctuate around what could be expected from its starting state. The external source records production at an hourly resolution. Its publication contains no ingestion timestamps for estimating the operator's true reporting delay. Consequently, the external analysis can test a related availability question using real recorded outputs, while transferring the synthetic M2 effect size to a particular plant would require operation-level validation.
+The original M2 intervention check uses one paired realized future per shift. Individual realized gains therefore fluctuate around what could be expected from its starting state. The external source records production at an hourly resolution. Its publication contains no ingestion timestamps for estimating the operator's true reporting delay. Consequently, the external analysis can test a related availability question using real recorded outputs, while transferring the synthetic M2 effect size to a particular plant would require operation-level validation.
 
 ### Conclusion
 
 During an abrupt M2 slowdown, timely processing records improved short-horizon forecasts and the estimate of a prospective cycle-time change. The stable control and the sparse bottling series show why the size and operational value of that improvement depend on the operating regime, the available sensors and the strength of simple baselines. A plant-level study would need paired event and ingestion times, equipment state and an independently measured intervention outcome.
+
+<!-- pagebreak -->
+
+## Follow-up experiment: choosing a station to improve
+
+At minute 160 of each simulated shift, a controller may keep operating, shorten new M2 jobs by 25%, or shorten new M3 jobs by 25%. Each intervention costs the equivalent of 2.5 finished parts. For each of four operating conditions, 80 independent histories are evaluated with 24 forecast draws and 128 separate truth draws per history. The truth simulator evaluates all three actions from the same actual state with matched future randomness. A fixed, periodic or state-triggered update policy supplies both a simulation chooser and a fluid-capacity rule. Each paid refresh gives one stream priority and delays the others by 40 minutes. Regret measures expected net output forgone by the selected action relative to the best estimated action.
+
+![Paired stream effects on decision loss](figures/decision-priority.png)
+
+Figure 2. Periodic updates and the simulation chooser. Points compare each fast stream to timely machine and buffer states. Larger positive values indicate more lost part-equivalents per decision. Whiskers show exploratory paired 95% intervals across shifts. Equal packet counts allow comparisons at the same assumed price. Payload sizes and physical collection costs differ.
+
+In the gradual slowdown, timely completion logs and timely sink counts produced similar early output MAE (3.22 and 3.28 parts), yet wrong actions occurred in 20/80 and 80/80 shifts. Relative to fresh states, prioritizing sink counts cost an extra 2.72 part-equivalents per decision in the abrupt slowdown, 3.93 in the gradual slowdown and 2.92 after a bottleneck shift. The stable comparison included zero. Paired intervals for completion logs versus states also included zero in every condition. At this horizon the results support measuring station-level information when capacity changes. They leave the choice between those two station-level streams open. The assumed action costs, finite simulated reference and simplified telemetry-to-state mapping bound the interpretation.
+
+<!-- pagebreak -->
+
+## What the laboratory data can verify
+
+The University of St.Gallen public factory recordings [6, 7] let us test the reconstruction of evidence available at a given instant. For each sensor row the replay retains its original line number, station, measured event time and motor observation. It computes a separate receipt time under a declared transport scenario. Workflow intervals supply retrospective candidates for station/activity matching. Sensor messages lack a shared workpiece key, and workflow labels never enter the online decision input.
+
+Among 268,934 valid rows in the complete 2024 test recording, 21,749 overlap a mapped workflow interval. These temporal candidates cannot establish job identity. In the 180-second test excerpt, a two-second imposed delay with delivery perturbations changes motor status at 9 of 210 comparable station decisions (4.29%); the corresponding training excerpt has 7 of 210 (3.33%). A comparison can be unknown if the station has no applicable signal or no message has arrived. The 2024 local sensor clock is aligned to UTC using an assumed two-hour offset. The data support an audit of state visibility. Actual network delay and the economic benefit of intervening remain unmeasured.
+
+Independent software verification uses NIST SimPROCESD 0.3.0 [8]. With matched job durations, both engines agreed on recorded service, transfer and departure times and final states in all 27 full-profile comparisons, including deterministic blocking, stochastic buffers and an AAB product mix. In a separate operations case, adding upstream buffer space raised mean WIP from 5.94 to 7.94 jobs while average throughput stayed at 43.51 parts/hour. The trace-backed dashboard links those estimates to their underlying SQL rows and simulated events.
 
 <!-- pagebreak -->
 
@@ -91,3 +113,9 @@ The project used AI assistance for software implementation and preparation of th
 [4] K. Herps, Q.-V. Dang, T. G. Martagan and I. Adan (2022). A simulation-based approach to design an automated high-mix low-volume manufacturing system. Journal of Manufacturing Systems, 64, 1-18. [Publisher](https://doi.org/10.1016/j.jmsy.2022.05.013)
 
 [5] G. A. David, P. M. de Carvalho Monson and C. Soares Junior (2026). Industrial Production Time-Series Dataset from a Beverage Bottling Line, version 1.0. Zenodo. [Data record and license](https://doi.org/10.5281/zenodo.18146866)
+
+[6] R. Seiger (2022). Fischertechnik Smart Factory Model, University of St.Gallen. [Source and CC BY 4.0 license](https://zenodo.org/records/7440490)
+
+[7] R. Seiger and contributors (2024). Smart factory sensor messages and process executions, University of St.Gallen. [Source and CC BY 4.0 license](https://zenodo.org/records/14441997)
+
+[8] National Institute of Standards and Technology. SimPROCESD, version 0.3.0. [Software and distribution](https://www.nist.gov/services-resources/software/simprocesd)

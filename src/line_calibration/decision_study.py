@@ -9,6 +9,7 @@ import csv
 from dataclasses import asdict
 from importlib.metadata import version
 import json
+from itertools import product
 from math import sqrt
 from pathlib import Path
 import platform
@@ -114,6 +115,7 @@ def _format_rate(interval: dict) -> str:
 
 def _write_report(output: Path, report: dict) -> None:
     config = report["config"]
+    portable_output = output.name if output.is_absolute() else output.as_posix()
     lines = [
         "# Equal-budget decision experiment", "",
         f"Frozen protocol: [decision-study.md](../../decision-study.md). {config['replications']} independent shifts per scenario; {config['forecast_particles']} Gamma forecast particles and {config['truth_particles']} independent lognormal truth futures per shift. Runtime: {report['runtime_seconds']:.1f} seconds.", "",
@@ -155,9 +157,37 @@ def _write_report(output: Path, report: dict) -> None:
         "- `truth-futures.csv`: independent matched action counts for every truth future.",
         "- `updates.csv`: every paid packet and its three delivery cutoffs.",
         "- `summary.json`: configuration, package versions, all condition intervals and prespecified paired contrasts.", "",
-        f"```powershell\npython -m line_calibration.decision_study --replications {config['replications']} --forecast-particles {config['forecast_particles']} --truth-particles {config['truth_particles']} --first-seed {config['first_seed']} --out {output.as_posix()}\n```", "",
+        f"```powershell\npython -m line_calibration.decision_study --replications {config['replications']} --forecast-particles {config['forecast_particles']} --truth-particles {config['truth_particles']} --first-seed {config['first_seed']} --out \"{portable_output}\"\n```", "",
     ])
     (output / "report.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def _validate_decision_identities(rows: list[dict], config: DecisionConfig) -> None:
+    """Require one row per configured shift and condition before aggregation."""
+    expected = set(product(
+        SCENARIOS,
+        range(config.first_seed, config.first_seed + config.replications),
+        STREAMS,
+        POLICIES,
+        ("simulation", "rule"),
+    ))
+    seen: set[tuple] = set()
+    duplicate_count = 0
+    for row in rows:
+        try:
+            key = (row["scenario"], int(row["seed"]), row["stream"], row["policy"], row["chooser"])
+        except (KeyError, TypeError, ValueError) as exc:
+            raise ValueError("Malformed decision identity in decisions.csv.") from exc
+        duplicate_count += key in seen
+        seen.add(key)
+    missing = expected - seen
+    unexpected = seen - expected
+    if duplicate_count or missing or unexpected:
+        raise ValueError(
+            "Invalid decision identity table: "
+            f"{duplicate_count} duplicate rows, {len(missing)} missing identities, "
+            f"{len(unexpected)} unexpected identities."
+        )
 
 
 def rebuild_decision_summary(output: Path) -> dict:
@@ -165,6 +195,8 @@ def rebuild_decision_summary(output: Path) -> dict:
     report = json.loads((output / "summary.json").read_text(encoding="utf-8"))
     with (output / "decisions.csv").open(newline="", encoding="utf-8") as file:
         rows = list(csv.DictReader(file))
+    config = DecisionConfig(**report["config"])
+    _validate_decision_identities(rows, config)
     for row in rows:
         for name in ("regret", "early_mae", "net_utility", "telemetry_cost", "intervention_cost"):
             row[name] = float(row[name])
