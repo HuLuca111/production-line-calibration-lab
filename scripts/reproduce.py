@@ -55,7 +55,10 @@ def main() -> None:
     run("line_calibration.keyed_replay", "--out", output / "keyed")
     run("line_calibration.receipt_audit", "analyze", "--out", output / "receipts/summary.json")
     run("line_calibration.cnc_outcomes", "analyze", "--out", output / "cnc-outcomes.json")
+    subprocess.run([sys.executable, str(ROOT / "scripts/verify_part_serials.py"),
+                    "--output", str(output / "numbered-card-audit.json")], cwd=ROOT, check=True)
     run("line_calibration.channel_value", "--profile", args.profile, "--out", output / "channel-value")
+    run("line_calibration.estimator_check", "--profile", args.profile, "--out", output / "estimator-check")
     subprocess.run([sys.executable, str(ROOT / "scripts/build_powerbi.py"), "--database",
                     str(output / "operations/operations.sqlite3"), "--out", str(output / "powerbi")],
                    cwd=ROOT, check=True)

@@ -16,6 +16,8 @@ For a research application, lead with the subsequent decision experiment. Compar
 
 ## Interview example
 
+In the follow-up, a learned final-output estimator gained 2.77 part-equivalents over its original rule under gradual drift but lost 1.60 on a stable line. Timely station observations still improved decisions under the same learned recipe. For an interview, show one held-out shift, the packets that reached each estimator by minute 160 and the realized utility of its chosen action. The accompanying public-data audits trace separate questions about client receipt clocks, numbered items and inspected output. [Estimator study](estimator-check.md) · [Source audits](validation-followup.md)
+
 An upstream buffer addition left throughput unchanged in all 24 simulation
 pairs and increased mean shift P90 flow time by 2.95 minutes. M2 was already
 processing for 99.9% of the observation window. Shortening M2 processing

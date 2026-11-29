@@ -96,6 +96,24 @@ Independent software verification uses NIST SimPROCESD 0.3.0 [8]. With matched j
 
 <!-- pagebreak -->
 
+## What changes under a different estimator?
+
+A second estimator tests the interpretation of the gradual-slowdown result. At minute 160 the original estimator uses the latest delivered view. A ridge regression can also retain earlier delivered views. We trained one model per stream on simulated intervention outcomes from the original 320 histories and fixed the recipe before testing. Inputs exclude the scenario label, random seed, future events and true machine speed. All policies were scored on the same 96 matched future draws per new history. Training on known simulator families gives the learned policy an advantage a plant would need its own data to establish.
+
+On 32 new gradual-slowdown histories, the learned final-output policy gained 2.77 completed-item equivalents over the original output policy (paired 95% interval 1.75 to 3.79). On 32 stable histories, it lost 1.60 (0.76 to 2.44). Within the gradual scenario the learned station policy still exceeded the learned output policy by 1.75 (0.86 to 2.63). These exploratory intervals condition on one fitted training set. Interpreting the original loss gap therefore requires specifying the estimator and how much delivered history it uses.
+
+### What could a faster connection be worth?
+
+A separate, prespecified run compared timely station completions with timely machine and buffer states across 256 independently seeded histories per scenario. Both policies purchased four messages and paid the same action charge. Dividing their paired utility difference by four gives a break-even additional acquisition price per update. Under gradual drift the mean state premium was 0.033 completed-item equivalents per packet (98.75% interval -0.004 to 0.070). Under a moving bottleneck the policies chose the same action in all 256 histories; a Wilson 95% upper bound of 1.48% still permits rare disagreement. None of the four scenarios established a preferred stream at equal prices under the prespecified criteria.
+
+### Checks with observed production data
+
+Actual receipt timestamps from 24 requests to a public MTConnect service gave a median elapsed request time of 359 ms. All 24 server response clocks were ahead of their recorded local receipt. These measurements establish what this client had received by a decision time. A one-way factory delay would need synchronized clocks and a receiver in that factory. Independent data on nine production workflows showed 56 verifiable child-run links but a single repeated QR value. In a NIST workcell, pre-numbered cards supplied a different, within-run key linking 14 controller events for each of 60 items.
+
+In 18 University of Michigan CNC trials, 14 runs completed and 10 produced acceptable inspected items. At 4 bar with a worn tool, one high-feed run stopped early and the other was rejected despite its shorter recorded layer time. This illustrates why a measured speed increase also needs a good-output denominator. These sources validate individual observations. Facility-specific intervention costs and realized financial returns remain open. [Data sources, protocols and full numerical results](https://github.com/HuLuca111/production-line-calibration-lab/blob/main/docs/validation-followup.md)
+
+<!-- pagebreak -->
+
 ## Data, code and references
 
 The open repository contains the SimPy model, independent station streams, SQLite event ledger and standalone KPI SQL, frozen holdout protocol, shift-level differences, empirical source attribution, tests and one-command reproduction instructions. The quick profile exercises the software. The full profile regenerates the numerical results used here. All dates on the empirical calendar and all simulated observation windows use the conventions recorded with their respective datasets. [Project and replication instructions](https://github.com/HuLuca111/production-line-calibration-lab)

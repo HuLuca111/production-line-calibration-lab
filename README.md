@@ -9,16 +9,23 @@ conditions chose the wrong action in **20/80** and **80/80** shifts,
 respectively, against an independently simulated action ranking.
 The compared policies paid for the same four updates. A shift-level paired
 comparison found **3.85 fewer part-equivalents of decision loss** with station
-completions (95% CI 3.45–4.25). Across scenarios the study could not reliably
-rank station completions against machine and buffer states.
+completions (95% CI 3.45–4.25) under the original estimator.
 
 ![Paired change in decision loss by priority stream for four production scenarios](docs/figures/decision-priority.png)
 
-**Follow-up validation.** Real receipt clocks from a public machine-data service,
-nine explicitly keyed production runs and 18 physical CNC trials test three
-different assumptions behind the simulation. A separate independent seed bank
-estimates how much extra one telemetry stream could cost before its decision
-advantage disappears. [Evidence and limits](docs/validation-followup.md)
+**How much of that gap depends on the estimator?** On 32 new gradual-slowdown
+histories, a ridge model trained on earlier simulations and given the four
+previously delivered updates improved the sink policy by **2.77 part-equivalents**
+(paired 95% interval 1.75–3.79). It still trailed the similarly trained station
+policy by 1.75. Across 1,024 independently seeded histories, a separate
+comparison could not reliably rank the original state and station policies
+at equal acquisition prices. [Estimator and holdout](docs/estimator-check.md) ·
+[Value per update](docs/channel-value.md)
+
+Public data test the model's assumptions at different points in the production
+process. Inspect client receipt times, nine keyed workflows, 60 numbered cards
+in a robot workcell and the observed outcomes of 18 physical CNC trials.
+[Evidence and limits](docs/validation-followup.md)
 
 | Explore | What you can inspect |
 |---|---|
@@ -53,8 +60,9 @@ uv run --locked python scripts/reproduce.py --profile full --out results/full-re
 ```
 
 The full command rebuilds the SQLite database, interactive dashboard, Power BI
-project, original forecast and intervention studies, 32-shift holdout, both
-physical data replays and the three-action decision experiment. The 24-shift
+project, original forecast and intervention studies, 32-shift holdout, public
+data replays and audits, three-action experiment, channel-cost comparison and
+estimator sensitivity check. The 24-shift
 forecast and the intervention control are reconciled seed by seed. Quick uses
 fewer Monte Carlo draws and the same public data. To include the NIST engine
 in the same command, add `--cross-engine-python PATH/TO/PYTHON` pointing to

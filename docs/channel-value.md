@@ -75,7 +75,7 @@ primary simultaneous interval lies within the margin and the same 20-disagreemen
 gate holds. This tolerance is declared rather than fitted to outcomes; it is
 not a factory-derived willingness to pay. Exact equality cannot be established.
 If paired observations are constant, suppress inferential economic endpoints
-and mark priority/equivalence unresolved. Report the95% Wilson decision-
+and mark priority/equivalence unresolved. Report the 95% Wilson decision-
 disagreement interval: zero observed differences still allow rare unobserved
 differences. An all-tie sample must not imply a zero-width population interval
 or prove zero value. A failed superiority test is not evidence of equivalence.

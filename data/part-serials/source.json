@@ -1,0 +1,28 @@
+{
+  "dataset_title": "Process and robot data from a two robot workcell representative performing representative manufacturing operations",
+  "publisher": "National Institute of Standards and Technology (NIST)",
+  "dataset_doi": "10.18434/mds2-2361",
+  "dataset_landing_page": "https://data.nist.gov/od/id/mds2-2361",
+  "catalog_record": "https://catalog.data.gov/dataset/process-and-robot-data-from-a-two-robot-workcell-representative-performing-representative--bc247",
+  "license_name": "NIST Open License",
+  "license_url": "https://www.nist.gov/open/license",
+  "access_level": "public",
+  "retrieved_utc": "2026-11-29",
+  "source_archive_url": "https://data.nist.gov/od/ds/mds2-2361/PLC%20Data.zip",
+  "source_readme_url": "https://data.nist.gov/od/ds/mds2-2361/README.txt",
+  "source_test_plan_url": "https://data.nist.gov/od/ds/mds2-2361/Setup%20and%20Testplan.txt",
+  "source_archive_sha256": "28DCAA79254FD67DADB419E3A16573355F09B58026F9CA23533B1CD02D05B258",
+  "extracted_member": "PLC Data/PartData.csv",
+  "extracted_member_sha256": "7DEBD44A02B5C90221B36CC4843CF26DCD7FE5BA50E856D4325B66CAF9525606",
+  "stored_csv_sha256": "106DA5C3FB87E804C48D3CF6F066B25C4B001E1FFA65CB5DC8F3DBD07C8E3880",
+  "normalization": "The extracted CSV's CRLF line endings were changed to LF; all headers, field values, and row order are unchanged.",
+  "source_collection": "Baseline Data Collection, 2018-04-18",
+  "source_context": "The NIST README describes 60 pre-numbered cards/parts fed to a two-robot workcell. PartData.csv contains the PLC's Part Number field and event timestamps. The Part Number is treated here as the controller's within-run trace key for a physically numbered card; it is not represented as a manufacturer-assigned serial number.",
+  "attribution": "National Institute of Standards and Technology, Process and robot data from a two robot workcell representative performing representative manufacturing operations, DOI 10.18434/mds2-2361. Extracted PartData.csv is redistributed under the NIST Open License. Original spelling and values are preserved.",
+  "limitations": [
+    "Only the baseline collection is included; uniqueness across separate runs/batches is not tested.",
+    "Complete is a process-completion flag, not a quality inspection pass/fail label.",
+    "All rows are from one PLC source; there is no independent external inspection/photo join in this excerpt.",
+    "Robot controller event times are on device clocks and are not ordered against PLC times by this audit."
+  ]
+}
