@@ -39,6 +39,8 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--profile", choices=("quick", "full"), default="quick")
     parser.add_argument("--out", type=Path, default=Path("results/reproduction"))
+    parser.add_argument("--cross-engine-python", type=Path,
+                        help="Interpreter with benchmarks/cross_engine/requirements.lock installed.")
     args = parser.parse_args()
     output = args.out.resolve()
     # Resolve destinations before switching each subprocess to the checkout root.
@@ -48,8 +50,17 @@ def main() -> None:
         "--out", output / "action-validation")
     run("line_calibration.replication", "--profile", args.profile, "--out", output / "replication")
     run("line_calibration.empirical", "--out", output / "empirical")
+    run("line_calibration.physical_replay", "--out", output / "physical")
+    run("line_calibration.decision_study", "--profile", args.profile, "--out", output / "decision")
+    subprocess.run([sys.executable, str(ROOT / "scripts/build_powerbi.py"), "--database",
+                    str(output / "operations/operations.sqlite3"), "--out", str(output / "powerbi")],
+                   cwd=ROOT, check=True)
+    if args.cross_engine_python:
+        subprocess.run([str(args.cross_engine_python.resolve()), str(ROOT / "benchmarks/cross_engine/run.py"),
+                        "--profile", "full" if args.profile == "full" else "smoke",
+                        "--output", str(output / "cross-engine.json")], cwd=ROOT, check=True)
     n = verify_action_baselines(output)
-    print(f"All analyses completed. Realized baseline output matched in {n} paired shifts.")
+    print(f"Portfolio reproduced. Realized baseline output matched in {n} paired shifts.")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,5713 @@
+{
+  "config": {
+    "replications": 4,
+    "forecast_particles": 4,
+    "truth_particles": 16,
+    "first_seed": 4200
+  },
+  "runtime_seconds": 3.1224712000694126,
+  "versions": {
+    "python": "3.12.14",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "simpy": "4.1.2"
+  },
+  "protocol": {
+    "scenarios": [
+      "stable",
+      "abrupt_m2",
+      "gradual_m2",
+      "bottleneck_shift"
+    ],
+    "streams": [
+      "states",
+      "stations",
+      "sink"
+    ],
+    "policies": [
+      "fixed",
+      "periodic",
+      "state_trigger"
+    ],
+    "capacities": [
+      3,
+      3
+    ],
+    "nominal_means": [
+      0.9,
+      1.0,
+      1.1
+    ],
+    "lag": 40,
+    "packet_cap": 4,
+    "packet_cost": 0.05,
+    "action_factor": 0.75,
+    "actions": [
+      {
+        "name": "keep",
+        "station": null,
+        "cost": 0.0
+      },
+      {
+        "name": "m2",
+        "station": 1,
+        "cost": 2.5
+      },
+      {
+        "name": "m3",
+        "station": 2,
+        "cost": 2.5
+      }
+    ],
+    "decision_origin": 160,
+    "horizon": 30,
+    "statistical_unit": "independent shift",
+    "truth_mc_oracle_warning": "Finite matched-future oracle; selection bias and unresolved gaps remain.",
+    "marginal_binary_intervals": "95% Wilson score",
+    "continuous_and_paired_intervals": "95% Student t over independent shifts"
+  },
+  "by_condition": [
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.4375,
+        "lower": -0.9548202585616221,
+        "upper": 1.8298202585616221,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.96875,
+        "lower": 27.11617480841521,
+        "upper": 30.82132519158479,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.140625,
+        "lower": -1.0658751890367233,
+        "upper": 3.3471251890367233,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.265625,
+        "lower": 25.833127177191802,
+        "upper": 30.698122822808198,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.25,
+        "lower": -0.08921384067853966,
+        "upper": 2.5892138406785397,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.20625,
+        "lower": 28.664566655127988,
+        "upper": 29.747933344872013,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.046875,
+        "lower": -0.9278060458953983,
+        "upper": 3.021556045895398,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.25,
+        "lower": -0.08921384067853966,
+        "upper": 2.5892138406785397,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.159375,
+        "lower": 26.230298898005103,
+        "upper": 30.0884511019949,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.21875,
+        "lower": 0.541797994253201,
+        "upper": 1.895702005746799,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.231250000000003,
+        "lower": 28.712447599082928,
+        "upper": 29.750052400917077,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.046875,
+        "lower": -0.9278060458953983,
+        "upper": 3.021556045895398,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.21875,
+        "lower": 0.541797994253201,
+        "upper": 1.895702005746799,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.184375000000003,
+        "lower": 26.254068783193805,
+        "upper": 30.1146812168062,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.4375,
+        "lower": -0.9548202585616221,
+        "upper": 1.8298202585616221,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.96875,
+        "lower": 27.11617480841521,
+        "upper": 30.82132519158479,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.140625,
+        "lower": -1.0658751890367233,
+        "upper": 3.3471251890367233,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.265625,
+        "lower": 25.833127177191802,
+        "upper": 30.698122822808198,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.34375,
+        "lower": 0.16842630793352997,
+        "upper": 2.51907369206647,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.20625,
+        "lower": 28.664566655127988,
+        "upper": 29.747933344872013,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.34375,
+        "lower": 0.16842630793352997,
+        "upper": 2.51907369206647,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.20625,
+        "lower": 28.664566655127988,
+        "upper": 29.747933344872013,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.3125,
+        "lower": 0.6528137306200691,
+        "upper": 1.972186269379931,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.243750000000002,
+        "lower": 28.693372118161196,
+        "upper": 29.794127881838808,
+        "n": 4
+      },
+      "mean_updates": 3.25,
+      "mean_telemetry_cost": 0.16250000000000003,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.3125,
+        "lower": 0.6528137306200691,
+        "upper": 1.972186269379931,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 29.243750000000002,
+        "lower": 28.693372118161196,
+        "upper": 29.794127881838808,
+        "n": 4
+      },
+      "mean_updates": 3.25,
+      "mean_telemetry_cost": 0.16250000000000003,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.4375,
+        "lower": -0.9548202585616221,
+        "upper": 1.8298202585616221,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.96875,
+        "lower": 27.11617480841521,
+        "upper": 30.82132519158479,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.140625,
+        "lower": -1.0658751890367233,
+        "upper": 3.3471251890367233,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.6875,
+        "lower": 0.5107746095319368,
+        "upper": 2.8642253904680635,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.265625,
+        "lower": 25.833127177191802,
+        "upper": 30.698122822808198,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 1.15625,
+        "lower": -1.0904137322504837,
+        "upper": 3.4029137322504837,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.1875,
+        "lower": 0.5081172790509962,
+        "upper": 1.8668827209490038,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.05,
+        "lower": 25.40501527064349,
+        "upper": 30.694984729356513,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 2.46875,
+        "lower": 1.646644772496355,
+        "upper": 3.290855227503645,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.1875,
+        "lower": 0.5081172790509962,
+        "upper": 1.8668827209490038,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 26.7375,
+        "lower": 26.024957390974773,
+        "upper": 27.45004260902523,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.0,
+      "action_counts": {
+        "keep": 4,
+        "m2": 0,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.4375,
+        "lower": -0.9548202585616221,
+        "upper": 1.8298202585616221,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.1875,
+        "lower": 0.04488986437839082,
+        "upper": 2.3301101356216094,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 28.806250000000002,
+        "lower": 26.961092842287105,
+        "upper": 30.6514071577129,
+        "n": 4
+      },
+      "mean_updates": 3.25,
+      "mean_telemetry_cost": 0.16250000000000003,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "stable",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.75,
+        "lower": -0.2340501371468522,
+        "upper": 3.734050137146852,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 1.1875,
+        "lower": 0.04488986437839082,
+        "upper": 2.3301101356216094,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 27.493750000000002,
+        "lower": 25.711856837862364,
+        "upper": 29.27564316213764,
+        "n": 4
+      },
+      "mean_updates": 3.25,
+      "mean_telemetry_cost": 0.16250000000000003,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 0,
+        "m3": 1
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.390625,
+        "lower": 2.358349016335237,
+        "upper": 6.422900983664762,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.15625,
+        "lower": 15.523105020972956,
+        "upper": 18.789394979027044,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.859375,
+        "lower": 1.9405805227267463,
+        "upper": 5.778169477273254,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.6875,
+        "lower": 15.615661155356463,
+        "upper": 19.759338844643537,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.625,
+        "lower": 4.183539556220612,
+        "upper": 9.066460443779388,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.625,
+        "lower": 4.183539556220612,
+        "upper": 9.066460443779388,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.21875,
+        "lower": 1.74309470615318,
+        "upper": 6.69440529384682,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.21875,
+        "lower": 1.74309470615318,
+        "upper": 6.69440529384682,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.390625,
+        "lower": 2.358349016335237,
+        "upper": 6.422900983664762,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.15625,
+        "lower": 15.523105020972956,
+        "upper": 18.789394979027044,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.859375,
+        "lower": 1.9405805227267463,
+        "upper": 5.778169477273254,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.6875,
+        "lower": 15.615661155356463,
+        "upper": 19.759338844643537,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.53125,
+        "lower": 4.513422864755207,
+        "upper": 8.549077135244794,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.53125,
+        "lower": 4.513422864755207,
+        "upper": 8.549077135244794,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.34375,
+        "lower": 2.3128939827596025,
+        "upper": 6.3746060172403975,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.34375,
+        "lower": 2.3128939827596025,
+        "upper": 6.3746060172403975,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.346875,
+        "lower": 20.39513279226148,
+        "upper": 22.29861720773852,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 4,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.390625,
+        "lower": 2.358349016335237,
+        "upper": 6.422900983664762,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.15625,
+        "lower": 15.523105020972956,
+        "upper": 18.789394979027044,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.859375,
+        "lower": 1.9405805227267463,
+        "upper": 5.778169477273254,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 9.8125,
+        "lower": 7.654915430043538,
+        "upper": 11.970084569956462,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.6875,
+        "lower": 15.615661155356463,
+        "upper": 19.759338844643537,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 2.078125,
+        "lower": -0.1771435142180522,
+        "upper": 4.333393514218052,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.9375,
+        "lower": 4.439968092805643,
+        "upper": 9.435031907194357,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.26875,
+        "lower": 17.426883425244398,
+        "upper": 21.110616574755603,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 1,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.65625,
+        "lower": -1.4322303878424334,
+        "upper": 2.7447303878424334,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 6.9375,
+        "lower": 4.439968092805643,
+        "upper": 9.435031907194357,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.690625,
+        "lower": 17.917403373733023,
+        "upper": 23.463846626266978,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 3,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 2.671875,
+        "lower": -0.5449604201913592,
+        "upper": 5.888710420191359,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.03125,
+        "lower": 2.5823738095049644,
+        "upper": 7.480126190495035,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 18.675,
+        "lower": 16.060101383717683,
+        "upper": 21.28989861628232,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 1,
+        "m3": 1
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.28125,
+        "lower": -1.0743011390346076,
+        "upper": 3.6368011390346076,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.03125,
+        "lower": 2.5823738095049644,
+        "upper": 7.480126190495035,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.065625,
+        "lower": 17.426411436888035,
+        "upper": 22.704838563111966,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.421875,
+        "lower": 2.3069235888597404,
+        "upper": 6.536826411140259,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.171875,
+        "lower": 15.475603333436336,
+        "upper": 18.868146666563664,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.8125,
+        "lower": 1.6155457275204816,
+        "upper": 6.009454272479518,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.78125,
+        "lower": 15.879498388173406,
+        "upper": 19.683001611826594,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 1.3125,
+        "lower": -1.111342125451562,
+        "upper": 3.736342125451562,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.75,
+        "lower": 1.8770710906222448,
+        "upper": 5.622928909377755,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.08125,
+        "lower": 17.206317541189822,
+        "upper": 22.95618245881018,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.28125,
+        "lower": -1.0784962467909516,
+        "upper": 3.6409962467909516,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.75,
+        "lower": 1.8770710906222448,
+        "upper": 5.622928909377755,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.1125,
+        "lower": 17.782985625425912,
+        "upper": 22.44201437457409,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 1.3125,
+        "lower": -1.111342125451562,
+        "upper": 3.736342125451562,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.71875,
+        "lower": 1.6615666166761105,
+        "upper": 3.7759333833238893,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.106250000000003,
+        "lower": 17.276254851299548,
+        "upper": 22.936245148700458,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.28125,
+        "lower": -1.0784962467909516,
+        "upper": 3.6409962467909516,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.71875,
+        "lower": 1.6615666166761105,
+        "upper": 3.7759333833238893,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.137500000000003,
+        "lower": 17.81319960925166,
+        "upper": 22.461800390748344,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.421875,
+        "lower": 2.3069235888597404,
+        "upper": 6.536826411140259,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.171875,
+        "lower": 15.475603333436336,
+        "upper": 18.868146666563664,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.8125,
+        "lower": 1.6155457275204816,
+        "upper": 6.009454272479518,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.78125,
+        "lower": 15.879498388173406,
+        "upper": 19.683001611826594,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.703125,
+        "lower": -1.5345325584026068,
+        "upper": 2.940782558402607,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.71875,
+        "lower": 2.4993708911108063,
+        "upper": 4.938129108889194,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.690625,
+        "lower": 18.40775030306136,
+        "upper": 22.973499696938642,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 3,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.28125,
+        "lower": -1.0784962467909516,
+        "upper": 3.6409962467909516,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.71875,
+        "lower": 2.4993708911108063,
+        "upper": 4.938129108889194,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.1125,
+        "lower": 17.782985625425912,
+        "upper": 22.44201437457409,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 1.375,
+        "lower": -1.152710692636509,
+        "upper": 3.902710692636509,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.625,
+        "lower": 1.8129823352343057,
+        "upper": 3.437017664765694,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.043750000000003,
+        "lower": 17.296752927783096,
+        "upper": 22.79074707221691,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 2,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.953125,
+        "lower": -0.1272493605774514,
+        "upper": 4.033499360577451,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.625,
+        "lower": 1.8129823352343057,
+        "upper": 3.437017664765694,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.465625000000003,
+        "lower": 17.170478940392673,
+        "upper": 21.760771059607332,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 1,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.421875,
+        "lower": 2.3069235888597404,
+        "upper": 6.536826411140259,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.171875,
+        "lower": 15.475603333436336,
+        "upper": 18.868146666563664,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.8125,
+        "lower": 1.6155457275204816,
+        "upper": 6.009454272479518,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.4375,
+        "lower": 2.980386395983233,
+        "upper": 5.894613604016767,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.78125,
+        "lower": 15.879498388173406,
+        "upper": 19.683001611826594,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 3.828125,
+        "lower": 1.4881963777810863,
+        "upper": 6.168053622218913,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.0625,
+        "lower": 0.2053976433986202,
+        "upper": 5.91960235660138,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.565625,
+        "lower": 15.832818496813317,
+        "upper": 19.298431503186684,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 2.65625,
+        "lower": 2.4059693468330092,
+        "upper": 2.9065306531669908,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 3.0625,
+        "lower": 0.2053976433986202,
+        "upper": 5.91960235660138,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 18.7375,
+        "lower": 18.053281753821935,
+        "upper": 19.421718246178067,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.0,
+      "action_counts": {
+        "keep": 4,
+        "m2": 0,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.421875,
+        "lower": 2.3069235888597404,
+        "upper": 6.536826411140259,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.0625,
+        "lower": 1.2424023584661628,
+        "upper": 2.8825976415338372,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 16.996875000000003,
+        "lower": 15.282200148410364,
+        "upper": 18.71154985158964,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.25,
+        "lower": 1.3113343968126612,
+        "upper": 5.188665603187339,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 2.0625,
+        "lower": 1.2424023584661628,
+        "upper": 2.8825976415338372,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 18.168750000000003,
+        "lower": 15.907867660940155,
+        "upper": 20.42963233905985,
+        "n": 4
+      },
+      "mean_updates": 3.5,
+      "mean_telemetry_cost": 0.17500000000000002,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 0,
+        "m3": 1
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.84375,
+        "lower": -1.8414390700831285,
+        "upper": 3.5289390700831285,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.609375,
+        "lower": 17.52330723328889,
+        "upper": 23.69544276671111,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.703125,
+        "lower": -1.4264368004392938,
+        "upper": 4.832686800439294,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.75,
+        "lower": 16.362805767406797,
+        "upper": 23.137194232593203,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.6875,
+        "lower": 5.227207075398489,
+        "upper": 10.14779292460151,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.253125,
+        "lower": 20.586602420887395,
+        "upper": 21.919647579112606,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.6875,
+        "lower": 5.227207075398489,
+        "upper": 10.14779292460151,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.253125,
+        "lower": 20.586602420887395,
+        "upper": 21.919647579112606,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.84375,
+        "lower": 3.6325854921635283,
+        "upper": 8.054914507836472,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.265625,
+        "lower": 20.618986623450624,
+        "upper": 21.912263376549376,
+        "n": 4
+      },
+      "mean_updates": 3.75,
+      "mean_telemetry_cost": 0.1875,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "states",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.84375,
+        "lower": 3.6325854921635283,
+        "upper": 8.054914507836472,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.265625,
+        "lower": 20.618986623450624,
+        "upper": 21.912263376549376,
+        "n": 4
+      },
+      "mean_updates": 3.75,
+      "mean_telemetry_cost": 0.1875,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.84375,
+        "lower": -1.8414390700831285,
+        "upper": 3.5289390700831285,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.609375,
+        "lower": 17.52330723328889,
+        "upper": 23.69544276671111,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.703125,
+        "lower": -1.4264368004392938,
+        "upper": 4.832686800439294,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.75,
+        "lower": 16.362805767406797,
+        "upper": 23.137194232593203,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.625,
+        "lower": 5.5137540716091955,
+        "upper": 9.736245928390804,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.253125,
+        "lower": 20.586602420887395,
+        "upper": 21.919647579112606,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.625,
+        "lower": 5.5137540716091955,
+        "upper": 9.736245928390804,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 21.253125,
+        "lower": 20.586602420887395,
+        "upper": 21.919647579112606,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 2.5,
+      "action_counts": {
+        "keep": 0,
+        "m2": 0,
+        "m3": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.84375,
+        "lower": -1.8414390700831285,
+        "upper": 3.5289390700831285,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.375,
+        "lower": 3.5448051320995955,
+        "upper": 7.2051948679004045,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.421875,
+        "lower": 17.328508653673545,
+        "upper": 23.515241346326455,
+        "n": 4
+      },
+      "mean_updates": 3.75,
+      "mean_telemetry_cost": 0.1875,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "stations",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.71875,
+        "lower": -1.440301381544518,
+        "upper": 4.8778013815445185,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 5.375,
+        "lower": 3.5448051320995955,
+        "upper": 7.2051948679004045,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.546875,
+        "lower": 16.51682480039854,
+        "upper": 22.57692519960146,
+        "n": 4
+      },
+      "mean_updates": 3.75,
+      "mean_telemetry_cost": 0.1875,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 0.84375,
+        "lower": -1.8414390700831285,
+        "upper": 3.5289390700831285,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 20.609375,
+        "lower": 17.52330723328889,
+        "upper": 23.69544276671111,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.875,
+      "action_counts": {
+        "keep": 1,
+        "m2": 0,
+        "m3": 3
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "fixed",
+      "chooser": "rule",
+      "regret": {
+        "mean": 1.703125,
+        "lower": -1.4264368004392938,
+        "upper": 4.832686800439294,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 10.6875,
+        "lower": 9.761657413887765,
+        "upper": 11.613342586112235,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 19.75,
+        "lower": 16.362805767406797,
+        "upper": 23.137194232593203,
+        "n": 4
+      },
+      "mean_updates": 0.0,
+      "mean_telemetry_cost": 0.0,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 0,
+        "m3": 2
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 4.046875,
+        "lower": 2.1058725024641936,
+        "upper": 5.9878774975358064,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.8125,
+        "lower": 5.379155236661695,
+        "upper": 10.245844763338305,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.20625,
+        "lower": 14.867554541831012,
+        "upper": 19.54494545816899,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 1,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "periodic",
+      "chooser": "rule",
+      "regret": {
+        "mean": 4.046875,
+        "lower": 2.1058725024641936,
+        "upper": 5.9878774975358064,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 7.8125,
+        "lower": 5.379155236661695,
+        "upper": 10.245844763338305,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.20625,
+        "lower": 14.867554541831012,
+        "upper": 19.54494545816899,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.625,
+      "action_counts": {
+        "keep": 3,
+        "m2": 1,
+        "m3": 0
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "simulation",
+      "regret": {
+        "mean": 3.203125,
+        "lower": -0.6446522142815745,
+        "upper": 7.0509022142815745,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.96875,
+        "lower": 3.4858447723747625,
+        "upper": 6.4516552276252375,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 18.05,
+        "lower": 14.224026441388808,
+        "upper": 21.875973558611193,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 1.25,
+      "action_counts": {
+        "keep": 2,
+        "m2": 1,
+        "m3": 1
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "stream": "sink",
+      "policy": "state_trigger",
+      "chooser": "rule",
+      "regret": {
+        "mean": 3.421875,
+        "lower": 3.326657488698199,
+        "upper": 3.517092511301801,
+        "n": 4
+      },
+      "wrong_action_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "wrong_action_rate_resolved_only": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
+      "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "shared_forecast_early_mae": {
+        "mean": 4.96875,
+        "lower": 3.4858447723747625,
+        "upper": 6.4516552276252375,
+        "n": 4
+      },
+      "net_utility": {
+        "mean": 17.83125,
+        "lower": 17.259944932189196,
+        "upper": 18.402555067810805,
+        "n": 4
+      },
+      "mean_updates": 4.0,
+      "mean_telemetry_cost": 0.2,
+      "mean_intervention_cost": 0.0,
+      "action_counts": {
+        "keep": 4,
+        "m2": 0,
+        "m3": 0
+      }
+    }
+  ],
+  "paired_contrasts": [
+    {
+      "scenario": "stable",
+      "comparison": "stations minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "sink minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "stations minus sink; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "stations minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.09375,
+        "lower": -0.8584251130180076,
+        "upper": 1.0459251130180076,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "sink minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 1.15625,
+        "lower": -1.0904137322504837,
+        "upper": 3.4029137322504837,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.0625,
+        "lower": -1.3768654142877514,
+        "upper": 1.2518654142877514,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "stations minus sink; periodic; simulation",
+      "regret_difference": {
+        "mean": -1.15625,
+        "lower": -3.4029137322504837,
+        "upper": 1.0904137322504837,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.15625,
+        "lower": -0.520702005746799,
+        "upper": 0.833202005746799,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "stations minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.09375,
+        "lower": -1.1991188115215063,
+        "upper": 1.3866188115215063,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "sink minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 0.4375,
+        "lower": -0.9548202585616221,
+        "upper": 1.8298202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.03125,
+        "lower": -1.5052354160074297,
+        "upper": 1.4427354160074297,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "stations minus sink; state_trigger; simulation",
+      "regret_difference": {
+        "mean": -0.4375,
+        "lower": -1.8298202585616221,
+        "upper": 0.9548202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.125,
+        "lower": -1.204330208619854,
+        "upper": 1.454330208619854,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; states; fixed",
+      "regret_difference": {
+        "mean": -0.703125,
+        "lower": -2.940782558402607,
+        "upper": 1.5345325584026068,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; states; periodic",
+      "regret_difference": {
+        "mean": -1.046875,
+        "lower": -3.021556045895398,
+        "upper": 0.9278060458953983,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; states; state_trigger",
+      "regret_difference": {
+        "mean": -1.046875,
+        "lower": -3.021556045895398,
+        "upper": 0.9278060458953983,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "periodic minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -0.4375,
+        "lower": -1.8298202585616221,
+        "upper": 0.9548202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.4375,
+        "lower": -2.533072022469664,
+        "upper": 1.6580720224696641,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "state_trigger minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -0.4375,
+        "lower": -1.8298202585616221,
+        "upper": 0.9548202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.46875,
+        "lower": -1.9427354160074297,
+        "upper": 1.0052354160074297,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; stations; fixed",
+      "regret_difference": {
+        "mean": -0.703125,
+        "lower": -2.940782558402607,
+        "upper": 1.5345325584026068,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; stations; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; stations; state_trigger",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "periodic minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -0.4375,
+        "lower": -1.8298202585616221,
+        "upper": 0.9548202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.34375,
+        "lower": -2.072985420522057,
+        "upper": 1.3854854205220568,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "state_trigger minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -0.4375,
+        "lower": -1.8298202585616221,
+        "upper": 0.9548202585616221,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.375,
+        "lower": -1.8810684069280745,
+        "upper": 1.1310684069280745,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; sink; fixed",
+      "regret_difference": {
+        "mean": -0.703125,
+        "lower": -2.940782558402607,
+        "upper": 1.5345325584026068,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; sink; periodic",
+      "regret_difference": {
+        "mean": -1.3125,
+        "lower": -3.736342125451562,
+        "upper": 1.111342125451562,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "simulation minus rule; sink; state_trigger",
+      "regret_difference": {
+        "mean": -1.3125,
+        "lower": -3.736342125451562,
+        "upper": 1.111342125451562,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "periodic minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": 0.71875,
+        "lower": -1.568633281922665,
+        "upper": 3.006133281922665,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.5,
+        "lower": -1.829330208619854,
+        "upper": 0.829330208619854,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "stable",
+      "comparison": "state_trigger minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.5,
+        "lower": -1.8093391419025027,
+        "upper": 0.8093391419025027,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "sink minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus sink; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.09375,
+        "lower": -0.8445919595009721,
+        "upper": 0.6570919595009721,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "sink minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 2.078125,
+        "lower": -0.1771435142180522,
+        "upper": 4.333393514218052,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.3125,
+        "lower": -1.5140885690902453,
+        "upper": 2.1390885690902453,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus sink; periodic; simulation",
+      "regret_difference": {
+        "mean": -2.078125,
+        "lower": -4.333393514218052,
+        "upper": 0.1771435142180522,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.40625,
+        "lower": -1.8255398088511128,
+        "upper": 1.0130398088511128,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.125,
+        "lower": -0.8628621250354052,
+        "upper": 1.1128621250354052,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "sink minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 2.671875,
+        "lower": -0.5449604201913592,
+        "upper": 5.888710420191359,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.8125,
+        "lower": -0.7494471646629619,
+        "upper": 2.374447164662962,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "stations minus sink; state_trigger; simulation",
+      "regret_difference": {
+        "mean": -2.671875,
+        "lower": -5.888710420191359,
+        "upper": 0.5449604201913592,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.6875,
+        "lower": -1.491356476078722,
+        "upper": 0.1163564760787219,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; states; fixed",
+      "regret_difference": {
+        "mean": 0.53125,
+        "lower": -1.1594245996819696,
+        "upper": 2.2219245996819694,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; states; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; states; state_trigger",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "periodic minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -4.390625,
+        "lower": -6.422900983664762,
+        "upper": -2.358349016335237,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -3.1875,
+        "lower": -5.716514644589441,
+        "upper": -0.6584853554105594,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "state_trigger minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -4.390625,
+        "lower": -6.422900983664762,
+        "upper": -2.358349016335237,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -5.59375,
+        "lower": -9.566417275859358,
+        "upper": -1.621082724140643,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; stations; fixed",
+      "regret_difference": {
+        "mean": 0.53125,
+        "lower": -1.1594245996819696,
+        "upper": 2.2219245996819694,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; stations; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; stations; state_trigger",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "periodic minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -4.390625,
+        "lower": -6.422900983664762,
+        "upper": -2.358349016335237,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -3.28125,
+        "lower": -5.772834607533682,
+        "upper": -0.7896653924663188,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "state_trigger minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -4.390625,
+        "lower": -6.422900983664762,
+        "upper": -2.358349016335237,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -5.46875,
+        "lower": -8.837889477975454,
+        "upper": -2.0996105220245465,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; sink; fixed",
+      "regret_difference": {
+        "mean": 0.53125,
+        "lower": -1.1594245996819696,
+        "upper": 2.2219245996819694,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; sink; periodic",
+      "regret_difference": {
+        "mean": 1.421875,
+        "lower": -1.2285573748446028,
+        "upper": 4.072307374844603,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "simulation minus rule; sink; state_trigger",
+      "regret_difference": {
+        "mean": 1.390625,
+        "lower": -1.2184359012861692,
+        "upper": 3.999685901286169,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "periodic minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": -2.3125,
+        "lower": -2.569282532095065,
+        "upper": -2.055717467904935,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -2.875,
+        "lower": -5.04173337948805,
+        "upper": -0.7082666205119503,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "abrupt_m2",
+      "comparison": "state_trigger minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": -1.71875,
+        "lower": -3.5588257463547563,
+        "upper": 0.12132574635475635,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -4.78125,
+        "lower": -8.034898491170878,
+        "upper": -1.5276015088291208,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "sink minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus sink; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": -0.609375,
+        "lower": -2.5486782172822595,
+        "upper": 1.3299282172822595,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.03125,
+        "lower": -1.1372049430418902,
+        "upper": 1.0747049430418902,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "sink minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 2.515625,
+        "lower": -0.6971082931760866,
+        "upper": 5.728358293176086,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.6875,
+        "lower": -2.832825467495058,
+        "upper": 1.457825467495058,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus sink; periodic; simulation",
+      "regret_difference": {
+        "mean": -3.125,
+        "lower": -5.056851291757745,
+        "upper": -1.193148708242255,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.65625,
+        "lower": -1.32197569557577,
+        "upper": 2.63447569557577,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 0.0625,
+        "lower": -3.2687523676861336,
+        "upper": 3.3937523676861336,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.09375,
+        "lower": -1.0319730749321796,
+        "upper": 0.8444730749321796,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "sink minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 3.109375,
+        "lower": -0.7091591136175999,
+        "upper": 6.9279091136176,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.65625,
+        "lower": -0.9959413604745019,
+        "upper": -0.3165586395254981,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "stations minus sink; state_trigger; simulation",
+      "regret_difference": {
+        "mean": -3.046875,
+        "lower": -5.0530270490027505,
+        "upper": -1.0407229509972495,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.5625,
+        "lower": -0.05591422928089895,
+        "upper": 1.180914229280899,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; states; fixed",
+      "regret_difference": {
+        "mean": 0.609375,
+        "lower": -1.3299282172822595,
+        "upper": 2.5486782172822595,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; states; periodic",
+      "regret_difference": {
+        "mean": 0.03125,
+        "lower": -3.5420890688569573,
+        "upper": 3.6045890688569573,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; states; state_trigger",
+      "regret_difference": {
+        "mean": 0.03125,
+        "lower": -3.5420890688569573,
+        "upper": 3.6045890688569573,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "periodic minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -3.109375,
+        "lower": -6.9279091136176,
+        "upper": 0.7091591136175999,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.6875,
+        "lower": -2.795620470084412,
+        "upper": 1.4206204700844118,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "state_trigger minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -3.109375,
+        "lower": -6.9279091136176,
+        "upper": 0.7091591136175999,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -1.71875,
+        "lower": -2.4695919595009723,
+        "upper": -0.9679080404990279,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; stations; fixed",
+      "regret_difference": {
+        "mean": 0.609375,
+        "lower": -1.3299282172822595,
+        "upper": 2.5486782172822595,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; stations; periodic",
+      "regret_difference": {
+        "mean": -0.578125,
+        "lower": -4.659574098508969,
+        "upper": 3.503324098508969,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; stations; state_trigger",
+      "regret_difference": {
+        "mean": -0.578125,
+        "lower": -4.659574098508969,
+        "upper": 3.503324098508969,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "periodic minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -3.71875,
+        "lower": -6.074301139034608,
+        "upper": -1.3631988609653924,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.71875,
+        "lower": -2.8385671779615302,
+        "upper": 1.4010671779615302,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "state_trigger minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -3.046875,
+        "lower": -5.0530270490027505,
+        "upper": -1.0407229509972495,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -1.8125,
+        "lower": -3.2329507823040142,
+        "upper": -0.39204921769598555,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; sink; fixed",
+      "regret_difference": {
+        "mean": 0.609375,
+        "lower": -1.3299282172822595,
+        "upper": 2.5486782172822595,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; sink; periodic",
+      "regret_difference": {
+        "mean": 1.171875,
+        "lower": -0.9847543370013518,
+        "upper": 3.328504337001352,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "simulation minus rule; sink; state_trigger",
+      "regret_difference": {
+        "mean": 1.171875,
+        "lower": -0.9847543370013518,
+        "upper": 3.328504337001352,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "periodic minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": -0.59375,
+        "lower": -2.4833274937622014,
+        "upper": 1.2958274937622014,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -1.375,
+        "lower": -4.42628536079935,
+        "upper": 1.6762853607993504,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "gradual_m2",
+      "comparison": "state_trigger minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -2.375,
+        "lower": -3.362862125035405,
+        "upper": -1.3871378749645948,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "sink minus states; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus sink; fixed; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.0625,
+        "lower": -1.0436646774734788,
+        "upper": 0.9186646774734788,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "sink minus states; periodic; simulation",
+      "regret_difference": {
+        "mean": 4.046875,
+        "lower": 2.1058725024641936,
+        "upper": 5.9878774975358064,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.125,
+        "lower": -1.8838207610178097,
+        "upper": 2.1338207610178097,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus sink; periodic; simulation",
+      "regret_difference": {
+        "mean": -4.046875,
+        "lower": -5.9878774975358064,
+        "upper": -2.1058725024641936,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.1875,
+        "lower": -1.5798202585616221,
+        "upper": 1.2048202585616221,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 0.84375,
+        "lower": -1.8414390700831285,
+        "upper": 3.5289390700831285,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.46875,
+        "lower": -1.6327993432913819,
+        "upper": 0.6952993432913819,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "sink minus states; state_trigger; simulation",
+      "regret_difference": {
+        "mean": 3.203125,
+        "lower": -0.6446522142815745,
+        "upper": 7.0509022142815745,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -0.875,
+        "lower": -2.4327199656680385,
+        "upper": 0.6827199656680387,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "stations minus sink; state_trigger; simulation",
+      "regret_difference": {
+        "mean": -2.359375,
+        "lower": -8.704748824309842,
+        "upper": 3.985998824309841,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.40625,
+        "lower": -1.643994103834593,
+        "upper": 2.456494103834593,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; states; fixed",
+      "regret_difference": {
+        "mean": -0.859375,
+        "lower": -3.5942897936031866,
+        "upper": 1.8755397936031866,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; states; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; states; state_trigger",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "periodic minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -0.84375,
+        "lower": -3.5289390700831285,
+        "upper": 1.8414390700831285,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -3.0,
+        "lower": -5.653695594200954,
+        "upper": -0.34630440579904587,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "state_trigger minus fixed; states; simulation",
+      "regret_difference": {
+        "mean": -0.84375,
+        "lower": -3.5289390700831285,
+        "upper": 1.8414390700831285,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -4.84375,
+        "lower": -6.632954963025027,
+        "upper": -3.054545036974974,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; stations; fixed",
+      "regret_difference": {
+        "mean": -0.859375,
+        "lower": -3.5942897936031866,
+        "upper": 1.8755397936031866,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; stations; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; stations; state_trigger",
+      "regret_difference": {
+        "mean": -0.875,
+        "lower": -3.6596405171232442,
+        "upper": 1.9096405171232442,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "periodic minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": -0.84375,
+        "lower": -3.5289390700831285,
+        "upper": 1.8414390700831285,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -3.0625,
+        "lower": -5.41314738413294,
+        "upper": -0.71185261586706,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "state_trigger minus fixed; stations; simulation",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": -4.384895389734749,
+        "upper": 4.384895389734749,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -5.3125,
+        "lower": -7.011927071975996,
+        "upper": -3.613072928024004,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; sink; fixed",
+      "regret_difference": {
+        "mean": -0.859375,
+        "lower": -3.5942897936031866,
+        "upper": 1.8755397936031866,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; sink; periodic",
+      "regret_difference": {
+        "mean": 0.0,
+        "lower": -3.248070659062777,
+        "upper": 3.248070659062777,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "simulation minus rule; sink; state_trigger",
+      "regret_difference": {
+        "mean": -0.21875,
+        "lower": -4.056338954546508,
+        "upper": 3.6188389545465074,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.0,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "periodic minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": 3.203125,
+        "lower": 2.4528321023344315,
+        "upper": 3.9534178976655685,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -2.875,
+        "lower": -5.04173337948805,
+        "upper": -0.7082666205119503,
+        "n": 4
+      }
+    },
+    {
+      "scenario": "bottleneck_shift",
+      "comparison": "state_trigger minus fixed; sink; simulation",
+      "regret_difference": {
+        "mean": 2.359375,
+        "lower": -0.24715743464614626,
+        "upper": 4.965907434646146,
+        "n": 4
+      },
+      "shared_early_mae_difference": {
+        "mean": -5.71875,
+        "lower": -7.031860649883076,
+        "upper": -4.405639350116924,
+        "n": 4
+      }
+    }
+  ]
+}

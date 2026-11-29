@@ -1,0 +1,113 @@
+scenario,engine,job_id,station,started_at,finished_at,transferred_at
+deterministic_timing,SimPy,1,0,0.0,1.0,1.0
+deterministic_timing,SimPy,1,1,1.0,3.0,3.0
+deterministic_timing,SimPy,2,0,1.0,2.0,2.0
+deterministic_timing,SimPy,2,1,3.0,5.0,5.0
+deterministic_timing,SimPy,3,0,2.0,3.0,3.0
+deterministic_timing,SimPy,3,1,5.0,7.0,7.0
+deterministic_timing,SimPy,4,0,3.0,4.0,5.0
+deterministic_timing,SimPy,4,1,7.0,9.0,9.0
+deterministic_timing,SimPy,5,0,5.0,6.0,7.0
+deterministic_timing,SimPy,5,1,9.0,11.0,11.0
+deterministic_timing,SimPy,6,0,7.0,8.0,9.0
+deterministic_timing,SimPy,6,1,11.0,13.0,13.0
+deterministic_timing,SimPy,7,0,9.0,10.0,11.0
+deterministic_timing,SimPy,7,1,13.0,15.0,15.0
+deterministic_timing,SimPy,8,0,11.0,12.0,13.0
+deterministic_timing,SimPy,8,1,15.0,17.0,17.0
+deterministic_timing,SimPy,9,0,13.0,14.0,15.0
+deterministic_timing,SimPy,9,1,17.0,19.0,19.0
+deterministic_timing,SimPy,10,0,15.0,16.0,17.0
+deterministic_timing,SimPy,10,1,19.0,21.0,21.0
+deterministic_timing,SimPy,11,0,17.0,18.0,19.0
+deterministic_timing,SimPy,11,1,21.0,23.0,23.0
+deterministic_timing,SimPy,12,0,19.0,20.0,21.0
+deterministic_timing,SimPy,12,1,23.0,25.0,25.0
+deterministic_timing,SimPy,13,0,21.0,22.0,23.0
+deterministic_timing,SimPy,13,1,25.0,27.0,27.0
+deterministic_timing,SimPy,14,0,23.0,24.0,25.0
+deterministic_timing,SimPy,14,1,27.0,29.0,29.0
+deterministic_timing,SimPy,15,0,25.0,26.0,27.0
+deterministic_timing,SimPy,16,0,27.0,28.0,29.0
+deterministic_timing,SimPy,17,0,29.0,30.0,
+deterministic_timing,NIST SimPROCESD,1,0,0.0,1.0,1.0
+deterministic_timing,NIST SimPROCESD,1,1,1.0,3.0,3.0
+deterministic_timing,NIST SimPROCESD,2,0,1.0,2.0,2.0
+deterministic_timing,NIST SimPROCESD,2,1,3.0,5.0,5.0
+deterministic_timing,NIST SimPROCESD,3,0,2.0,3.0,3.0
+deterministic_timing,NIST SimPROCESD,3,1,5.0,7.0,7.0
+deterministic_timing,NIST SimPROCESD,4,0,3.0,4.0,5.0
+deterministic_timing,NIST SimPROCESD,4,1,7.0,9.0,9.0
+deterministic_timing,NIST SimPROCESD,5,0,5.0,6.0,7.0
+deterministic_timing,NIST SimPROCESD,5,1,9.0,11.0,11.0
+deterministic_timing,NIST SimPROCESD,6,0,7.0,8.0,9.0
+deterministic_timing,NIST SimPROCESD,6,1,11.0,13.0,13.0
+deterministic_timing,NIST SimPROCESD,7,0,9.0,10.0,11.0
+deterministic_timing,NIST SimPROCESD,7,1,13.0,15.0,15.0
+deterministic_timing,NIST SimPROCESD,8,0,11.0,12.0,13.0
+deterministic_timing,NIST SimPROCESD,8,1,15.0,17.0,17.0
+deterministic_timing,NIST SimPROCESD,9,0,13.0,14.0,15.0
+deterministic_timing,NIST SimPROCESD,9,1,17.0,19.0,19.0
+deterministic_timing,NIST SimPROCESD,10,0,15.0,16.0,17.0
+deterministic_timing,NIST SimPROCESD,10,1,19.0,21.0,21.0
+deterministic_timing,NIST SimPROCESD,11,0,17.0,18.0,19.0
+deterministic_timing,NIST SimPROCESD,11,1,21.0,23.0,23.0
+deterministic_timing,NIST SimPROCESD,12,0,19.0,20.0,21.0
+deterministic_timing,NIST SimPROCESD,12,1,23.0,25.0,25.0
+deterministic_timing,NIST SimPROCESD,13,0,21.0,22.0,23.0
+deterministic_timing,NIST SimPROCESD,13,1,25.0,27.0,27.0
+deterministic_timing,NIST SimPROCESD,14,0,23.0,24.0,25.0
+deterministic_timing,NIST SimPROCESD,14,1,27.0,29.0,29.0
+deterministic_timing,NIST SimPROCESD,15,0,25.0,26.0,27.0
+deterministic_timing,NIST SimPROCESD,16,0,27.0,28.0,29.0
+deterministic_timing,NIST SimPROCESD,17,0,29.0,30.0,
+deterministic_blocking,SimPy,1,0,0.0,1.0,1.0
+deterministic_blocking,SimPy,1,1,1.0,6.0,6.0
+deterministic_blocking,SimPy,2,0,1.0,2.0,2.0
+deterministic_blocking,SimPy,2,1,6.0,11.0,11.0
+deterministic_blocking,SimPy,3,0,2.0,3.0,6.0
+deterministic_blocking,SimPy,3,1,11.0,16.0,16.0
+deterministic_blocking,SimPy,4,0,6.0,7.0,11.0
+deterministic_blocking,SimPy,4,1,16.0,21.0,21.0
+deterministic_blocking,SimPy,5,0,11.0,12.0,16.0
+deterministic_blocking,SimPy,5,1,21.0,26.0,26.0
+deterministic_blocking,SimPy,6,0,16.0,17.0,21.0
+deterministic_blocking,SimPy,6,1,26.0,31.0,31.0
+deterministic_blocking,SimPy,7,0,21.0,22.0,26.0
+deterministic_blocking,SimPy,7,1,31.0,36.0,36.0
+deterministic_blocking,SimPy,8,0,26.0,27.0,31.0
+deterministic_blocking,SimPy,8,1,36.0,41.0,41.0
+deterministic_blocking,SimPy,9,0,31.0,32.0,36.0
+deterministic_blocking,SimPy,9,1,41.0,46.0,46.0
+deterministic_blocking,SimPy,10,0,36.0,37.0,41.0
+deterministic_blocking,SimPy,10,1,46.0,51.0,51.0
+deterministic_blocking,SimPy,11,0,41.0,42.0,46.0
+deterministic_blocking,SimPy,11,1,51.0,56.0,56.0
+deterministic_blocking,SimPy,12,0,46.0,47.0,51.0
+deterministic_blocking,SimPy,13,0,51.0,52.0,56.0
+deterministic_blocking,SimPy,14,0,56.0,57.0,
+deterministic_blocking,NIST SimPROCESD,1,0,0.0,1.0,1.0
+deterministic_blocking,NIST SimPROCESD,1,1,1.0,6.0,6.0
+deterministic_blocking,NIST SimPROCESD,2,0,1.0,2.0,2.0
+deterministic_blocking,NIST SimPROCESD,2,1,6.0,11.0,11.0
+deterministic_blocking,NIST SimPROCESD,3,0,2.0,3.0,6.0
+deterministic_blocking,NIST SimPROCESD,3,1,11.0,16.0,16.0
+deterministic_blocking,NIST SimPROCESD,4,0,6.0,7.0,11.0
+deterministic_blocking,NIST SimPROCESD,4,1,16.0,21.0,21.0
+deterministic_blocking,NIST SimPROCESD,5,0,11.0,12.0,16.0
+deterministic_blocking,NIST SimPROCESD,5,1,21.0,26.0,26.0
+deterministic_blocking,NIST SimPROCESD,6,0,16.0,17.0,21.0
+deterministic_blocking,NIST SimPROCESD,6,1,26.0,31.0,31.0
+deterministic_blocking,NIST SimPROCESD,7,0,21.0,22.0,26.0
+deterministic_blocking,NIST SimPROCESD,7,1,31.0,36.0,36.0
+deterministic_blocking,NIST SimPROCESD,8,0,26.0,27.0,31.0
+deterministic_blocking,NIST SimPROCESD,8,1,36.0,41.0,41.0
+deterministic_blocking,NIST SimPROCESD,9,0,31.0,32.0,36.0
+deterministic_blocking,NIST SimPROCESD,9,1,41.0,46.0,46.0
+deterministic_blocking,NIST SimPROCESD,10,0,36.0,37.0,41.0
+deterministic_blocking,NIST SimPROCESD,10,1,46.0,51.0,51.0
+deterministic_blocking,NIST SimPROCESD,11,0,41.0,42.0,46.0
+deterministic_blocking,NIST SimPROCESD,11,1,51.0,56.0,56.0
+deterministic_blocking,NIST SimPROCESD,12,0,46.0,47.0,51.0
+deterministic_blocking,NIST SimPROCESD,13,0,51.0,52.0,56.0
+deterministic_blocking,NIST SimPROCESD,14,0,56.0,57.0,

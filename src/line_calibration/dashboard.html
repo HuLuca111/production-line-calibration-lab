@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Production shift review</title>
+<style>
+:root{font:16px/1.48 "Segoe UI",system-ui,sans-serif;color:#132d35;background:#f6f6f1}
+*{box-sizing:border-box}body{max-width:1200px;margin:auto;padding:24px clamp(15px,4vw,64px) 40px}
+header{border-top:5px solid #115c57;display:flex;justify-content:space-between;align-items:end;gap:24px;padding:20px 0}
+h1,h2,p{margin:0}h1{font-family:Georgia,serif;font-size:clamp(30px,4vw,48px);font-weight:500;line-height:1.12}
+h2{font-size:19px;margin-bottom:7px}small,figcaption,.context{font-size:14px;color:#476064}
+.controls,.metrics,.columns,.bars{display:flex;gap:12px}.controls label{display:grid;font-weight:600;font-size:13px}
+select,button{font:inherit;color:inherit}select{padding:5px;background:white;border:1px solid #899b96;border-radius:3px}
+.metrics{border-block:1px solid #a4b7ad;padding:15px 0;flex-wrap:wrap;margin:14px 0 22px}.metric{flex:1;min-width:140px}
+.metric strong{display:block;font:600 28px/1.3 system-ui}.columns{gap:25px;align-items:start}.columns>section{flex:1;min-width:0}
+figure{margin:12px 0}.bars{align-items:end;height:130px;border-bottom:1px solid #80938c;gap:5px}
+.bars button{flex:1;background:#8cb5ab;border:0;cursor:pointer;font-weight:bold;min-height:24px}
+.bars button[aria-pressed=true]{background:#124f4b;color:white;outline:2px solid #124f4b;outline-offset:1px}
+.ticks{display:flex;gap:5px;color:#476064;font-size:12px}.ticks span{flex:1;text-align:center}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{text-align:right;border-bottom:1px solid #d1dbd4;padding:3px 6px}th:first-child,td:first-child{text-align:left}
+section+section{margin-top:0}.note{background:#e4eee9;border-left:4px solid #246c62;padding:10px 15px;margin:19px 0}
+.trace{overflow:auto}details{margin-top:15px}summary{cursor:pointer;font-weight:600}a{color:#165e58}
+@media(max-width:760px){header,.columns{display:block}.controls{margin-top:12px}.columns>section+section{margin-top:16px}.metric{min-width:40%}}
+</style>
+<header><div><p class="context">Manufacturing operations · Simulated three-station line</p><h1>Production shift review</h1></div>
+<div class="controls"><label>Layout<select id="scenario"></select></label><label>Matched shift seed<select id="seed"></select></label></div></header>
+<main><p id="window"></p><div class="metrics" id="metrics"></div>
+<div class="columns"><section><h2>Hourly departures</h2><figure><div class="bars" id="bars"></div><div class="ticks" id="ticks" aria-hidden="true"></div><figcaption id="caption"></figcaption></figure></section>
+<section><h2>Where the shift was spent</h2><table><thead><tr><th>Station</th><th>Processing</th><th>Blocked</th><th>Starved</th></tr></thead><tbody id="station"></tbody></table></section></div>
+<p class="note" id="decision" aria-live="polite"></p>
+<section><h2>Trace the selected hour</h2><p id="reason"></p><div class="trace"><table><thead><tr><th>Sequence</th><th>Event minute</th><th>Station</th><th>Job</th><th>Event</th></tr></thead><tbody id="raw"></tbody></table></div></section>
+<details><summary>Measurement and source notes</summary>
+<p>WIP averages job-minutes from M1 start to sink exit over elapsed minutes. P90 is the nearest-rank flow time for jobs exiting in the window. The station shares partition elapsed time between processing, waiting for downstream space and waiting for upstream work. Finish-log coverage counts in-window station finishes received before shift end under an imposed 30-minute delay.</p>
+<p>All shift metrics above use SimPy traces. A separate physical bottling-line series contains 209 recorded target hours among 3,192 chronological test hours (6.55%). Missing observations are unknown. The physical series and the simulated delay measure different things. <a href="https://github.com/HuLuca111/production-line-calibration-lab/blob/main/docs/empirical-validation.md">Physical data and coverage</a></p>
+<p><a href="https://github.com/HuLuca111/production-line-calibration-lab/blob/main/docs/dashboard.md">SQL and reconciliation guide</a></p></details></main>
+<script type="application/json" id="records">__SHIFT_DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById('records').textContent);
+const el=id=>document.getElementById(id);
+const names={baseline:'Baseline',extra_buffer:'Upstream buffer +2',faster_m2:'M2 improvement'};
+const fixed=(v,n=2)=>v===null?'—':v.toFixed(n);
+const percent=v=>fixed(100*v,1)+'%';
+for(const id of Object.keys(names)){el('scenario').add(new Option(names[id],id))}
+for(const seed of [...new Set(data.map(r=>r.seed))]){el('seed').add(new Option(seed,seed))}
+function cells(values){return '<tr>'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>'}
+function render(){
+ const row=data.find(r=>r.scenario===el('scenario').value&&r.seed===Number(el('seed').value));
+ const peer=id=>data.find(r=>r.seed===row.seed&&r.scenario===id);
+ el('window').textContent='Observation window ['+row.window_start+', '+row.window_end+') minutes. M2 slows at minute 360.';
+ const cards=[['Throughput',fixed(row.throughput_per_hour),'parts / hour'],['P90 flow time',fixed(row.p90_flow_minutes),'minutes / departing job'],['Average WIP',fixed(row.mean_wip),'jobs inside the line'],['Finish logs available',row.expected_logs?percent(row.received_logs/row.expected_logs):'—',row.received_logs+' / '+row.expected_logs+' by window end']];
+ el('metrics').innerHTML=cards.map(c=>'<div class="metric">'+c[0]+'<strong>'+c[1]+'</strong><small>'+c[2]+'</small></div>').join('');
+ el('station').innerHTML=[1,2,3].map(s=>cells(['M'+s,percent(row['m'+s+'_processing_utilization']),percent(row['blocked_m'+s]),percent(row['starved_m'+s])])).join('');
+ const base=peer('baseline'), fast=peer('faster_m2'), buffer=peer('extra_buffer');
+ el('decision').textContent='Matched shift '+row.seed+' · M2 improvement changes output by '+fixed(fast.throughput_per_hour-base.throughput_per_hour)+' parts/h. Two more buffer slots change output by '+fixed(buffer.throughput_per_hour-base.throughput_per_hour)+' parts/h and P90 flow by '+fixed(buffer.p90_flow_minutes-base.p90_flow_minutes)+' min. Check the M2 cycle before adding floor space.';
+ const counts=row.hours.map(h=>h.departures),max=Math.max(1,...counts);
+ el('bars').replaceChildren();
+ el('ticks').innerHTML=row.hours.map(h=>'<span>'+h.start+'–'+h.end+'</span>').join('');
+ function select(i){
+   const h=row.hours[i];
+   [...el('bars').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));
+   el('caption').textContent='Selected minutes ['+h.start+', '+h.end+'): '+h.departures+' departures. Select another bar to inspect its events.';
+   const audit=h.events.some(e=>e[4]==='blocked'&&e[1]>=h.start&&e[1]<h.end);
+   el('reason').textContent=h.events.length?'Job '+h.events[0][3]+' · '+(audit?'lowest job ID with a blocking signal in this hour':'lowest job ID departing in this hour')+'. Showing its recorded path across the shift.':'No blocking or departure event in this hour.';
+   el('raw').innerHTML=h.events.map(e=>cells([e[0],fixed(e[1],4),'M'+(e[2]+1),e[3],e[4]])).join('');
+ }
+ row.hours.forEach((h,i)=>{const b=document.createElement('button');b.textContent=h.departures;b.style.height=(100*h.departures/max)+'%';b.setAttribute('aria-label','Minutes '+h.start+' to '+h.end+', '+h.departures+' departures');b.onclick=()=>select(i);el('bars').append(b)});
+ select(counts.indexOf(Math.min(...counts)));
+}
+el('scenario').onchange=render;el('seed').onchange=render;render();
+</script></html>

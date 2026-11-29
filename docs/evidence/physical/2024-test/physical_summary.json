@@ -1,0 +1,68 @@
+{
+  "dataset": "2024-test",
+  "observations": 1267,
+  "stations": [
+    "EC_1",
+    "HBW_1",
+    "MM_1",
+    "OV_1",
+    "SM_1",
+    "VGR_1",
+    "WT_1"
+  ],
+  "start": "2023-04-11T08:34:55.890000+00:00",
+  "end": "2023-04-11T08:37:55.100000+00:00",
+  "decision_step_seconds": 5,
+  "freshness_seconds": 5,
+  "arrival_times": "imposed synthetic; not observed network latency",
+  "scenarios": [
+    {
+      "delay_seconds": 0,
+      "station_decisions": 252,
+      "unknown_station_state": 5,
+      "stale_station_state": 0,
+      "motor_state_disagreements": 0,
+      "comparable_motor_states": 212,
+      "behind_reference_event": 0,
+      "arrival_audit": {
+        "deliveries": 1267,
+        "unique_observations": 1267,
+        "duplicate_deliveries": 0,
+        "out_of_order_unique": 0,
+        "late_unique": 0
+      }
+    },
+    {
+      "delay_seconds": 2,
+      "station_decisions": 252,
+      "unknown_station_state": 7,
+      "stale_station_state": 0,
+      "motor_state_disagreements": 9,
+      "comparable_motor_states": 210,
+      "behind_reference_event": 247,
+      "arrival_audit": {
+        "deliveries": 1279,
+        "unique_observations": 1267,
+        "duplicate_deliveries": 12,
+        "out_of_order_unique": 69,
+        "late_unique": 1267
+      }
+    },
+    {
+      "delay_seconds": 10,
+      "station_decisions": 252,
+      "unknown_station_state": 19,
+      "stale_station_state": 233,
+      "motor_state_disagreements": 13,
+      "comparable_motor_states": 200,
+      "behind_reference_event": 247,
+      "arrival_audit": {
+        "deliveries": 1279,
+        "unique_observations": 1267,
+        "duplicate_deliveries": 12,
+        "out_of_order_unique": 69,
+        "late_unique": 1267
+      }
+    }
+  ]
+}

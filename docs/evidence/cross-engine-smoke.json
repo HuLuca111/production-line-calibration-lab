@@ -1,0 +1,693 @@
+{
+  "schema_version": 1,
+  "profile": "smoke",
+  "python": "3.12.14",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "dependencies": {
+    "simpy": "4.1.2",
+    "simprocesd": "0.3.0",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "dill": "0.4.1"
+  },
+  "sources": {
+    "nist_identity": "https://www.nist.gov/services-resources/software/simprocesd",
+    "nist_release": "https://www.nist.gov/news-events/news/2024/09/nist-releases-new-version-simprocesd-software-discrete-event-manufacturing",
+    "engine_distribution": "https://pypi.org/project/simprocesd/0.3.0/",
+    "nist_wheel_sha256": "680022ae3bc27f5e9a4f4ad77f387af69393f4461145fffa198c0d29446dd3e1",
+    "installed_native_event_loop_sha256": "8c192e792387f7a571371f192646f0e1533a3b010ea8530651a789dcb2ec4b1f",
+    "baseline_source_sha256": "76599abb8c52b948b6f531bc586d8fb15bff3a7f33844ea9e960b40b655dcdcd",
+    "adapter_source_sha256": "bfc56cdd34521b1478385d445b9de11a5f88962dbe01d58453bfe00326802559",
+    "runner_source_sha256": "61ae66a8c2cba3d7637ffb1b06cb8abcb07bea1b892e973de4467464cb927e59"
+  },
+  "measurement": {
+    "time_unit": "minutes",
+    "throughput_unit": "units/hour",
+    "window": "[warmup, horizon)",
+    "timestamp_tolerance_minutes": 1e-09,
+    "state_comparison": "final states; stops chosen between event times",
+    "random_inputs": "same per-station, per-job draws in each engine; independent replication seeds",
+    "confidence_interval": "two-sided Student t over independent replication rates, not individual jobs"
+  },
+  "hand_checks": {
+    "deterministic_timing_departures": true,
+    "deterministic_timing_total": true,
+    "deterministic_blocking_departures": true,
+    "deterministic_blocking_total": true
+  },
+  "cases": [
+    {
+      "seed": 20261129,
+      "horizon_minutes": 30.25,
+      "warmup_minutes": 0.0,
+      "parameters": {
+        "name": "deterministic_timing",
+        "capacities": [
+          1
+        ],
+        "means": [
+          1.0,
+          2.0
+        ],
+        "mode": "deterministic",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 14,
+      "nist_completed_total": 14,
+      "simpy_units_per_hour": 27.768595041322314,
+      "nist_units_per_hour": 27.768595041322314,
+      "simpy_blocked_minutes": [
+        13.25
+      ],
+      "nist_blocked_minutes": [
+        13.25
+      ],
+      "simpy_first_12_departures": [
+        3.0,
+        5.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        23.0,
+        25.0
+      ],
+      "nist_first_12_departures": [
+        3.0,
+        5.0,
+        7.0,
+        9.0,
+        11.0,
+        13.0,
+        15.0,
+        17.0,
+        19.0,
+        21.0,
+        23.0,
+        25.0
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261129,
+      "horizon_minutes": 60.25,
+      "warmup_minutes": 0.0,
+      "parameters": {
+        "name": "deterministic_blocking",
+        "capacities": [
+          1
+        ],
+        "means": [
+          1.0,
+          5.0
+        ],
+        "mode": "deterministic",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 11,
+      "nist_completed_total": 11,
+      "simpy_units_per_hour": 10.95435684647303,
+      "nist_units_per_hour": 10.95435684647303,
+      "simpy_blocked_minutes": [
+        46.25
+      ],
+      "nist_blocked_minutes": [
+        46.25
+      ],
+      "simpy_first_12_departures": [
+        6.0,
+        11.0,
+        16.0,
+        21.0,
+        26.0,
+        31.0,
+        36.0,
+        41.0,
+        46.0,
+        51.0,
+        56.0
+      ],
+      "nist_first_12_departures": [
+        6.0,
+        11.0,
+        16.0,
+        21.0,
+        26.0,
+        31.0,
+        36.0,
+        41.0,
+        46.0,
+        51.0,
+        56.0
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261129,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "product_mix_AAB",
+        "capacities": [
+          1,
+          2
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "product_mix",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 427,
+      "nist_completed_total": 427,
+      "simpy_units_per_hour": 42.888888888888886,
+      "nist_units_per_hour": 42.888888888888886,
+      "simpy_blocked_minutes": [
+        134.24999999999983,
+        0.0
+      ],
+      "nist_blocked_minutes": [
+        134.24999999999983,
+        0.0
+      ],
+      "simpy_first_12_departures": [
+        3.075,
+        4.275,
+        5.725,
+        7.375,
+        8.575,
+        9.925,
+        11.575,
+        12.774999999999999,
+        14.125,
+        15.774999999999999,
+        16.974999999999998,
+        18.325
+      ],
+      "nist_first_12_departures": [
+        3.075,
+        4.275,
+        5.725,
+        7.375,
+        8.575,
+        9.925,
+        11.575,
+        12.774999999999999,
+        14.125,
+        15.774999999999999,
+        16.974999999999998,
+        18.325
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      },
+      "measured_departures_by_product": {
+        "SimPy": {
+          "A": 257,
+          "B": 129
+        },
+        "NIST SimPROCESD": {
+          "A": 257,
+          "B": 129
+        }
+      }
+    },
+    {
+      "seed": 20261129,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_tight",
+        "capacities": [
+          1,
+          1
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 482,
+      "nist_completed_total": 482,
+      "simpy_units_per_hour": 48.333333333333336,
+      "nist_units_per_hour": 48.333333333333336,
+      "simpy_blocked_minutes": [
+        124.48661401767922,
+        11.059713075007028
+      ],
+      "nist_blocked_minutes": [
+        124.48661401767922,
+        11.059713075007028
+      ],
+      "simpy_first_12_departures": [
+        3.2889629091563832,
+        3.930545300296486,
+        6.5470920731034425,
+        7.371088134043204,
+        8.339081866244326,
+        9.603878593461081,
+        10.96156144759214,
+        12.665678174578888,
+        14.345722115903538,
+        16.26417755206475,
+        16.806762551943514,
+        18.16449564588053
+      ],
+      "nist_first_12_departures": [
+        3.2889629091563832,
+        3.930545300296486,
+        6.5470920731034425,
+        7.371088134043204,
+        8.339081866244326,
+        9.603878593461081,
+        10.96156144759214,
+        12.665678174578888,
+        14.345722115903538,
+        16.26417755206475,
+        16.806762551943514,
+        18.16449564588053
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261230,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_tight",
+        "capacities": [
+          1,
+          1
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 451,
+      "nist_completed_total": 451,
+      "simpy_units_per_hour": 45.666666666666664,
+      "nist_units_per_hour": 45.666666666666664,
+      "simpy_blocked_minutes": [
+        144.9424431565893,
+        19.401675140245672
+      ],
+      "nist_blocked_minutes": [
+        144.9424431565893,
+        19.401675140245672
+      ],
+      "simpy_first_12_departures": [
+        3.2125824833435317,
+        3.852137743530608,
+        5.198262224391613,
+        6.447085936475095,
+        7.547541275495917,
+        8.735641069068272,
+        10.114796322258034,
+        10.743502583685007,
+        13.22789925465168,
+        16.366163261130637,
+        17.20252583457993,
+        18.02187149950386
+      ],
+      "nist_first_12_departures": [
+        3.2125824833435317,
+        3.852137743530608,
+        5.198262224391613,
+        6.447085936475095,
+        7.547541275495917,
+        8.735641069068272,
+        10.114796322258034,
+        10.743502583685007,
+        13.22789925465168,
+        16.366163261130637,
+        17.20252583457993,
+        18.02187149950386
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261331,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_tight",
+        "capacities": [
+          1,
+          1
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 456,
+      "nist_completed_total": 456,
+      "simpy_units_per_hour": 46.22222222222222,
+      "nist_units_per_hour": 46.22222222222222,
+      "simpy_blocked_minutes": [
+        129.12531603960355,
+        8.3977858645423
+      ],
+      "nist_blocked_minutes": [
+        129.12531603960355,
+        8.3977858645423
+      ],
+      "simpy_first_12_departures": [
+        3.0160211797670176,
+        3.97711849774375,
+        6.8004132803505115,
+        7.761351391527863,
+        7.9758693570386185,
+        9.088891493678073,
+        11.084122329737461,
+        14.542648778503892,
+        15.577849974157283,
+        17.322168181732255,
+        17.726077071659105,
+        18.573679141605457
+      ],
+      "nist_first_12_departures": [
+        3.0160211797670176,
+        3.97711849774375,
+        6.8004132803505115,
+        7.761351391527863,
+        7.9758693570386185,
+        9.088891493678073,
+        11.084122329737461,
+        14.542648778503892,
+        15.577849974157283,
+        17.322168181732255,
+        17.726077071659105,
+        18.573679141605457
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261129,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_roomy",
+        "capacities": [
+          4,
+          4
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 506,
+      "nist_completed_total": 506,
+      "simpy_units_per_hour": 50.666666666666664,
+      "nist_units_per_hour": 50.666666666666664,
+      "simpy_blocked_minutes": [
+        99.70726987932468,
+        0.0
+      ],
+      "nist_blocked_minutes": [
+        99.70726987932468,
+        0.0
+      ],
+      "simpy_first_12_departures": [
+        3.2889629091563832,
+        3.930545300296486,
+        6.5470920731034425,
+        7.371088134043204,
+        8.339081866244326,
+        9.603878593461081,
+        10.740307361199141,
+        12.444424088185889,
+        14.124468029510538,
+        16.042923465671752,
+        16.585508465550515,
+        17.94324155948753
+      ],
+      "nist_first_12_departures": [
+        3.2889629091563832,
+        3.930545300296486,
+        6.5470920731034425,
+        7.371088134043204,
+        8.339081866244326,
+        9.603878593461081,
+        10.740307361199141,
+        12.444424088185889,
+        14.124468029510538,
+        16.042923465671752,
+        16.585508465550515,
+        17.94324155948753
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261230,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_roomy",
+        "capacities": [
+          4,
+          4
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 472,
+      "nist_completed_total": 472,
+      "simpy_units_per_hour": 47.77777777777778,
+      "nist_units_per_hour": 47.77777777777778,
+      "simpy_blocked_minutes": [
+        120.54128962712468,
+        10.410908548703944
+      ],
+      "nist_blocked_minutes": [
+        120.54128962712468,
+        10.410908548703944
+      ],
+      "simpy_first_12_departures": [
+        3.2125824833435317,
+        3.852137743530608,
+        5.198262224391613,
+        6.447085936475095,
+        7.547541275495917,
+        8.735641069068272,
+        10.114796322258034,
+        10.743502583685007,
+        13.22789925465168,
+        16.366163261130637,
+        17.20252583457993,
+        18.02187149950386
+      ],
+      "nist_first_12_departures": [
+        3.2125824833435317,
+        3.852137743530608,
+        5.198262224391613,
+        6.447085936475095,
+        7.547541275495917,
+        8.735641069068272,
+        10.114796322258034,
+        10.743502583685007,
+        13.22789925465168,
+        16.366163261130637,
+        17.20252583457993,
+        18.02187149950386
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    },
+    {
+      "seed": 20261331,
+      "horizon_minutes": 600.25,
+      "warmup_minutes": 60.25,
+      "parameters": {
+        "name": "stochastic_roomy",
+        "capacities": [
+          4,
+          4
+        ],
+        "means": [
+          1.0,
+          1.2,
+          0.9
+        ],
+        "mode": "lognormal",
+        "cv": 0.5
+      },
+      "simpy_completed_total": 487,
+      "nist_completed_total": 487,
+      "simpy_units_per_hour": 49.666666666666664,
+      "nist_units_per_hour": 49.666666666666664,
+      "simpy_blocked_minutes": [
+        94.4569742624967,
+        0.7801350864905316
+      ],
+      "nist_blocked_minutes": [
+        94.4569742624967,
+        0.7801350864905316
+      ],
+      "simpy_first_12_departures": [
+        3.0160211797670176,
+        3.97711849774375,
+        6.8004132803505115,
+        7.761351391527863,
+        7.9758693570386185,
+        9.088891493678073,
+        11.084122329737461,
+        14.542648778503892,
+        15.577849974157283,
+        17.322168181732255,
+        17.726077071659105,
+        18.573679141605457
+      ],
+      "nist_first_12_departures": [
+        3.0160211797670176,
+        3.97711849774375,
+        6.8004132803505115,
+        7.761351391527863,
+        7.9758693570386185,
+        9.088891493678073,
+        11.084122329737461,
+        14.542648778503892,
+        15.577849974157283,
+        17.322168181732255,
+        17.726077071659105,
+        18.573679141605457
+      ],
+      "comparison": {
+        "departure_count_equal": true,
+        "max_departure_time_error": 0.0,
+        "max_operation_time_error": 0.0,
+        "max_transfer_time_error": 0.0,
+        "final_state_equal": true,
+        "passed": true
+      }
+    }
+  ],
+  "summaries": {
+    "stochastic_tight": {
+      "simpy_units_per_hour": {
+        "mean": 46.74074074074074,
+        "ci95_low": 43.24575772729289,
+        "ci95_high": 50.23572375418859,
+        "n": 3
+      },
+      "nist_units_per_hour": {
+        "mean": 46.74074074074074,
+        "ci95_low": 43.24575772729289,
+        "ci95_high": 50.23572375418859,
+        "n": 3
+      },
+      "paired_nist_minus_simpy_units_per_hour": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 3
+      }
+    },
+    "stochastic_roomy": {
+      "simpy_units_per_hour": {
+        "mean": 49.37037037037037,
+        "ci95_low": 45.72599271210601,
+        "ci95_high": 53.01474802863472,
+        "n": 3
+      },
+      "nist_units_per_hour": {
+        "mean": 49.37037037037037,
+        "ci95_low": 45.72599271210601,
+        "ci95_high": 53.01474802863472,
+        "n": 3
+      },
+      "paired_nist_minus_simpy_units_per_hour": {
+        "mean": 0.0,
+        "ci95_low": 0.0,
+        "ci95_high": 0.0,
+        "n": 3
+      }
+    },
+    "roomy_minus_tight_units_per_hour": {
+      "mean": 2.6296296296296284,
+      "ci95_low": 0.8550995159753816,
+      "ci95_high": 4.404159743283875,
+      "n": 3
+    }
+  },
+  "passed": true
+}
