@@ -1,12 +1,27 @@
 """Small end-to-end run checks the statistical unit and written evidence."""
 
 import csv
+import hashlib
 import json
 
 import pytest
 
 from line_calibration.decision_model import DecisionConfig
-from line_calibration.decision_study import run_decision_study
+from line_calibration.decision_study import rebuild_decision_summary, run_decision_study
+
+
+def test_binary_boundary_intervals_retain_uncertainty_with_no_events_or_all_events():
+    import line_calibration.decision_study as study
+
+    zero = study._proportion_interval([0.0] * 80)
+    all_events = study._proportion_interval([1.0] * 80)
+    assert zero["mean"] == 0
+    assert zero["lower"] == pytest.approx(0)
+    assert 0.04 < zero["upper"] < 0.05
+    assert all_events["mean"] == 1
+    assert 0.95 < all_events["lower"] < 0.96
+    assert all_events["upper"] == pytest.approx(1)
+    assert zero["n"] == all_events["n"] == 80
 
 
 def test_small_study_reports_paired_shifts_and_auditable_actions(tmp_path):
@@ -31,3 +46,9 @@ def test_small_study_reports_paired_shifts_and_auditable_actions(tmp_path):
         gross_output = sum(int(future[row["chosen_action"]]) for future in matched) / len(matched)
         expected_net = gross_output - float(row["intervention_cost"]) - float(row["telemetry_cost"])
         assert float(row["net_utility"]) == pytest.approx(expected_net)
+    raw_files = ("decisions.csv", "forecasts.csv", "truth-futures.csv", "updates.csv")
+    before = {name: hashlib.sha256((tmp_path / name).read_bytes()).hexdigest() for name in raw_files}
+    rebuilt = rebuild_decision_summary(tmp_path)
+    assert rebuilt["by_condition"] == report["by_condition"]
+    assert rebuilt["paired_contrasts"] == report["paired_contrasts"]
+    assert {name: hashlib.sha256((tmp_path / name).read_bytes()).hexdigest() for name in raw_files} == before

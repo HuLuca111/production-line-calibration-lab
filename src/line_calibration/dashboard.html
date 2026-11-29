@@ -14,6 +14,7 @@ select,button{font:inherit;color:inherit}select{padding:5px;background:white;bor
 figure{margin:12px 0}.bars{align-items:end;height:130px;border-bottom:1px solid #80938c;gap:5px}
 .bars button{flex:1;background:#8cb5ab;border:0;cursor:pointer;font-weight:bold;min-height:24px}
 .bars button[aria-pressed=true]{background:#124f4b;color:white;outline:2px solid #124f4b;outline-offset:1px}
+.ticks{display:flex;gap:5px;color:#476064;font-size:12px}.ticks span{flex:1;text-align:center}
 table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
 th,td{text-align:right;border-bottom:1px solid #d1dbd4;padding:3px 6px}th:first-child,td:first-child{text-align:left}
 section+section{margin-top:0}.note{background:#e4eee9;border-left:4px solid #246c62;padding:10px 15px;margin:19px 0}
@@ -23,7 +24,7 @@ section+section{margin-top:0}.note{background:#e4eee9;border-left:4px solid #246
 <header><div><p class="context">Manufacturing operations · Simulated three-station line</p><h1>Production shift review</h1></div>
 <div class="controls"><label>Layout<select id="scenario"></select></label><label>Matched shift seed<select id="seed"></select></label></div></header>
 <main><p id="window"></p><div class="metrics" id="metrics"></div>
-<div class="columns"><section><h2>Hourly departures</h2><figure><div class="bars" id="bars"></div><figcaption id="caption"></figcaption></figure></section>
+<div class="columns"><section><h2>Hourly departures</h2><figure><div class="bars" id="bars"></div><div class="ticks" id="ticks" aria-hidden="true"></div><figcaption id="caption"></figcaption></figure></section>
 <section><h2>Where the shift was spent</h2><table><thead><tr><th>Station</th><th>Processing</th><th>Blocked</th><th>Starved</th></tr></thead><tbody id="station"></tbody></table></section></div>
 <p class="note" id="decision" aria-live="polite"></p>
 <section><h2>Trace the selected hour</h2><p id="reason"></p><div class="trace"><table><thead><tr><th>Sequence</th><th>Event minute</th><th>Station</th><th>Job</th><th>Event</th></tr></thead><tbody id="raw"></tbody></table></div></section>
@@ -52,6 +53,7 @@ function render(){
  el('decision').textContent='Matched shift '+row.seed+' · M2 improvement changes output by '+fixed(fast.throughput_per_hour-base.throughput_per_hour)+' parts/h. Two more buffer slots change output by '+fixed(buffer.throughput_per_hour-base.throughput_per_hour)+' parts/h and P90 flow by '+fixed(buffer.p90_flow_minutes-base.p90_flow_minutes)+' min. Check the M2 cycle before adding floor space.';
  const counts=row.hours.map(h=>h.departures),max=Math.max(1,...counts);
  el('bars').replaceChildren();
+ el('ticks').innerHTML=row.hours.map(h=>'<span>'+h.start+'–'+h.end+'</span>').join('');
  function select(i){
    const h=row.hours[i];
    [...el('bars').children].forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)));

@@ -2,7 +2,7 @@
 
 Frozen protocol: [decision-study.md](../../decision-study.md). 4 independent shifts per scenario; 4 Gamma forecast particles and 16 independent lognormal truth futures per shift. Runtime: 3.1 seconds.
 
-All intervals below are 95% t intervals over independent shifts. Lower regret is better. Utilities and regret are completed-item equivalents over 30 minutes. Wrong-action rates refer to a finite-Monte-Carlo conditional oracle; the unresolved fraction reports shifts whose top-two paired gap is at most 1.96 standard errors.
+Continuous outcomes and paired differences use 95% t intervals over independent shifts. Marginal binary rates use 95% Wilson score intervals, including zero-event conditions. Lower regret is better. Utilities and regret are completed-item equivalents over 30 minutes. Wrong-action rates refer to a finite-Monte-Carlo conditional oracle; the unresolved fraction reports shifts whose top-two paired gap is at most 1.96 standard errors.
 
 ## Periodic updates: which stream helps when?
 
@@ -40,51 +40,51 @@ Paired stream differences in regret (negative favors the first stream):
 
 ## Same-input rule and refresh policy
 
-| Scenario | Stream | Policy | Simulation regret | Rule regret | Simulation minus rule [95% CI] | Mean refreshes |
-|---|---|---|---:|---:|---|---:|
-| stable | states | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 |
-| stable | states | periodic | 0.000 | 1.047 | -1.047 [-3.022, 0.928] | 4.00 |
-| stable | states | state_trigger | 0.000 | 1.047 | -1.047 [-3.022, 0.928] | 3.50 |
-| stable | stations | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 |
-| stable | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| stable | stations | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 3.25 |
-| stable | sink | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 |
-| stable | sink | periodic | 1.156 | 2.469 | -1.312 [-3.736, 1.111] | 4.00 |
-| stable | sink | state_trigger | 0.438 | 1.750 | -1.312 [-3.736, 1.111] | 3.25 |
-| abrupt_m2 | states | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 |
-| abrupt_m2 | states | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| abrupt_m2 | states | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| abrupt_m2 | stations | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 |
-| abrupt_m2 | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| abrupt_m2 | stations | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| abrupt_m2 | sink | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 |
-| abrupt_m2 | sink | periodic | 2.078 | 0.656 | 1.422 [-1.229, 4.072] | 4.00 |
-| abrupt_m2 | sink | state_trigger | 2.672 | 1.281 | 1.391 [-1.218, 4.000] | 4.00 |
-| gradual_m2 | states | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 |
-| gradual_m2 | states | periodic | 1.312 | 1.281 | 0.031 [-3.542, 3.605] | 4.00 |
-| gradual_m2 | states | state_trigger | 1.312 | 1.281 | 0.031 [-3.542, 3.605] | 3.50 |
-| gradual_m2 | stations | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 |
-| gradual_m2 | stations | periodic | 0.703 | 1.281 | -0.578 [-4.660, 3.503] | 4.00 |
-| gradual_m2 | stations | state_trigger | 1.375 | 1.953 | -0.578 [-4.660, 3.503] | 3.50 |
-| gradual_m2 | sink | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 |
-| gradual_m2 | sink | periodic | 3.828 | 2.656 | 1.172 [-0.985, 3.329] | 4.00 |
-| gradual_m2 | sink | state_trigger | 4.422 | 3.250 | 1.172 [-0.985, 3.329] | 3.50 |
-| bottleneck_shift | states | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 |
-| bottleneck_shift | states | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| bottleneck_shift | states | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 3.75 |
-| bottleneck_shift | stations | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 |
-| bottleneck_shift | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 |
-| bottleneck_shift | stations | state_trigger | 0.844 | 1.719 | -0.875 [-3.660, 1.910] | 3.75 |
-| bottleneck_shift | sink | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 |
-| bottleneck_shift | sink | periodic | 4.047 | 4.047 | 0.000 [-3.248, 3.248] | 4.00 |
-| bottleneck_shift | sink | state_trigger | 3.203 | 3.422 | -0.219 [-4.056, 3.619] | 4.00 |
+| Scenario | Stream | Policy | Simulation regret | Rule regret | Simulation minus rule [95% CI] | Mean refreshes | Telemetry cost | Intervention cost (sim) | Net utility (sim) |
+|---|---|---|---:|---:|---|---:|---:|---:|---:|
+| stable | states | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 | 0.000 | 1.875 | 28.969 |
+| stable | states | periodic | 0.000 | 1.047 | -1.047 [-3.022, 0.928] | 4.00 | 0.200 | 2.500 | 29.206 |
+| stable | states | state_trigger | 0.000 | 1.047 | -1.047 [-3.022, 0.928] | 3.50 | 0.175 | 2.500 | 29.231 |
+| stable | stations | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 | 0.000 | 1.875 | 28.969 |
+| stable | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 29.206 |
+| stable | stations | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 3.25 | 0.163 | 2.500 | 29.244 |
+| stable | sink | fixed | 0.438 | 1.141 | -0.703 [-2.941, 1.535] | 0.00 | 0.000 | 1.875 | 28.969 |
+| stable | sink | periodic | 1.156 | 2.469 | -1.312 [-3.736, 1.111] | 4.00 | 0.200 | 1.250 | 28.050 |
+| stable | sink | state_trigger | 0.438 | 1.750 | -1.312 [-3.736, 1.111] | 3.25 | 0.163 | 1.875 | 28.806 |
+| abrupt_m2 | states | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 | 0.000 | 1.875 | 17.156 |
+| abrupt_m2 | states | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.347 |
+| abrupt_m2 | states | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.347 |
+| abrupt_m2 | stations | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 | 0.000 | 1.875 | 17.156 |
+| abrupt_m2 | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.347 |
+| abrupt_m2 | stations | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.347 |
+| abrupt_m2 | sink | fixed | 4.391 | 3.859 | 0.531 [-1.159, 2.222] | 0.00 | 0.000 | 1.875 | 17.156 |
+| abrupt_m2 | sink | periodic | 2.078 | 0.656 | 1.422 [-1.229, 4.072] | 4.00 | 0.200 | 0.625 | 19.269 |
+| abrupt_m2 | sink | state_trigger | 2.672 | 1.281 | 1.391 [-1.218, 4.000] | 4.00 | 0.200 | 1.250 | 18.675 |
+| gradual_m2 | states | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 | 0.000 | 1.875 | 17.172 |
+| gradual_m2 | states | periodic | 1.312 | 1.281 | 0.031 [-3.542, 3.605] | 4.00 | 0.200 | 1.250 | 20.081 |
+| gradual_m2 | states | state_trigger | 1.312 | 1.281 | 0.031 [-3.542, 3.605] | 3.50 | 0.175 | 1.250 | 20.106 |
+| gradual_m2 | stations | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 | 0.000 | 1.875 | 17.172 |
+| gradual_m2 | stations | periodic | 0.703 | 1.281 | -0.578 [-4.660, 3.503] | 4.00 | 0.200 | 1.875 | 20.691 |
+| gradual_m2 | stations | state_trigger | 1.375 | 1.953 | -0.578 [-4.660, 3.503] | 3.50 | 0.175 | 1.250 | 20.044 |
+| gradual_m2 | sink | fixed | 4.422 | 3.812 | 0.609 [-1.330, 2.549] | 0.00 | 0.000 | 1.875 | 17.172 |
+| gradual_m2 | sink | periodic | 3.828 | 2.656 | 1.172 [-0.985, 3.329] | 4.00 | 0.200 | 1.250 | 17.566 |
+| gradual_m2 | sink | state_trigger | 4.422 | 3.250 | 1.172 [-0.985, 3.329] | 3.50 | 0.175 | 1.875 | 16.997 |
+| bottleneck_shift | states | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 | 0.000 | 1.875 | 20.609 |
+| bottleneck_shift | states | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.253 |
+| bottleneck_shift | states | state_trigger | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 3.75 | 0.188 | 2.500 | 21.266 |
+| bottleneck_shift | stations | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 | 0.000 | 1.875 | 20.609 |
+| bottleneck_shift | stations | periodic | 0.000 | 0.000 | 0.000 [0.000, 0.000] | 4.00 | 0.200 | 2.500 | 21.253 |
+| bottleneck_shift | stations | state_trigger | 0.844 | 1.719 | -0.875 [-3.660, 1.910] | 3.75 | 0.188 | 1.875 | 20.422 |
+| bottleneck_shift | sink | fixed | 0.844 | 1.703 | -0.859 [-3.594, 1.876] | 0.00 | 0.000 | 1.875 | 20.609 |
+| bottleneck_shift | sink | periodic | 4.047 | 4.047 | 0.000 [-3.248, 3.248] | 4.00 | 0.200 | 0.625 | 17.206 |
+| bottleneck_shift | sink | state_trigger | 3.203 | 3.422 | -0.219 [-4.056, 3.619] | 4.00 | 0.200 | 1.250 | 18.050 |
 
 ## Interpretation and limits
 
-- **stable:** states has the lowest sample mean periodic regret (0.000). Use the paired intervals above to assess whether its advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
-- **abrupt_m2:** states has the lowest sample mean periodic regret (0.000). Use the paired intervals above to assess whether its advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
-- **gradual_m2:** stations has the lowest sample mean periodic regret (0.703). Use the paired intervals above to assess whether its advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
-- **bottleneck_shift:** states has the lowest sample mean periodic regret (0.000). Use the paired intervals above to assess whether its advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
+- **stable:** lowest sample mean periodic regret is 0.000 for states and stations. Use the paired intervals above to assess whether an advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
+- **abrupt_m2:** lowest sample mean periodic regret is 0.000 for states and stations. Use the paired intervals above to assess whether an advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
+- **gradual_m2:** lowest sample mean periodic regret is 0.703 for stations. Use the paired intervals above to assess whether an advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
+- **bottleneck_shift:** lowest sample mean periodic regret is 0.000 for states and stations. Use the paired intervals above to assess whether an advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.
 
 Machine states can help immediate queue initialization, station completions localize service changes, and sink output measures aggregate rate without locating the bottleneck. Which mechanism wins is an empirical result in the tables, rather than a universal stream ranking. Fixed conditions are intentionally identical across stream labels because they never purchase a fresh packet. A state-trigger can spend its four packets before the final decision and miss a later bottleneck change.
 
@@ -101,5 +101,5 @@ Regret and wrong-action frequency use the best of three finite truth sample mean
 - `summary.json`: configuration, package versions, all condition intervals and prespecified paired contrasts.
 
 ```powershell
-python -m line_calibration.decision_study --replications 4 --forecast-particles 4 --truth-particles 16 --first-seed 4200 --out docs/evidence/decision-full
+python -m line_calibration.decision_study --replications 4 --forecast-particles 4 --truth-particles 16 --first-seed 4200 --out docs/evidence/decision-quick
 ```

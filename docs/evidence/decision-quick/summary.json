@@ -62,7 +62,9 @@
     "decision_origin": 160,
     "horizon": 30,
     "statistical_unit": "independent shift",
-    "truth_mc_oracle_warning": "Finite matched-future oracle; selection bias and unresolved gaps remain."
+    "truth_mc_oracle_warning": "Finite matched-future oracle; selection bias and unresolved gaps remain.",
+    "marginal_binary_intervals": "95% Wilson score",
+    "continuous_and_paired_intervals": "95% Student t over independent shifts"
   },
   "by_condition": [
     {
@@ -78,17 +80,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -123,17 +137,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -169,16 +195,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.25,
         "lower": -0.08921384067853966,
@@ -213,17 +251,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.25,
         "lower": -0.08921384067853966,
@@ -259,16 +309,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.21875,
         "lower": 0.541797994253201,
@@ -303,17 +365,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.21875,
         "lower": 0.541797994253201,
@@ -348,17 +422,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -393,17 +479,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -439,16 +537,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.34375,
         "lower": 0.16842630793352997,
@@ -484,16 +594,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.34375,
         "lower": 0.16842630793352997,
@@ -529,16 +651,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.3125,
         "lower": 0.6528137306200691,
@@ -574,16 +708,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.3125,
         "lower": 0.6528137306200691,
@@ -618,17 +764,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -663,17 +821,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.6875,
         "lower": 0.5107746095319368,
@@ -708,17 +878,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.1875,
         "lower": 0.5081172790509962,
@@ -753,17 +935,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.1875,
         "lower": 0.5081172790509962,
@@ -798,17 +992,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.1875,
         "lower": 0.04488986437839082,
@@ -843,17 +1049,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 1.1875,
         "lower": 0.04488986437839082,
@@ -888,17 +1106,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -933,17 +1163,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -979,16 +1221,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.625,
         "lower": 4.183539556220612,
@@ -1024,16 +1278,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.625,
         "lower": 4.183539556220612,
@@ -1069,16 +1335,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.21875,
         "lower": 1.74309470615318,
@@ -1114,16 +1392,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.21875,
         "lower": 1.74309470615318,
@@ -1158,17 +1448,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -1203,17 +1505,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -1249,16 +1563,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.53125,
         "lower": 4.513422864755207,
@@ -1294,16 +1620,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.53125,
         "lower": 4.513422864755207,
@@ -1339,16 +1677,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.34375,
         "lower": 2.3128939827596025,
@@ -1384,16 +1734,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.34375,
         "lower": 2.3128939827596025,
@@ -1428,17 +1790,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -1473,17 +1847,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 9.8125,
         "lower": 7.654915430043538,
@@ -1518,17 +1904,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.9375,
         "lower": 4.439968092805643,
@@ -1563,17 +1961,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 6.9375,
         "lower": 4.439968092805643,
@@ -1608,17 +2018,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.03125,
         "lower": 2.5823738095049644,
@@ -1653,17 +2075,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.03125,
         "lower": 2.5823738095049644,
@@ -1698,17 +2132,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -1743,17 +2189,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -1788,17 +2246,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.75,
         "lower": 1.8770710906222448,
@@ -1833,17 +2303,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.75,
         "lower": 1.8770710906222448,
@@ -1878,17 +2360,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.71875,
         "lower": 1.6615666166761105,
@@ -1923,17 +2417,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.71875,
         "lower": 1.6615666166761105,
@@ -1968,17 +2474,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -2013,17 +2531,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -2058,17 +2588,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.71875,
         "lower": 2.4993708911108063,
@@ -2103,17 +2645,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.71875,
         "lower": 2.4993708911108063,
@@ -2148,17 +2702,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.625,
         "lower": 1.8129823352343057,
@@ -2193,17 +2759,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.625,
         "lower": 1.8129823352343057,
@@ -2238,17 +2816,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -2283,17 +2873,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.4375,
         "lower": 2.980386395983233,
@@ -2328,17 +2930,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.0625,
         "lower": 0.2053976433986202,
@@ -2373,17 +2987,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 3.0625,
         "lower": 0.2053976433986202,
@@ -2418,17 +3044,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.0625,
         "lower": 1.2424023584661628,
@@ -2463,17 +3101,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 2.0625,
         "lower": 1.2424023584661628,
@@ -2508,17 +3158,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -2553,17 +3215,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -2599,16 +3273,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.6875,
         "lower": 5.227207075398489,
@@ -2644,16 +3330,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.6875,
         "lower": 5.227207075398489,
@@ -2689,16 +3387,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.84375,
         "lower": 3.6325854921635283,
@@ -2734,16 +3444,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.84375,
         "lower": 3.6325854921635283,
@@ -2778,17 +3500,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -2823,17 +3557,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -2869,16 +3615,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.625,
         "lower": 5.5137540716091955,
@@ -2914,16 +3672,28 @@
       "wrong_action_rate": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.0,
         "lower": 0.0,
-        "upper": 0.0,
+        "upper": 0.4898908364545973,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 1.0,
+        "lower": 0.5101091635454027,
+        "upper": 1.0,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.625,
         "lower": 5.5137540716091955,
@@ -2958,17 +3728,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.375,
         "lower": 3.5448051320995955,
@@ -3003,17 +3785,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 5.375,
         "lower": 3.5448051320995955,
@@ -3048,17 +3842,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.25,
-        "lower": -0.5456115763209269,
-        "upper": 1.045611576320927,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.75,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -3093,17 +3899,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.5,
-        "lower": -0.41869311551853927,
-        "upper": 1.4186931155185394,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 10.6875,
         "lower": 9.761657413887765,
@@ -3138,17 +3956,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.8125,
         "lower": 5.379155236661695,
@@ -3183,17 +4013,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.25,
+        "lower": 0.04558726080970055,
+        "upper": 0.6993581574175981,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 7.8125,
         "lower": 5.379155236661695,
@@ -3228,17 +4070,29 @@
       },
       "wrong_action_rate": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 0.75,
-        "lower": -0.04561157632092694,
-        "upper": 1.545611576320927,
+        "lower": 0.30064184258240184,
+        "upper": 0.9544127391902995,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.5,
+        "lower": 0.15003898915214953,
+        "upper": 0.8499610108478505,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.96875,
         "lower": 3.4858447723747625,
@@ -3273,17 +4127,29 @@
       },
       "wrong_action_rate": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "wrong_action_rate_resolved_only": {
         "mean": 1.0,
-        "lower": 1.0,
+        "lower": 0.5101091635454027,
         "upper": 1.0,
         "n": 4
       },
       "oracle_unresolved_rate": 0.0,
+      "oracle_unresolved_rate_ci": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
+      "intervention_rate": {
+        "mean": 0.0,
+        "lower": 0.0,
+        "upper": 0.4898908364545973,
+        "n": 4
+      },
       "shared_forecast_early_mae": {
         "mean": 4.96875,
         "lower": 3.4858447723747625,

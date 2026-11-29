@@ -75,6 +75,16 @@ def test_conflicting_duplicate_identity_is_rejected():
                Delivery(observation(1, 0, 1), BASE)], BASE)
 
 
+def test_future_conflicting_delivery_cannot_invalidate_historical_state():
+    original, conflicting = observation(1, 0, 0), observation(1, 0, 1)
+    arrivals = [Delivery(original, BASE),
+                Delivery(conflicting, BASE + timedelta(seconds=10))]
+    assert as_of(arrivals, BASE - timedelta(seconds=1)) == {}
+    assert as_of(arrivals, BASE + timedelta(seconds=9))["MM_1"] == original
+    with pytest.raises(ValueError, match="Conflicting"):
+        as_of(arrivals, BASE + timedelta(seconds=10))
+
+
 def test_malformed_source_timestamps_are_audited_without_inventing_times(tmp_path):
     prepare = runpy.run_path(str(DEFAULT_DATA.parents[1] / "scripts/prepare_stgallen.py"))
     source = tmp_path / "sensor.jsonl"

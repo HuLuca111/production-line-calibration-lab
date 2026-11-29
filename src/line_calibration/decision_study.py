@@ -5,9 +5,11 @@ All inference and truth counterfactuals use the existing SimPy line mechanics.
 """
 
 import argparse
+import csv
 from dataclasses import asdict
 from importlib.metadata import version
 import json
+from math import sqrt
 from pathlib import Path
 import platform
 from statistics import fmean
@@ -35,6 +37,19 @@ def _interval(values: list[float]) -> dict:
     return mean_interval(values)
 
 
+def _proportion_interval(values: list[float]) -> dict:
+    """95% Wilson score interval; zero observed events retain uncertainty."""
+    count = len(values)
+    if not count:
+        return {"mean": None, "lower": None, "upper": None, "n": 0}
+    proportion = fmean(values)
+    z_squared = 1.959963984540054**2
+    denominator = 1 + z_squared / count
+    center = (proportion + z_squared / (2 * count)) / denominator
+    half = sqrt(z_squared * (proportion * (1 - proportion) / count + z_squared / (4 * count**2))) / denominator
+    return {"mean": proportion, "lower": max(0.0, center - half), "upper": min(1.0, center + half), "n": count}
+
+
 def _condition_summary(rows: list[dict]) -> list[dict]:
     summaries = []
     for scenario in SCENARIOS:
@@ -49,9 +64,11 @@ def _condition_summary(rows: list[dict]) -> list[dict]:
                         "policy": policy,
                         "chooser": chooser,
                         "regret": _interval([row["regret"] for row in group]),
-                        "wrong_action_rate": _interval([float(row["wrong_action"]) for row in group]),
-                        "wrong_action_rate_resolved_only": _interval([float(row["wrong_action"]) for row in resolved]),
+                        "wrong_action_rate": _proportion_interval([float(row["wrong_action"]) for row in group]),
+                        "wrong_action_rate_resolved_only": _proportion_interval([float(row["wrong_action"]) for row in resolved]),
                         "oracle_unresolved_rate": fmean(not row["oracle_resolved"] for row in group),
+                        "oracle_unresolved_rate_ci": _proportion_interval([float(not row["oracle_resolved"]) for row in group]),
+                        "intervention_rate": _proportion_interval([float(row["chosen_action"] != "keep") for row in group]),
                         "shared_forecast_early_mae": _interval([row["early_mae"] for row in group]),
                         "net_utility": _interval([row["net_utility"] for row in group]),
                         "mean_updates": fmean(row["updates"] for row in group),
@@ -89,24 +106,30 @@ def _format_interval(interval: dict) -> str:
     return f"{interval['mean']:.3f} [{interval['lower']:.3f}, {interval['upper']:.3f}]"
 
 
+def _format_rate(interval: dict) -> str:
+    if interval["mean"] is None:
+        return "unavailable"
+    return f"{interval['mean']:.1%} [{interval['lower']:.1%}, {interval['upper']:.1%}]"
+
+
 def _write_report(output: Path, report: dict) -> None:
     config = report["config"]
     lines = [
         "# Equal-budget decision experiment", "",
         f"Frozen protocol: [decision-study.md](../../decision-study.md). {config['replications']} independent shifts per scenario; {config['forecast_particles']} Gamma forecast particles and {config['truth_particles']} independent lognormal truth futures per shift. Runtime: {report['runtime_seconds']:.1f} seconds.", "",
-        "All intervals below are 95% t intervals over independent shifts. Lower regret is better. Utilities and regret are completed-item equivalents over 30 minutes. Wrong-action rates refer to a finite-Monte-Carlo conditional oracle; the unresolved fraction reports shifts whose top-two paired gap is at most 1.96 standard errors.", "",
+        "Continuous outcomes and paired differences use 95% t intervals over independent shifts. Marginal binary rates use 95% Wilson score intervals, including zero-event conditions. Lower regret is better. Utilities and regret are completed-item equivalents over 30 minutes. Wrong-action rates refer to a finite-Monte-Carlo conditional oracle; the unresolved fraction reports shifts whose top-two paired gap is at most 1.96 standard errors.", "",
         "## Periodic updates: which stream helps when?", "",
-        "| Scenario | Fresh stream | Early MAE | Regret [95% CI] | Wrong action | Oracle unresolved | Updates | Net utility |",
+        "| Scenario | Fresh stream | Early MAE | Regret [95% CI] | Wrong action [Wilson 95% CI] | Oracle unresolved [Wilson 95% CI] | Updates | Net utility |",
         "|---|---|---:|---|---:|---:|---:|---:|",
     ]
     for row in report["by_condition"]:
         if row["chooser"] == "simulation" and row["policy"] == "periodic":
-            lines.append(f"| {row['scenario']} | {row['stream']} | {row['shared_forecast_early_mae']['mean']:.3f} | {_format_interval(row['regret'])} | {row['wrong_action_rate']['mean']:.1%} | {row['oracle_unresolved_rate']:.1%} | {row['mean_updates']:.2f} | {row['net_utility']['mean']:.3f} |")
+            lines.append(f"| {row['scenario']} | {row['stream']} | {row['shared_forecast_early_mae']['mean']:.3f} | {_format_interval(row['regret'])} | {_format_rate(row['wrong_action_rate'])} | {_format_rate(row['oracle_unresolved_rate_ci'])} | {row['mean_updates']:.2f} | {row['net_utility']['mean']:.3f} |")
     lines.extend(["", "Paired stream differences in regret (negative favors the first stream):", "", "| Scenario | Comparison | Paired difference [95% CI] |", "|---|---|---|"])
     for contrast in report["paired_contrasts"]:
         if "; periodic; simulation" in contrast["comparison"]:
             lines.append(f"| {contrast['scenario']} | {contrast['comparison']} | {_format_interval(contrast['regret_difference'])} |")
-    lines.extend(["", "## Same-input rule and refresh policy", "", "| Scenario | Stream | Policy | Simulation regret | Rule regret | Simulation minus rule [95% CI] | Mean refreshes |", "|---|---|---|---:|---:|---|---:|"])
+    lines.extend(["", "## Same-input rule and refresh policy", "", "| Scenario | Stream | Policy | Simulation regret | Rule regret | Simulation minus rule [95% CI] | Mean refreshes | Telemetry cost | Intervention cost (sim) | Net utility (sim) |", "|---|---|---|---:|---:|---|---:|---:|---:|---:|"])
     groups = {(row["scenario"], row["stream"], row["policy"], row["chooser"]): row for row in report["by_condition"]}
     contrasts = {(row["scenario"], row["comparison"]): row for row in report["paired_contrasts"]}
     for scenario in SCENARIOS:
@@ -115,12 +138,13 @@ def _write_report(output: Path, report: dict) -> None:
                 sim = groups[scenario, stream, policy, "simulation"]
                 rule = groups[scenario, stream, policy, "rule"]
                 difference = contrasts[scenario, f"simulation minus rule; {stream}; {policy}"]["regret_difference"]
-                lines.append(f"| {scenario} | {stream} | {policy} | {sim['regret']['mean']:.3f} | {rule['regret']['mean']:.3f} | {_format_interval(difference)} | {sim['mean_updates']:.2f} |")
+                lines.append(f"| {scenario} | {stream} | {policy} | {sim['regret']['mean']:.3f} | {rule['regret']['mean']:.3f} | {_format_interval(difference)} | {sim['mean_updates']:.2f} | {sim['mean_telemetry_cost']:.3f} | {sim['mean_intervention_cost']:.3f} | {sim['net_utility']['mean']:.3f} |")
     lines.extend(["", "## Interpretation and limits", ""])
     for scenario in SCENARIOS:
         periodic = [groups[scenario, stream, "periodic", "simulation"] for stream in STREAMS]
         best = min(periodic, key=lambda row: row["regret"]["mean"])
-        lines.append(f"- **{scenario}:** {best['stream']} has the lowest sample mean periodic regret ({best['regret']['mean']:.3f}). Use the paired intervals above to assess whether its advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.")
+        leaders = " and ".join(row["stream"] for row in periodic if abs(row["regret"]["mean"] - best["regret"]["mean"]) < 1e-10)
+        lines.append(f"- **{scenario}:** lowest sample mean periodic regret is {best['regret']['mean']:.3f} for {leaders}. Use the paired intervals above to assess whether an advantage is distinguishable from shift noise; a rank alone is not evidence of superiority.")
     lines.extend([
         "", "Machine states can help immediate queue initialization, station completions localize service changes, and sink output measures aggregate rate without locating the bottleneck. Which mechanism wins is an empirical result in the tables, rather than a universal stream ranking. Fixed conditions are intentionally identical across stream labels because they never purchase a fresh packet. A state-trigger can spend its four packets before the final decision and miss a later bottleneck change.",
         "", "The simple fluid rule receives exactly the same packet and fitted means as its simulation comparator and avoids forecast Monte Carlo noise, but ignores transient queues. Early MAE is the shared simulation forecast diagnostic for each observation condition; it is not a forecast made by the action-only fluid rule. Better count prediction does not guarantee a better action after intervention costs.",
@@ -134,6 +158,29 @@ def _write_report(output: Path, report: dict) -> None:
         f"```powershell\npython -m line_calibration.decision_study --replications {config['replications']} --forecast-particles {config['forecast_particles']} --truth-particles {config['truth_particles']} --first-seed {config['first_seed']} --out {output.as_posix()}\n```", "",
     ])
     (output / "report.md").write_text("\n".join(lines), encoding="utf-8")
+
+
+def rebuild_decision_summary(output: Path) -> dict:
+    """Reaggregate exported shift rows without rerunning stochastic simulation."""
+    report = json.loads((output / "summary.json").read_text(encoding="utf-8"))
+    with (output / "decisions.csv").open(newline="", encoding="utf-8") as file:
+        rows = list(csv.DictReader(file))
+    for row in rows:
+        for name in ("regret", "early_mae", "net_utility", "telemetry_cost", "intervention_cost"):
+            row[name] = float(row[name])
+        row["seed"] = int(row["seed"])
+        row["updates"] = int(row["updates"])
+        for name in ("wrong_action", "oracle_resolved"):
+            if row[name] not in ("True", "False"):
+                raise ValueError(f"Malformed Boolean {name} in decisions.csv.")
+            row[name] = row[name] == "True"
+    report["by_condition"] = _condition_summary(rows)
+    report["paired_contrasts"] = _paired_contrasts(rows)
+    report["protocol"]["marginal_binary_intervals"] = "95% Wilson score"
+    report["protocol"]["continuous_and_paired_intervals"] = "95% Student t over independent shifts"
+    (output / "summary.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
+    _write_report(output, report)
+    return report
 
 
 def run_decision_study(config: DecisionConfig, output: Path, *, show_progress: bool = False) -> dict:
@@ -215,7 +262,7 @@ def run_decision_study(config: DecisionConfig, output: Path, *, show_progress: b
         "config": asdict(config),
         "runtime_seconds": time.perf_counter() - started,
         "versions": {"python": platform.python_version(), **{package: version(package) for package in ("numpy", "scipy", "simpy")}},
-        "protocol": {"scenarios": list(SCENARIOS), "streams": list(STREAMS), "policies": list(POLICIES), "capacities": list(CAPACITIES), "nominal_means": list(NOMINAL), "lag": LAG, "packet_cap": PACKET_CAP, "packet_cost": PACKET_COST, "action_factor": ACTION_FACTOR, "actions": [asdict(action) for action in ACTIONS], "decision_origin": DECISION_ORIGIN, "horizon": HORIZON, "statistical_unit": "independent shift", "truth_mc_oracle_warning": "Finite matched-future oracle; selection bias and unresolved gaps remain."},
+        "protocol": {"scenarios": list(SCENARIOS), "streams": list(STREAMS), "policies": list(POLICIES), "capacities": list(CAPACITIES), "nominal_means": list(NOMINAL), "lag": LAG, "packet_cap": PACKET_CAP, "packet_cost": PACKET_COST, "action_factor": ACTION_FACTOR, "actions": [asdict(action) for action in ACTIONS], "decision_origin": DECISION_ORIGIN, "horizon": HORIZON, "statistical_unit": "independent shift", "marginal_binary_intervals": "95% Wilson score", "continuous_and_paired_intervals": "95% Student t over independent shifts", "truth_mc_oracle_warning": "Finite matched-future oracle; selection bias and unresolved gaps remain."},
         "by_condition": _condition_summary(decisions),
         "paired_contrasts": _paired_contrasts(decisions),
     }
@@ -238,7 +285,12 @@ def main() -> None:
     parser.add_argument("--truth-particles", type=int)
     parser.add_argument("--first-seed", type=int)
     parser.add_argument("--out", type=Path, default=Path("results/decision-study"))
+    parser.add_argument("--summarize-only", action="store_true", help="Rebuild summary/report from --out/decisions.csv; preserve all raw simulations.")
     args = parser.parse_args()
+    if args.summarize_only:
+        report = rebuild_decision_summary(args.out)
+        print(f"Rebuilt {len(report['by_condition'])} condition summaries in {args.out.resolve()}")
+        return
     profile = PROFILES["quick" if args.quick else args.profile]
     config = DecisionConfig(**{name: getattr(args, name) if getattr(args, name) is not None else getattr(profile, name) for name in asdict(profile)})
     report = run_decision_study(config, args.out, show_progress=True)

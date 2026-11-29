@@ -23,13 +23,13 @@ uv run --locked python scripts/reproduce.py --profile quick --out results/quick-
 uv run --locked python scripts/reproduce.py --profile full --out results/full-reproduction
 ```
 
-The full command produces a SQLite operations database and KPI exports, the
-original 24-shift forecast study, a prospective M2 intervention check, the
-32-shift holdout under both stable and drift conditions, and an offline replay
-of attributed public bottling records. It cross-checks the realized control
-output at minute 390 against the forecast study for every action-validation
-shift. The quick profile uses fewer synthetic shifts and the same public data.
-The evidence directory contains the full-profile results used in the paper.
+The full command rebuilds the SQLite database, interactive dashboard, Power BI
+project, original forecast and intervention studies, 32-shift holdout, both
+physical data replays and the three-action decision experiment. The 24-shift
+forecast and the intervention control are reconciled seed by seed. Quick uses
+fewer Monte Carlo draws and the same public data. To include the NIST engine
+in the same command, add `--cross-engine-python PATH/TO/PYTHON` pointing to
+the [pinned benchmark environment](docs/cross-engine.md).
 
 [Holdout protocol](docs/replication-protocol.md) ·
 [Intervention evaluation](docs/action-validation.md) ·

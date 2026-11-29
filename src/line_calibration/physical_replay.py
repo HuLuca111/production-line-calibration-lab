@@ -92,11 +92,13 @@ def as_of(deliveries: list[Delivery], decision: datetime) -> dict[str, Observati
 
     Late older events never replace newer station evidence. Equal-time ties use
     source line order, a deterministic convention rather than known causality.
+    Identity conflicts are checked only among deliveries received by decision.
     """
     state: dict[str, Observation] = {}
-    for delivery in _deduplicate(deliveries):
+    received = [d for d in deliveries if d.received <= decision]
+    for delivery in _deduplicate(received):
         obs = delivery.observation
-        if delivery.received <= decision and obs.time <= decision:
+        if obs.time <= decision:
             previous = state.get(obs.station)
             if previous is None or (obs.time, obs.source_row) > (previous.time, previous.source_row):
                 state[obs.station] = obs

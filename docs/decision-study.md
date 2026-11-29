@@ -67,8 +67,12 @@ and 128 truth futures per shift. Quick defaults are 4, 4 and 16 and serve only
 as a smoke check. The primary outcome is regret relative to the best conditional
 truth mean among the three actions, with intervention cost included. Additional
 outcomes are wrong-action frequency, early MAE, refreshes, telemetry charge,
-intervention frequency and net utility. All 95% t intervals and paired contrasts
-use independent shifts, never particles, as the sampling unit. The finite Monte
+intervention frequency and net utility. Continuous outcomes and paired contrasts
+use 95% t intervals over independent shifts, never particles. Marginal binary
+rates (wrong action, unresolved oracle and intervention) use 95% Wilson score
+intervals, including conditions with zero observed events. This statistical
+clarification was added during review before the full run completed; simulation
+settings and all raw outcomes were preserved. The finite Monte
 Carlo oracle has selection bias; its best-versus-runner-up paired standard error
 and unresolved fraction are reported. This is not a proof of each shift's exact
 optimal action. CIs are unadjusted exploratory intervals across many conditions.
@@ -78,3 +82,6 @@ docs/evidence/decision-full`. The generated report interprets paired stream and
 rule contrasts, including uncertainty; CSVs preserve per-shift outcomes and
 delivered cutoffs. Quick tests and the ordinary repository suite should pass
 before claiming the experiment reproducible.
+
+Use `--summarize-only --out docs/evidence/decision-full` to rebuild intervals and
+the report from the saved per-shift CSV without rerunning simulated futures.
