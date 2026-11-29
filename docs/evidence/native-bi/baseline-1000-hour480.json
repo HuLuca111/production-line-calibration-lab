@@ -1,0 +1,25 @@
+{
+  "shift": "baseline / 1000",
+  "hour_start_minute": 480,
+  "selected_bar_value": "45",
+  "job": 428,
+  "native_accessibility_kpi_rows": [
+    "选择行 baseline / 1000 45.83 8.94 6.05 26.7% 100.0% 14.1% 91.9%"
+  ],
+  "native_accessibility_trace_rows": [
+    "选择行 baseline / 1000 / 480 428 4053 M1 479.38 start",
+    "选择行 baseline / 1000 / 480 428 4054 M1 480.19 finish",
+    "选择行 baseline / 1000 / 480 428 4055 M1 480.19 blocked",
+    "选择行 baseline / 1000 / 480 428 4059 M1 480.29 transfer",
+    "选择行 baseline / 1000 / 480 428 4087 M2 483.79 start",
+    "选择行 baseline / 1000 / 480 428 4095 M2 485.12 finish",
+    "选择行 baseline / 1000 / 480 428 4096 M2 485.12 transfer",
+    "选择行 baseline / 1000 / 480 428 4102 M3 485.68 start",
+    "选择行 baseline / 1000 / 480 428 4109 M3 486.44 finish",
+    "选择行 baseline / 1000 / 480 428 4110 M3 486.44 departure"
+  ],
+  "trace_row_count": 10,
+  "interaction": "Actual Desktop slicer TogglePattern, then chart data-point InvokePattern",
+  "screenshot": "baseline-1000-hour480.png",
+  "screenshot_scope": "Five report visuals only; no application/account chrome"
+}

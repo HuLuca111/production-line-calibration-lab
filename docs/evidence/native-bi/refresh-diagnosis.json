@@ -1,0 +1,23 @@
+{
+  "checked_on": "2026-11-29",
+  "desktop_version": "2.160.1151.0",
+  "runtime": "Extracted official Microsoft-signed runtime; not yet installed",
+  "scope": "Ignored local test copy of Operations.pbip; no publication",
+  "reproduction": "Desktop Refresh failed for Shifts, Hours, and Trace; local test-model TOM Full refresh exposed the underlying error",
+  "partition_states_before_refresh": {
+    "Shifts": "NoData",
+    "Hours": "NoData",
+    "Trace": "NoData"
+  },
+  "desktop_error": "加载到此模型时发生错误。",
+  "native_engine_error": "提供程序“Microsoft.PowerBI.OleDb”未注册。出现以下系统错误: 没有注册类",
+  "native_engine_error_english": "The Microsoft.PowerBI.OleDb provider is not registered. Class not registered.",
+  "diagnosis": "The extracted runtime lacks the COM provider registration performed by an actual Power BI Desktop installation. No M-expression or report defect is established by this failure.",
+  "next_action": "Complete the supported official installation, then repeat Desktop Refresh and local DAX verification",
+  "automatic_eula_acceptance": false,
+  "manual_com_registration_workaround": false,
+  "published": false,
+  "stage": "Initial extracted-runtime attempt before official installation",
+  "resolution": "Resolved by successful official installation; provider registered and fresh generated project refreshed successfully",
+  "final_native_validation": "native-verification.json"
+}

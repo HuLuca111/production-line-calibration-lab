@@ -24,4 +24,6 @@ uv run --locked python -m line_calibration.channel_value --profile full --out re
 uv run --locked python -m line_calibration.estimator_check --profile full --out results/estimator-check
 ```
 
-The first four commands replay archived evidence offline. The last two use frozen seeds. The complete portfolio runner includes all six. Inspect an individual shift in the operations dashboard or read the native Power BI verification record. [Dashboard](dashboard.md) · [Native verification](native-powerbi-validation.md)
+The first four commands replay archived evidence offline. The last two use frozen seeds. The complete portfolio runner includes all six. The installed Power BI Desktop refreshed the 72 shifts, 432 hourly counts and 4,335 event rows. Filtering baseline / 1000 to the hour starting at minute 480 exposed the ten source events for job 428. [Dashboard](dashboard.md) · [Native verification](native-powerbi-validation.md)
+
+A separate checkout with its own locked Python environment reproduced all eight full channel-value artifacts and all twelve full estimator-check artifacts, including the per-action draws, choices and numerical intervals. The comparison normalized line endings and excluded execution timestamps and elapsed runtime. The quick portfolio command completed twice using the same output folder. Re-extracting the 18 CNC trials from the pinned archive produced the committed run table byte for byte.

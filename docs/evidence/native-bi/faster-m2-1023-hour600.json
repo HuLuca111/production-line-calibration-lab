@@ -1,0 +1,25 @@
+{
+  "shift": "faster_m2 / 1023",
+  "hour_start_minute": 600,
+  "selected_bar_value": "50",
+  "job": 528,
+  "native_accessibility_kpi_rows": [
+    "选择行 faster_m2 / 1023 49.50 9.11 6.44 22.2% 99.6% 8.3% 91.2%"
+  ],
+  "native_accessibility_trace_rows": [
+    "选择行 faster_m2 / 1023 / 600 528 5055 M1 598.97 start",
+    "选择行 faster_m2 / 1023 / 600 528 5059 M1 600.04 finish",
+    "选择行 faster_m2 / 1023 / 600 528 5060 M1 600.04 blocked",
+    "选择行 faster_m2 / 1023 / 600 528 5067 M1 600.64 transfer",
+    "选择行 faster_m2 / 1023 / 600 528 5095 M2 603.79 start",
+    "选择行 faster_m2 / 1023 / 600 528 5102 M2 606.16 finish",
+    "选择行 faster_m2 / 1023 / 600 528 5103 M2 606.16 transfer",
+    "选择行 faster_m2 / 1023 / 600 528 5104 M3 606.16 start",
+    "选择行 faster_m2 / 1023 / 600 528 5108 M3 606.89 finish",
+    "选择行 faster_m2 / 1023 / 600 528 5109 M3 606.89 departure"
+  ],
+  "trace_row_count": 10,
+  "interaction": "Actual Desktop slicer TogglePattern, then chart data-point InvokePattern",
+  "screenshot": "faster-m2-1023-hour600.png",
+  "screenshot_scope": "Five report visuals only; no application/account chrome"
+}

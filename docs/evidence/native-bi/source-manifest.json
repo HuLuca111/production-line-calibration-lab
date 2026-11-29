@@ -1,0 +1,54 @@
+[
+  {
+    "file": "Operations.pbip",
+    "sha256": "65733FE490DBAC0EBE66E5C31D245A70C6F2C0A61BD7A5C06403633DD6579806"
+  },
+  {
+    "file": "Operations.Report/definition.pbir",
+    "sha256": "47B28C7764435B77F7D6BAC81DD7467EE35D2CAA49B1621F505E108DD41EDD33"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/page.json",
+    "sha256": "036F1B9CFAD34F5FC9094EBB704E73B1AC0CA3463C39EA98169DA2DB954E76EF"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/visuals/ChooseShift/visual.json",
+    "sha256": "5D3EE310E057F0F4F5B91D6C677EF2584ADBE5A6A6B2FAD181305D1EE97F8F80"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/visuals/HourlyOutput/visual.json",
+    "sha256": "B6DA172ADD432F30D1E45EE001A8CA10B012EC4646EDDC5F1E3E826C6213E322"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/visuals/MatchedChanges/visual.json",
+    "sha256": "8E6A04850F12665EDF24F2B55CA15EB63F151E3B14BC1DF1C6ABF38FE6EA7722"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/visuals/RawEvents/visual.json",
+    "sha256": "4CAA5A3D83C61DCA6A4DEA2A45DC971932E51332CDE5D0454B4711E5985DC1C1"
+  },
+  {
+    "file": "Operations.Report/definition/pages/OperationsOverview/visuals/ShiftMetrics/visual.json",
+    "sha256": "6E51197026CFDAE02D93B99FE96B1CB8A449E78CA5898301C0B01572740D5DC3"
+  },
+  {
+    "file": "Operations.Report/definition/pages/pages.json",
+    "sha256": "50DB7A50C755245432C6654512ED8C7B8B1F8D349C2071ADBA38032A594F5558"
+  },
+  {
+    "file": "Operations.Report/definition/report.json",
+    "sha256": "60DB06A54AC75D4DF480C8A6B35EF6216B5F641CE2F440E3F9749CC49A9C36B1"
+  },
+  {
+    "file": "Operations.Report/definition/version.json",
+    "sha256": "0F9F217A60981BF882D7B1963977FC72CC051078DF8512B46CAA607AFF2E5220"
+  },
+  {
+    "file": "Operations.SemanticModel/definition.pbism",
+    "sha256": "1E5231E7A103017C1C0C48C928314E4037121135024B075E73D60E8D7848CCF4"
+  },
+  {
+    "file": "Operations.SemanticModel/model.bim",
+    "sha256": "FBBD7CD118793D24B704C638BFAC0E8D34238F3EDCAC211AC7446A10AA2769EF"
+  }
+]
